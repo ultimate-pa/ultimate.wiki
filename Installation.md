@@ -20,7 +20,7 @@ You also need additional m2e connectors. Open the m2e Marketplace with "Window" 
 
 Now your Installed Software should look like this: 
 
-[[Image(ultimate-kepler-sw.png,bottom)]]
+![](https://github.com/ultimate-pa/ultimate/wiki/img/ultimate-kepler-sw.png)
   
 ## Create Ultimate Workspace 
 The Ultimate sources have to be loaded into Eclipse ("ULTIMATE" is used as a deprecation for the Ultimate trunk directory):
