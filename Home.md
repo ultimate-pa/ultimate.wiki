@@ -1,9 +1,6 @@
-Welcome to the ULTIMATE wiki!
+**Welcome to the ULTIMATE wiki!**
 
-== Ticket Queries == 
- * [query:status=accepted|assigned|new|reopened&max=1000&col=id&col=summary&col=status&col=owner&col=type&col=priority&col=component&col=time&col=changetime&col=reporter&order=priority Active Tickets]
-
-== Ultimate ==
+## Ultimate 
  * [wiki:Install Download and Installation]
  * [wiki:Troubleshooting]
  * [wiki:ThirdPartySoftware Third party software shipped with Ultimate]
@@ -12,27 +9,27 @@ Welcome to the ULTIMATE wiki!
  * [https://monteverdi.informatik.uni-freiburg.de/ci/ Jenkins] [https://monteverdi.informatik.uni-freiburg.de/sonar/ Sonar]
 
 
-== Outdated Pages ==
+## Outdated Pages 
  * [wiki:OldStart Old Trac-Startpage]
  * [wiki:ToolChains Toolchain Description]
  * [wiki:UltimatePluginTemplate]
  * [wiki:Plugins Plugin Maintenance]
 
-=== Ultimate 2.0 === 
+### Ultimate 2.0 
  * [wiki:StalinTwoReqs Requirements from Ultimate 2.0(in german)]
  * [wiki:StalinTwoDocumentation Ultimate 2.0 Documentation]
 
-=== Ultimate Build System ===
+### Ultimate Build System
  * [wiki:Build/Overview Overview]
  * [wiki:Build/Run_Maven_Tests]
 
-=== [wiki:Boogie]
+### [wiki:Boogie]
 
-=== SMTInterpol/Ultimate Besprechung ===
+### SMTInterpol/Ultimate Besprechung 
  * [wiki:Besprechungthemen]
 
-=== Neue [wiki:Projekte] ===
+### Neue [wiki:Projekte] 
 
-=== [wiki:CorrectnessCertificates] ===
+### [wiki:CorrectnessCertificates] 
 
-=== [wiki:TODO_Liste_TerminationCompetition2014] ===
+### [wiki:TODO_Liste_TerminationCompetition2014] 
