@@ -56,4 +56,4 @@ For different Configurations (e.g. Console or CDT Plugin), ask your advisor.
 
 
 ### Note
-Dont forget to add new developers to the Ultimate mailing list (see [AddDeveloper]).
+Dont forget to add new developers to the Ultimate mailing list (see [[AddDeveloper|Add developers]]).
