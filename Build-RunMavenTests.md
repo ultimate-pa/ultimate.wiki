@@ -8,4 +8,4 @@ Note that if you invoke Maven with the ''clean'' argument all files in this fold
 
 If you want to run your tests with assertions enabled (-ea) you have to execute the following command instead.
 
-`_JAVA_OPTIONS="-enableassertions" mvn clean integration-test -X -Pmanualtest -Dtest=MyUltimateTestSuite`
+`_JAVA_OPTIONS="-enableassertions" mvn integration-test -Pmanualtest -Dtest=MyUltimateTestSuite`
