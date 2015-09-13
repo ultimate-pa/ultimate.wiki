@@ -1,7 +1,7 @@
 ## Deviations 
-We deviate from the [http://research.microsoft.com/en-us/um/people/leino/papers/krml178.pdf](original Boogie specification) as follows.
+We deviate from the [original Boogie specification](http://research.microsoft.com/en-us/um/people/leino/papers/krml178.pdf) as follows.
 * We extended Boogie by structs (see Markus Lindemann master thesis).
-* We extended Boogie by reals (according to the extension [http://boogie.codeplex.com/discussions/397357](proposed by Rustan))
+* We extended Boogie by reals (according to the extension [proposed by Rustan](http://boogie.codeplex.com/discussions/397357))
 * According to the Boogie specification the operators for division `/` and modulo `%` do not have a meaning. We use a fixed semantics, namely the euclidean division (as used in SMT-LIB2)
 * If the program has a procedure with the identifier `ULTIMATE.start`, Ultimate Automizer will consider only program executions that start in this procedure.
 
