@@ -1,7 +1,7 @@
 **Welcome to the ULTIMATE wiki!**
 
 ## Ultimate 
- * [wiki:Install Download and Installation]
+ * [[Installaltion|Download and Installation]]
  * [wiki:Troubleshooting]
  * [wiki:ThirdPartySoftware Third party software shipped with Ultimate]
  * [wiki:ListOfContributors List of contributors]
