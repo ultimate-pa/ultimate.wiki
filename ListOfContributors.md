@@ -1,6 +1,6 @@
 **Note:** This list may be incomplete! 
 
- * Alexander Nutz
+* Alexander Nutz
 * Alex Saukh (web interface, CDT interface, CACSL2Boogie, Büchi minimization)
 * Arend v. Reinersdorff (Stalin 1.0, a predecessor of ULTIMATE)
 * Betim Musa (automata script)
