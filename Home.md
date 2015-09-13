@@ -6,8 +6,8 @@
  * [[How-to add new developers|AddDeveloper]]
 
 ### Ultimate Build System
- * [[Build/Overview|Overview]]
- * [[Build/Run_Maven_Tests|Run JUnit tests from the command line with maven]]
+ * [[Overview|Build/Overview]]
+ * [[Run JUnit tests from the command line with Maven|Build/RunMavenTests]]
  * [Jenkins](https://monteverdi.informatik.uni-freiburg.de/ci/) und [Sonar](https://monteverdi.informatik.uni-freiburg.de/sonar/)
 
 ## Documentation
