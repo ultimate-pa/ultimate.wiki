@@ -2,11 +2,11 @@
 
 ## Ultimate 
  * [[Download and Installation|Installation]]
- * [wiki:Troubleshooting]
- * [wiki:ThirdPartySoftware Third party software shipped with Ultimate]
- * [wiki:ListOfContributors List of contributors]
- * [wiki:AddDeveloper How-to add new developer]
- * [https://monteverdi.informatik.uni-freiburg.de/ci/ Jenkins] [https://monteverdi.informatik.uni-freiburg.de/sonar/ Sonar]
+ * [[Troubleshooting]]
+ * [[Third party software shipped with Ultimate|ThirdPartySoftware]]
+ * [[List of contributors|ListOfContributors]]
+ * [[How-to add new developers|AddDeveloper]
+ * [https://monteverdi.informatik.uni-freiburg.de/ci/](Jenkins) [https://monteverdi.informatik.uni-freiburg.de/sonar/](Sonar)
 
 
 ## Outdated Pages 
