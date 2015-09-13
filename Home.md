@@ -1,35 +1,17 @@
-**Welcome to the ULTIMATE wiki!**
-
-## Ultimate 
+## Ultimate development
  * [[Download and Installation|Installation]]
  * [[Troubleshooting]]
  * [[Third party software shipped with Ultimate|ThirdPartySoftware]]
  * [[List of contributors|ListOfContributors]]
- * [[How-to add new developers|AddDeveloper]
- * [https://monteverdi.informatik.uni-freiburg.de/ci/](Jenkins) [https://monteverdi.informatik.uni-freiburg.de/sonar/](Sonar)
-
-
-## Outdated Pages 
- * [wiki:OldStart Old Trac-Startpage]
- * [wiki:ToolChains Toolchain Description]
- * [wiki:UltimatePluginTemplate]
- * [wiki:Plugins Plugin Maintenance]
-
-### Ultimate 2.0 
- * [wiki:StalinTwoReqs Requirements from Ultimate 2.0(in german)]
- * [wiki:StalinTwoDocumentation Ultimate 2.0 Documentation]
+ * [[How-to add new developers|AddDeveloper]]
 
 ### Ultimate Build System
- * [wiki:Build/Overview Overview]
- * [wiki:Build/Run_Maven_Tests]
+ * [[Build/Overview|Overview]]
+ * [[Build/Run_Maven_Tests|Run JUnit tests from the command line with maven]]
+ * [Jenkins](https://monteverdi.informatik.uni-freiburg.de/ci/) und [Sonar](https://monteverdi.informatik.uni-freiburg.de/sonar/)
 
-### [wiki:Boogie]
+## Documentation
+ * Our [[Boogie]] dialect
 
-### SMTInterpol/Ultimate Besprechung 
- * [wiki:Besprechungthemen]
-
-### Neue [wiki:Projekte] 
-
-### [wiki:CorrectnessCertificates] 
-
-### [wiki:TODO_Liste_TerminationCompetition2014] 
+## Students 
+ * Neue [[Projekte]]
