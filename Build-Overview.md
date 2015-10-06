@@ -50,3 +50,7 @@
   2. Jeder <environment></environment> Block beschreibt eine Plattform. Ich finde gerade keine gute Übersicht über die möglichen Keywords. Wenn das jemand findet, bitte hier eintragen. 
  6. Sicherstellen, das alle Plugins des Features für Build durch Maven konfiguriert sind. Falls neue Module hinzugefügt wurden, sollten diese bereits einmal mit Maven gebaut worden sein, damit Dependencies aufgelöst werden können. Im Zweifel DD fragen.
  6. Das neue Feature in die Hierarchie einfügen, aktuell z.B. in BA_MavenParentUltimate. Dazu in der pom.xml des Parents zwischen <modules></modules> einen neuen Eintrag "<module>../BA_Feature<eigentlicherName></module>" einfügen. 
+
+*** Build Binary ***
+Goto ``trunk/source/BA_MavenParentUltimate`` folder.
+Execute ``mvn clean install -Pmaterialize``.
