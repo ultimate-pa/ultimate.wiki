@@ -53,5 +53,5 @@
 
 **Build Binary**
 
-Goto ``trunk/source/BA_MavenParentUltimate`` folder.
-Execute ``mvn clean install -Pmaterialize``.
+1. Goto ``trunk/source/BA_MavenParentUltimate`` folder.
+2. Execute ``mvn clean install -Pmaterialize``.
