@@ -55,3 +55,4 @@
 
 1. Goto ``trunk/source/BA_MavenParentUltimate`` folder.
 2. Execute ``mvn clean install -Pmaterialize``.
+3. Find binary in ``/trunk/source/BA_SiteRepository/target/products``.
