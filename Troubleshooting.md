@@ -29,3 +29,4 @@ Ultimate does not compile (perhaps after you updated your working copy or just a
    you have encountered a bug in Eclipse Mars. Namely it cannot deal with directory names containing spaces.
    A solution can be found here:
  [http://stackoverflow.com/questions/31140101/eclipse-mars-ant-task-references-missing-swt-library]
+   (summary: make a link of all involved directories with spacesn that is named such that all spaces are replaced by "%20")
