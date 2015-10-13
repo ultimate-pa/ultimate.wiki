@@ -22,3 +22,10 @@ Ultimate does not compile (perhaps after you updated your working copy or just a
   check all new plugins in the list (the ones not greyed out)  
   "Finish"
  * If there are errors in !ToolchainData.java during the build, the reason might be that `xjc` is not found. `xjc` is part of the Java SDK. Add `/path/to/jdk/bin` to your PATH environment variable and restart Eclipse.
+ * If you work with Eclipse Mars under Windows and get an error message like 
+
+ "the archive: C:/Program%20Files%20(x86)/Eclipse%20Mars/plugins/org.eclipse.swt.win32.win32.x86_64_3.104.0.v20150528-0211.jar which is referenced by the classpath, does not exist."
+
+   you have encountered a bug in Eclipse Mars. Namely it cannot deal with directory names containing spaces.
+   A solution can be found here:
+ [http://stackoverflow.com/questions/31140101/eclipse-mars-ant-task-references-missing-swt-library]
