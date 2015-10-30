@@ -11,7 +11,7 @@
  * [Jenkins](https://monteverdi.informatik.uni-freiburg.de/ci/) und [Sonar](https://monteverdi.informatik.uni-freiburg.de/sonar/)
 
 ## Documentation
- * Our [[Boogie]] dialect
+ * [[Boogie|Our Boogie dialect]]
 
 ## Students 
  * Neue [[Projekte]]
