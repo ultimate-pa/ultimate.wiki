@@ -23,7 +23,7 @@ Now your Installed Software should look like this:
 ![](https://github.com/ultimate-pa/ultimate/wiki/img/ultimate-kepler-sw.png)
   
 ## Create Ultimate Workspace 
-The Ultimate sources have to be loaded into Eclipse ("ULTIMATE" is used as a deprecation for the Ultimate trunk directory):
+The Ultimate sources have to be loaded into Eclipse ("ULTIMATE" is used as a abbreviation for the Ultimate trunk directory):
  * Creating a workspace for ULTIMATE
    * Eclipse asks for a '''workspace''' at first start, you '''must give the directory ULTIMATE/source'''. If Eclipse should not ask or if one would add a new environment to an already existing installation, it can be found in "File->Switch Workspace"
    * Chose "File->Import->General->Existing Projects into Workspace"
