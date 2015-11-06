@@ -54,5 +54,11 @@ For different Configurations (e.g. Console or CDT Plugin), ask your advisor.
    * -XX:+UnlockDiagnosticVMOptions 
    * -XX:+UnlockExperimentalVMOptions (for Sun)
 
+## Eclipse Settings
+Eclipse creates its own .gitignore files per project by default. Since we use a global .gitignore file for Ultimate in the root directory of the repository, those generated .gitignore files might interfere with our global ignores, if they are accidentally pushed.
+
+To prevent Eclipse from generating own .gitignore files for each project, we recommend to disable the corresponding option:
+ * Go to Window -> Preferences -> Team -> Git -> Projects and disable the "Automatically ignore derived resources by adding them to .gitignore" setting (see screen shot below).
+
 ### Note
 Dont forget to add new developers to the Ultimate mailing list (see [[Add developers|AddDeveloper]]).
