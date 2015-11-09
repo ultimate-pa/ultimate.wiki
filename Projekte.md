@@ -92,29 +92,26 @@ Wir haben eine neue Website, aber immer noch keine Anbindung an Rise4Fun
 
 ## Error Invariants (Christian and Matthias) 
 Motivation/Applications:
- - Analyze error trace help programmer understand reason for error.
- - Check overapproximation in traces is relevant for error.
- - Trace generalization (for Test generation - avoid "similar" tests).
+ - Analyzing an error trace helps a programmer understand the reason for an error.
+ - Checking overapproximation in traces is relevant for an error.
+ - Trace generalization (for test generation - avoids "similar" tests).
 
 Relevant Literature:
-2013VMCAI - Christ,Ermis,Schäf,Wies - Flow-Sensitive Fault Localization
+2013 VMCAI - Christ, Ermis, Schäf, Wies - Flow-Sensitive Fault Localization
 
 Problem:
-Given a consistent (feasible) error trace in a program automaton, find a statements that are irrelevant for feasibility of the trace.
+Given a consistent (feasible) error trace in a program automaton, find statements that are irrelevant for feasibility of the trace.
 
 General approach:
-Analyze the "tiger" trace. Construct some trace formula for tiger trace. Check satisfiability of this trace formula. Use interpolants or unsatisfiable core to find relevant conjuncts/statements.
+Analyze the "tiger" trace. Construct some trace formula for the tiger trace. Check satisfiability of this trace formula. Use interpolants or an unsatisfiable core to find the relevant conjuncts/statements.
 
 Naive approach:
-Construct flow insensitive trace formula for tiger trace check satisfiability.
+Construct the flow insensitive trace formula for the tiger trace; check satisfiability.
 
-
-Two shortcomings for naive approach:
- 1. works only if tiger trace is infeasible (cases where error trace is 
-feasible iff tiger trace is infeasible)
- 2. naive approach is not flow-sensitive 
-
+Two shortcomings of the naive approach:
+ 1. works only if tiger trace is infeasible (cases where error trace is feasible iff tiger trace is infeasible?)
+ 2. naive approach is not flow-sensitive
 
 How to address these shortcomings:
- 1. do not analyze solely the tiger trace but analyze tiger trace + precondition, namely the weakest precondition wp(false, tiger-trace). Because wp(false, tiger-trace) together with the tiger trace is infeasible.
- 2. use flow-sensitive trace formula 
+ 1. Do not analyze solely the tiger trace but analyze tiger trace + precondition, namely the weakest precondition wp(false, tiger-trace). Because wp(false, tiger-trace) together with the tiger trace is infeasible.
+ 2. Use the flow-sensitive trace formula.
