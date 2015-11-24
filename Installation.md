@@ -29,7 +29,9 @@ The Ultimate sources have to be loaded into Eclipse ("ULTIMATE" is used as a abb
  * Creating a workspace for ULTIMATE
    * Eclipse asks for a '''workspace''' at first start, you '''must give the directory ULTIMATE/source'''. If Eclipse should not ask or if one would add a new environment to an already existing installation, it can be found in "File->Switch Workspace"
    * Chose "File->Import->General->Existing Projects into Workspace"
-   * In "select root directory", use the directory ULTIMATE/source. In "Projects", a longer list should be visible, where everything should be checked. Here you can click on "Finish".
+   * In "select root directory", use the directory ULTIMATE/source. In "Projects", a longer list should be visible.
+   * Check everything except "Website" and "WebsiteEclipseBridge".
+   * Click on "Finish".
 
 Now, the "Package Explorer" should be filled with some existing projects.
 
