@@ -11,12 +11,9 @@ Install the following software packages
 When you first start Eclipse, create some workspace (not the Ultimate Workspace). **You need to prepare Eclipse first, or else it will mess up your Ultimate Workspace settings.** 
 
 You need additional software installed in Eclipse. Install it with "Help" -> "Install New Software..."
- * From "Luna - http://download.eclipse.org/releases/luna" 
-  * C/C++ Development Tools	(version as of time of writing: 8.6.0.xxx)
-  * C/C++ Development Tools SDK	(version as of time of writing: 8.6.0.xxx)
-
-You also need additional m2e connectors. Open the m2e Marketplace with "Window" -> "Preferences" -> "Maven" -> "Discovery" -> "Open Catalog"
- * Search and Install "Tycho Configurator"
+ * From "Mars - http://download.eclipse.org/releases/mars" 
+  * C/C++ Development Tools	(version as of time of writing: 8.8.0.xxx)
+  * C/C++ Development Tools SDK	(version as of time of writing: 8.8.0.xxx)
 
 Now your Installed Software should look like this: 
 
