@@ -33,6 +33,8 @@ The Ultimate sources have to be loaded into Eclipse ("ULTIMATE" is used as a abb
 
 Now, the "Package Explorer" should be filled with some existing projects.
 
+If you cannot build Ultimate because most of the projects have errors, check the [Troubleshooting](Troubleshooting) section of the Wiki. 
+
 ## Create Run Configuration 
  * Open the project "BA_SiteRepository" 
  * Open the file `Debug-E4.product` (resp. `Debug-E3.product` if you use Eclipse 3)
