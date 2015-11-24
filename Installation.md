@@ -19,6 +19,9 @@ Now your Installed Software should look like this:
 
 ![](https://github.com/ultimate-pa/ultimate/wiki/img/ultimate-kepler-sw.png)
 
+You also need additional m2e connectors. Open the m2e Marketplace with "Window" -> "Preferences" -> "Maven" -> "Discovery" -> "Open Catalog"
+ * Search and Install "Tycho Configurator"
+
 Please also note the [Eclipse Settings](#eclipse-settings) below.
 
 ## Create Ultimate Workspace 
