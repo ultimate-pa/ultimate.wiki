@@ -45,7 +45,7 @@ If you cannot build Ultimate because most of the projects have errors, check the
   * Click "Synchronize"
   * Click "Launch an Eclipse application"
 
-As a result, Ultimate with Debug View should start and you should have an entry in your Run Configurations and Run Hisory that you can use to run Ultimate from here on. 
+As a result, Ultimate with Debug View should start and you should have an entry in your Run Configurations and Run History that you can use to run Ultimate from here on. 
   
 For different Configurations (e.g. Console or CDT Plugin), ask your advisor. 
 
@@ -70,4 +70,4 @@ To prevent Eclipse from generating own .gitignore files for each project, we rec
 ![](https://github.com/ultimate-pa/ultimate/wiki/img/gitignores.png)
 
 ### Note
-Dont forget to add new developers to the Ultimate mailing list (see [[Add developers|AddDeveloper]]).
+Do not forget to add new developers to the Ultimate mailing list (see [[Add developers|AddDeveloper]]).
