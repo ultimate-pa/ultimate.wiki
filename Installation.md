@@ -2,7 +2,7 @@
 
 ## Prerequisites 
 Install the following software packages
- * [Eclipse for RCP/Plugin Developers](http://www.eclipse.org/downloads)
+ * [Eclipse for RCP/Plugin Developers](http://www.eclipse.org/downloads) (we highly advise you to not use the Ooomph installer)
  * Java JDK (1.8) - note: Java JRE is not sufficient
  * [Maven (>3.0)](http://maven.apache.org/download.cgi)
  * A working copy of Ultimate
@@ -14,7 +14,7 @@ You need additional software installed in Eclipse. Install it with "Help" -> "In
  * From "Mars - http://download.eclipse.org/releases/mars" 
   * C/C++ Development Tools	(version as of time of writing: 8.8.0.xxx)
   * C/C++ Development Tools SDK	(version as of time of writing: 8.8.0.xxx)
-  * m2e - Maven Integration for Eclipse (includes Incubating components) (version as of time of writing: 1.6.2.xxx)
+  * m2e - Maven Integration for Eclipse (includes Incubating components) (version as of time of writing: 1.6.2.xxx) (automatically included for some versions of Eclipse)
 
 You also need additional m2e connectors. Open the m2e Marketplace with "Window" -> "Preferences" -> "Maven" -> "Discovery" -> "Open Catalog"
  * Search and Install "Tycho Configurator"
