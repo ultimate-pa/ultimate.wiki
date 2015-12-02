@@ -15,12 +15,12 @@ You need additional software installed in Eclipse. Install it with "Help" -> "In
   * C/C++ Development Tools	(version as of time of writing: 8.8.0.xxx)
   * C/C++ Development Tools SDK	(version as of time of writing: 8.8.0.xxx)
 
+You also need additional m2e connectors. Open the m2e Marketplace with "Window" -> "Preferences" -> "Maven" -> "Discovery" -> "Open Catalog"
+ * Search and Install "Tycho Configurator"
+
 Now your Installed Software should look like this: 
 
 ![](https://github.com/ultimate-pa/ultimate/wiki/img/ultimate-kepler-sw.png)
-
-You also need additional m2e connectors. Open the m2e Marketplace with "Window" -> "Preferences" -> "Maven" -> "Discovery" -> "Open Catalog"
- * Search and Install "Tycho Configurator"
 
 Please also note the [Eclipse Settings](#eclipse-settings) below.
 
