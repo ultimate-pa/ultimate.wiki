@@ -2,7 +2,7 @@
 
 ## Prerequisites 
 Install the following software packages
- * [Eclipse for RCP/Plugin Developers](http://www.eclipse.org/downloads) (we highly advise you to not use the Oomph! installer)
+ * [Eclipse for RCP/Plugin Developers](http://www.eclipse.org/downloads) 
  * Java JDK (1.8) - note: Java JRE is not sufficient
  * [Maven (>3.0)](http://maven.apache.org/download.cgi)
  * A working copy of Ultimate
