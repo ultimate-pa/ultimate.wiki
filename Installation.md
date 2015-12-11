@@ -19,9 +19,9 @@ You need additional software installed in Eclipse. Install it with "Help" -> "In
 You also need additional m2e connectors. Open the m2e Marketplace with "Window" -> "Preferences" -> "Maven" -> "Discovery" -> "Open Catalog"
  * Search and Install "Tycho Configurator"
 
-Now your Installed Software should look like this: 
+Now your Installed Software should look like this (it may be missing the Oomph Setup plugin, depending on which installer you used): 
 
-![](https://github.com/ultimate-pa/ultimate/wiki/img/ultimate-kepler-sw.png)
+![](https://github.com/ultimate-pa/ultimate/wiki/img/ultimate-mars-sw.png)
 
 Please also note the [Eclipse Settings](#eclipse-settings) below.
 
