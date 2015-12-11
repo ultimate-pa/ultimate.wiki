@@ -117,4 +117,4 @@ How to address these shortcomings:
  2. Use the flow-sensitive trace formula.
 
 Obstacle: Algorithm (from the paper) is only defined for traces that contain additional control flow information (if, endif, ...).
-Task: Extend the algorithm to traces without control flow information (e.g., traces that orginate from program with gotos).
+Task: Develop a new algorithm for traces without control flow information (e.g., traces that orginate from program with gotos).
