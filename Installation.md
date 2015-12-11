@@ -7,7 +7,7 @@ Install the following software packages
  * [Maven (>3.0)](http://maven.apache.org/download.cgi)
  * A working copy of Ultimate
 
-### Windows ###
+### Windows
 On Windows, the Oracle JDK installation does not set the PATH variable correctly. Thus, you need to add the directory &lt;JDK-install-path&gt;/bin to your PATH variable.
 
 ## Prepare Eclipse 
