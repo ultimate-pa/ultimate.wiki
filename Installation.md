@@ -28,10 +28,10 @@ Please also note the [Eclipse Settings](#eclipse-settings) below.
 ## Create Ultimate Workspace 
 The Ultimate sources have to be loaded into Eclipse ("ULTIMATE" is used as a abbreviation for the Ultimate trunk directory):
  * Creating a workspace for ULTIMATE
-   * Eclipse asks for a '''workspace''' at first start, you '''must give the directory ULTIMATE/source'''. If Eclipse should not ask or if one would add a new environment to an already existing installation, it can be found in "File->Switch Workspace"
-   * Chose "File->Import->General->Existing Projects into Workspace"
-   * In "select root directory", use the directory ULTIMATE/source. In "Projects", a longer list should be visible.
-   * Check everything except "Website" and "WebsiteEclipseBridge".
+   * Eclipse asks you to choose a _workspace_ at startup. Use the directory "ULTIMATE/source". If the "Workspace Launcher" dialog is not shown, it can be found by selecting "File -> Switch Workspace".
+   * Choose "File -> Import -> General -> Existing Projects into Workspace".
+   * In "Select root directory", use the directory "ULTIMATE/source". In "Projects", a list of available projects should appear.
+   * Select everything except "Website" and "WebsiteEclipseBridge".
    * Click on "Finish".
 
 Now, the "Package Explorer" should be filled with some existing projects.
