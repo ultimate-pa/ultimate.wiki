@@ -6,7 +6,10 @@ Install the following software packages
  * Java JDK (1.8) - note: Java JRE is not sufficient
  * [Maven (>3.0)](http://maven.apache.org/download.cgi)
  * A working copy of Ultimate
- 
+
+### Windows ###
+On Windows, the Oracle JDK installation does not set the PATH variable correctly. Thus, you need to add the directory &lt;JDK-install-path&gt;/bin to your PATH variable.
+
 ## Prepare Eclipse 
 When you first start Eclipse, create some workspace (not the Ultimate Workspace). **You need to prepare Eclipse first, or else it will mess up your Ultimate Workspace settings.** 
 
