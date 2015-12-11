@@ -113,5 +113,7 @@ Two shortcomings of the naive approach:
  2. naive approach is not flow-sensitive
 
 How to address these shortcomings:
- 1. Do not analyze solely the tiger trace but analyze tiger trace + precondition, namely the weakest precondition wp(false, tiger-trace). Because wp(false, tiger-trace) together with the tiger trace is infeasible.
+ 1. Do not analyze solely the tiger trace but analyze tiger trace + precondition, namely the weakest precondition wp(false, error-trace). Because not(wp(false, error-trace)) together with the tiger trace is infeasible.
  2. Use the flow-sensitive trace formula.
+
+
