@@ -4,11 +4,17 @@ If you only want to build and use Ultimate, maybe to run your own experiments, u
 If you have any questions, do not hesitate and write a mail to one of the tool authors or to our mailing list 
 [ultimate@informatik.uni-freiburg.de](mailto://ultimate@informatik.uni-freiburg.de).
 
-## Build
+## Building Ultimate
 ### Prerequisites 
+ * Java JDK (1.8) - note: Java JRE is not sufficient
+ * [Maven (>3.0)](http://maven.apache.org/download.cgi)
 
-* Checkout Ultimate to Ultimate/
-* cd Ultimate/trunk/source/BA_MavenParentUltimate
-* mvn install -Pmaterialize
+### Build
+* Checkout Ultimate to ``ultimate/``
+* ``cd ultimate/trunk/source/BA_MavenParentUltimate``
+* ``mvn install -Pmaterialize``
 
-Now you can find various binaries 
+Now you can find binaries for various platforms, architectures and tools in ``ultimate/trunk/source/BA_SiteRepository/target/products``. 
+
+## Usage
+_Coming soon_
