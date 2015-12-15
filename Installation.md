@@ -1,5 +1,5 @@
 # Download and Installation
-This page explains how you setup a development environment for Ultimate. If you only want to produce a binary and use some of the tools, please have a look at [Build and Usage](Build).
+This page explains how you setup a development environment for Ultimate. If you only want to produce a binary and use some of the tools, please have a look at [Build and Usage](Usage).
 
 ## Prerequisites 
 Install the following software packages
