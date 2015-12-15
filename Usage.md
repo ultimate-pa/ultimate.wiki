@@ -5,7 +5,9 @@ If you have any questions, do not hesitate and write a mail to one of the tool a
 [ultimate@informatik.uni-freiburg.de](mailto://ultimate@informatik.uni-freiburg.de).
 
 ## Building Ultimate
-### Prerequisites 
+Note: Ultimate should run on all major platforms (Windows, Linux, MacOS). 
+
+### Build Prerequisites 
  * Java JDK (1.8) - note: Java JRE is not sufficient
  * [Maven (>3.0)](http://maven.apache.org/download.cgi)
 
