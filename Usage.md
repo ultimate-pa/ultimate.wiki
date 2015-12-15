@@ -5,7 +5,7 @@ If you have any questions, do not hesitate and write a mail to one of the tool a
 [ultimate@informatik.uni-freiburg.de](mailto://ultimate@informatik.uni-freiburg.de).
 
 ## Building Ultimate
-Note: Ultimate should run on all major platforms (Windows, Linux, MacOS). 
+Ultimate should run on all major platforms (Windows, Linux, MacOS) and the build process is always the same. 
 
 ### Build Prerequisites 
  * Java JDK (1.8) - note: Java JRE is not sufficient
