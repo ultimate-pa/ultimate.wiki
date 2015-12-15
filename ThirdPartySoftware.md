@@ -108,7 +108,7 @@ We should avoid to ship the VccPrelude.
 
 
 ## Z3 
-As far as I (Matthias) know, Z3 is not in the repository any more and we are not planning to add Z3!
+As far as I (Matthias) know, Z3 is not in the repository any more and we are not planning to add Z3. 
 
 
 ## ThirdPartySoftware used in WebInterface
