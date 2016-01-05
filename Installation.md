@@ -3,7 +3,7 @@ This page explains how you setup a development environment for Ultimate. If you 
 
 ## Prerequisites 
 Install the following software packages
- * [Eclipse for RCP/Plugin Developers](http://www.eclipse.org/downloads) 
+ * [Eclipse for RCP/Plugin Developers](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/mars1) 
  * Java JDK (1.8) - note: Java JRE is not sufficient
  * [Maven (>3.0)](http://maven.apache.org/download.cgi)
  * A working copy of Ultimate
@@ -12,7 +12,7 @@ Install the following software packages
 When you first start Eclipse, create some workspace (not the Ultimate Workspace). **You need to prepare Eclipse first, or else it will mess up your Ultimate Workspace settings.** 
 
 You need additional software installed in Eclipse. Install it with "Help" -> "Install New Software..."
- * From "Mars - http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/mars1" 
+ * From "Mars - http://download.eclipse.org/releases/mars" 
   * C/C++ Development Tools	(version as of time of writing: 8.8.0.xxx)
   * C/C++ Development Tools SDK	(version as of time of writing: 8.8.0.xxx)
   * m2e - Maven Integration for Eclipse (includes Incubating components) (version as of time of writing: 1.6.2.xxx) (automatically included for some versions of Eclipse)
