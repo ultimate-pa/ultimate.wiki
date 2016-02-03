@@ -5,10 +5,6 @@ Liste möglicher zukünftiger (teilweise noch nicht ausgereifter) Projekte.
 Scheitert die Verifikation soll der Benutzer Rückmeldung bekommen was für das Tool schwierig war sodass der Benutzer mit Annotationen (z.B. Schleifeninvarianten) nachhelfen kann. Das Projekt wurde in Ultimate Besprechung am 2.5.2014 lange und emotional disskutiert. Ich glaube wir gehen es vorerst lieber nicht an.
 
 
-## Automatenbasierte Regression Verification (Matthias) 
-Schreibe Interpolantenautomaten in Datei. Nutze Interpolantenautomaten wieder wenn ein ähnliches Programm (Z.B. gleiches Programm nach Patch) verifiziert wird.
-
-
 ## Vergleich mit anderen Automatenbibliotheken (Matthias) 
 Mache, dass wir ein Format, dass auch das Tool Goal kann ein/und auslesen können.
 
