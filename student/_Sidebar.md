@@ -1,4 +1,4 @@
  * [[Home]]
- * **Projects**
+ * **[[Projects|Student-Projects]]**
   * [[Available-Student-Projects]]
   * [[Projekte]]
