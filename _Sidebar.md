@@ -14,4 +14,5 @@
   * [[Our Boogie dialect|Boogie]]
  * **Project Topics**
   * [[Available|Available Project Topics]]
+  * [[In Progress|Project Topics in Progress]]
   * [[Old student projects (partly german)|Projekte]]
