@@ -12,6 +12,6 @@
  * **Documentation**
   * [[Build and Usage|Usage]]
   * [[Our Boogie dialect|Boogie]]
- * **Student projects**
+ * **Students**
   * [[Available student projects|Available-Student-Projects]]
   * [[Old student projects (partly german)|Projekte]]
