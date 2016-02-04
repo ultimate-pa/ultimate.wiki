@@ -13,5 +13,5 @@
   * [[Build and Usage|Usage]]
   * [[Our Boogie dialect|Boogie]]
  * **Project Topics**
-  * [[Available student projects|Available-Student-Projects]]
+  * [[Available|Available]]
   * [[Old student projects (partly german)|Projekte]]
