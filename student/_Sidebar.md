@@ -1,1 +1,4 @@
-An initial student sidebar
+ * [[Home]]
+ * **Projects**
+  * [[Available-Student-Projects]]
+  * [[Projekte]]
