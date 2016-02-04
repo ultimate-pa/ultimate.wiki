@@ -15,4 +15,5 @@
  * **Project Topics**
   * [[Available|Available Project Topics]]
   * [[In Progress|Project Topics in Progress]]
+  * [[Finished|Finished Project Topics]]
   * [[Old student projects (partly german)|Projekte]]
