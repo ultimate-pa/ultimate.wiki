@@ -1,5 +1,5 @@
  * [[Home]]
- * **Ultimate development**
+ * **Ultimate Development**
   * [[Download and Installation|Installation]]
   * [[Troubleshooting]]
   * [[Third party software shipped with Ultimate|ThirdPartySoftware]]
@@ -12,6 +12,6 @@
  * **Documentation**
   * [[Build and Usage|Usage]]
   * [[Our Boogie dialect|Boogie]]
- * **Students**
+ * **Project Topics**
   * [[Available student projects|Available-Student-Projects]]
   * [[Old student projects (partly german)|Projekte]]
