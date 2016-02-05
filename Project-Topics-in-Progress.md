@@ -1,5 +1,5 @@
 ## Error Invariants
-[Christian]() and [Matthias](https://github.com/Heizmann) 
+[Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schilling/) and [Matthias](https://github.com/Heizmann) 
 Motivation/Applications:
  - Analyzing an error trace helps a programmer understand the reason for an error.
  - Checking overapproximation in traces is relevant for an error.
