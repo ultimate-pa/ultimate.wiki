@@ -62,9 +62,6 @@ Wir haben eine neue Website, aber immer noch keine Anbindung an Rise4Fun
 ## Spaß mit AFAs (Alex) 
  - Paralleles Program in einen AFA-Programautomaten übersetzen
 
-## Spaß mit Baumautomaten (Alex)  
- - ???
-
 ## Frontends verbessern (Alex, Daniel) 
  - CLI Interface sollte Java Options benutzen und nicht so schwierig zu erweitern sein (z.B. Witness Checking) -- nett wäre auch, wenn man Optionen auf der Commandline setzten könnte. 
  - CDT Interface ist seit der Rückübersetzungsveränderung nicht mehr so richtig angepasst worden. Da wäre (a) Eclipse Update nett, (b), Maintainence notwendig (erstmal so, das alles wieder läuft) 
