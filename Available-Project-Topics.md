@@ -11,7 +11,7 @@ Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schil
 
 Extend ''2005 SIAMCOMP - Etessami, Wilke, Schuller - Fair Simulation Relations, Parity Games, and State Space Reduction for Buchi Automata'' to nested word automata.
 
-## Tree Automata
+## Follow-up: Implementation of Tree Automata
 Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schilling/)
 
 In a previous project we have laid the grounds for tree automata in our automata library.
