@@ -22,12 +22,6 @@ Eine auch mit Bitvektoren. Verwende entweder SMT Bitvektoren oder explizites Bit
 Erweitere das LBE so, dass es mit LTL und Nebenläufigen Programmen noch Sound ist.
 
 
-## Minimierung von Büchi Nested Word Automaten (Matthias) 
-Erweitere
-''2005SIAMCOMP - Etessami,Wilke,Schuller - Fair Simulation Relations, Parity Games, and State Space Reduction for Buchi Automata''
-auf Nested Word Automaten
-
-
 ## Integral Hull (Matthias) 
 Berechne Integral Hull für Polyeder welche Transitionsrelationen beschreiben. Bringt und Vollständigkeit bei Synthese von Rankingfunktionen für Integer
 [http://openaccess.city.ac.uk/1702/ Integer polyhedra for program analysis]
@@ -84,6 +78,12 @@ Wir haben eine neue Website, aber immer noch keine Anbindung an Rise4Fun
  - C to Boogie Übersetzung: ACSL Unterstützung verbessern
   - Möglichst systematisch den ACSL-Standard durcharbeiten und in unserer Übersetzung umsetzen. Was machen wir mit Pointer dereferences?
 
+
+
+## Minimierung von Büchi Nested Word Automaten (Matthias) 
+Erweitere
+''2005SIAMCOMP - Etessami,Wilke,Schuller - Fair Simulation Relations, Parity Games, and State Space Reduction for Buchi Automata''
+auf Nested Word Automaten
 
 
 ## Error Invariants (Christian and Matthias) 
