@@ -28,3 +28,23 @@ How to address these shortcomings:
 
 - Obstacle: Algorithm (from the paper) is only defined for traces that contain additional control flow information (if, endif, ...).
 - Task: Develop a new algorithm for traces without control flow information (e.g., traces that orginate from program with gotos).
+
+## Basic Implementation of Tree Automata
+Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schilling/)
+
+In this project we implement tree automata in our automata library. For this we first need a data structure for trees and extend our parser appropriately. Then we need an automaton representation. Finally, we need an emptiness check as the first basic operation on tree automata.
+
+## Minimization of Nested Word Automata by Reduction to (Max)SAT
+Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schilling/) and [Matthias](https://github.com/Heizmann)
+
+In this project we encode the minimization problem for nested word automata (NWA) as a (propositional) logical formula. Any satisfying assignment corresponds to a quotienting of an equivalent NWA. A minimal NWA (with respect to this technique) can then be achieved from a satisfying assignment with a maximum number of ''true'' assignments.
+
+## Delta Debugger for Model Checkers of C Programs
+Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schilling/)
+
+Motivation:
+A common problem for model checker developers is that if a bug occurs, this often happens while analyzing a big and complicated C program. It may then be hard to find the cause of the bug quickly.
+
+Delta debugging is a technique to reduce the size of the C program while still preserving the bug.
+
+In this project we develop a delta debugger for model checkers which reduces the size of a C program.
