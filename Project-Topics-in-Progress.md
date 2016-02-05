@@ -48,3 +48,8 @@ A common problem for model checker developers is that if a bug occurs, this ofte
 Delta debugging is a technique to reduce the size of the C program while still preserving the bug.
 
 In this project we develop a delta debugger for model checkers which reduces the size of a C program.
+
+## Static Heap Separation through Pointer Analysis
+Contact: [Alexander](http://swt.informatik.uni-freiburg.de/staff/nutz)
+
+The memory model that is currently used by the C-to-Boogie-translation represents C's heap as one large Boogie array (to be precise one per Boogie type). This can cause inefficiency in various places in the verification. We want to apply pointer analysis to be able to split the heap representation into many arrays where we can always be sure which pointer accesses which array.
