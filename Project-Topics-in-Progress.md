@@ -43,7 +43,7 @@ In this project we encode the minimization problem for nested word automata (NWA
 Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schilling/)
 
 Motivation:
-A common problem for model checker developers is that if a bug occurs, this often happens while analyzing a big and complicated C program. It may then be hard to find the cause of the bug quickly.
+A common problem for model checker developers is that if a bug occurs, this often happens while analyzing a big and complicated C program. It may then be hard to find the cause of the bug - at least it is very tedious and time-consuming.
 
 Delta debugging is a technique to reduce the size of the C program while still preserving the bug.
 
