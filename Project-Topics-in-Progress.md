@@ -29,7 +29,7 @@ How to address these shortcomings:
 - Obstacle: Algorithm (from the paper) is only defined for traces that contain additional control flow information (if, endif, ...).
 - Task: Develop a new algorithm for traces without control flow information (e.g., traces that orginate from program with gotos).
 
-## Basic Implementation of Tree Automata
+## Implementation of Tree Automata
 Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schilling/)
 
 In this project we implement tree automata in our automata library. For this we first need a data structure for trees and extend our parser appropriately. Then we need an automaton representation. Finally, we need an emptiness check as the first basic operation on tree automata.
