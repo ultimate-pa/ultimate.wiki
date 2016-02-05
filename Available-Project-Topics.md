@@ -9,7 +9,7 @@ We already have a preliminary version of an [Eclipse CDT](https://eclipse.org/cd
 ## Minimization of Büchi Nested Word Automata
 Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schilling/) and [Matthias](https://github.com/Heizmann)
 
-Extend ''2005SIAMCOMP - Etessami,Wilke,Schuller - Fair Simulation Relations, Parity Games, and State Space Reduction for Buchi Automata'' to nested word automata.
+Extend ''2005 SIAMCOMP - Etessami, Wilke, Schuller - Fair Simulation Relations, Parity Games, and State Space Reduction for Buchi Automata'' to nested word automata.
 
 ## Tree Automata
 Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schilling/)
