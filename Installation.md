@@ -56,6 +56,7 @@ For different Configurations (e.g. Console or CDT Plugin), ask your advisor.
  * Write in field "VM Arguments": -Xmx4096M -Xms1024M
  * The first argument sets the maximum heap size to 4096M (mega byte) and the second one the initial heap size to 1024M.
  * Never forget the M, otherwise Java uses bytes.
+ * `-agentlib:hprof=depth=7,cpu=samples` can be used for profiling.
  * for more options see [http://stas-blogspot.blogspot.de/2011/07/most-complete-list-of-xx-options-for.html] or 
   * use java -XX:+PrintFlagsFinal to print available -XX options. 
   * More diagnostic and experimental options can be added to list with following options: 
