@@ -1,9 +1,14 @@
+This is not a list of elaborated project/thesis proposals. It is rather a list of possible topics together with ideas how to realize them. 
+
+For students of the University of Freiburg: Most of these topics can also result in a Bachelor Project, a Bachelor Thesis, a Master Laboratory, a Master Project, as well as a Master Thesis. If you are interested please contact us and we will discuss together how to adapt the topic accordingly.
+
 ## Automata Based Regression Verification
 Contact: [Matthias](https://github.com/Heizmann)
 
 Write interpolant automata to file. Use these interpolant automata for the verification of similar programs (e.g., the same program to which a patch was applied).
 
 ## CDT interface for Ultimate
+Contact: Daniel and [Matthias](https://github.com/Heizmann)
 We already have a preliminary version of an [Eclipse CDT](https://eclipse.org/cdt/) interface that works with old versions of Eclipse. Adapt our interface to recent version of Eclipse and improve it.
 
 ## Minimization of Büchi Nested Word Automata
