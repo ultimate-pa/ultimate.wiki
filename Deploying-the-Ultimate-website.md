@@ -9,5 +9,5 @@
        Right-click on project Website -> Export.. -> Web/WAR file  
        (choose some temporary destination for the file, the file must be named "Website.war")  
 * Deploy the packages:   
-    scp both files to the tomcat webapps folder:
-    scp WebsiteEclipseBridge.war Website.war root@monteverdi.informatik.uni-freiburg.de:/var/lib/tomcat-7-ultimate/webapps
+    * scp both files to the tomcat webapps folder: (overwriting the old ones)
+      monteverdi.informatik.uni-freiburg.de:/var/lib/tomcat-7-ultimate/webapps
