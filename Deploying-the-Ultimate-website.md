@@ -1,5 +1,5 @@
 * Undeploy current server 
-    ** go to https://monteverdi.informatik.uni-freiburg.de/tomcat/ -> Manager App  
+    * go to https://monteverdi.informatik.uni-freiburg.de/tomcat/ -> Manager App  
     Click "undeploy" for the rows "Website" and "WebsiteEclipseBridge"
 *Build the packages
  * build warproduct for WebsiteEclipseBridge  
