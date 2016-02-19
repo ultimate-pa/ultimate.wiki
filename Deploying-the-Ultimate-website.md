@@ -1,7 +1,7 @@
-Undeploy current server 
- * go to https://monteverdi.informatik.uni-freiburg.de/tomcat/ -> Manager App  
-   Click "undeploy" for the rows "Website" and "WebsiteEclipseBridge"
-Build the packages
+* Undeploy current server 
+    ** go to https://monteverdi.informatik.uni-freiburg.de/tomcat/ -> Manager App  
+    Click "undeploy" for the rows "Website" and "WebsiteEclipseBridge"
+*Build the packages
  * build warproduct for WebsiteEclipseBridge  
    WebEcliseBridge/WebsiteEclipseBridge.warproduct -> "Use the Eclipse WAR product export wizard ..."  
    (choose some temporary destination for the file, the file must be named "WebsiteEclipseBridge.war")  
