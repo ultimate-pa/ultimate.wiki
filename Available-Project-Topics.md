@@ -43,9 +43,7 @@ The latter transformation is already implemented. Task: implement the first tran
 
 ## A Sound but Efficient Extension of the Hoenicke-Lindenmann Memory Model
 Contact:  [Matthias](https://github.com/Heizmann)
-
 ### Motivation
-
 Our x86 computers store data bytewise. E.g., if a program writes the unsigned 
 int 259 at the address ADDR, the computer will store only the least significant 
 eight bit (here 3 in decimal representation) at ADDR and the next eight bit 
@@ -65,15 +63,14 @@ data from ADDR+1 (because we stored nothing here).
 See [HoenickeLindenmannConcessions01.c](https://github.com/ultimate-pa/ultimate/blob/e1d141bef1746c16d17de51d66ec50e874e45419/trunk/examples/programs/toy/HoenickeLindenmannConcessions01.c)
 for an example
 
-
 ### Basic Idea
-
 Do not store only the integer values in a data array. Use additionally an 
 OrigAddress array and a TypeSize array. The indices of both arrays are 
 addresses. The values of OrigAddress are non-positive integers, the values of 
 TypeSize are positive integers.
 In the OrigAddress array we store how far the real data is displaced. E.g., if 
 we store an int (bytesize four) at ADDR, we also store
+
     OrigAddress[ADDR]:=0
     OrigAddress[ADDR+1]:=-1
     OrigAddress[ADDR+2]:=-2
@@ -81,19 +78,18 @@ we store an int (bytesize four) at ADDR, we also store
 In the TypeSize array we store how many memory cells would be occupied by the
 naive memory model. E.g., if we store an int (bytesize four) at ADDR, we also 
 store
+
     TypeSize[ADDR]:=4
 These three arrays will allow us to compute the exact data for each address in 
 a way that does not require composition/decomposition to bytes in most cases.
 
-
 ### Optimization
-
 Take care that the control flow graph has two parallel edges for reading data.
-One for the simple case (OrigAddress[ADDR]==0) and one for the case where we 
+One for the simple case `(OrigAddress[ADDR]==0)` and one for the case where we 
 have to compose bytes.
 
 Take care that the control flow graph has two parallel edges for storing data.
-One for the simple case (OrigAddress[ADDR]==0 || size >=TypeSize[ADDR] ) and 
+One for the simple case `(OrigAddress[ADDR]==0 || size >=TypeSize[ADDR] )` and 
 one for the case where we have to decompose into bytes.
 
 Nice feature of traces that contain at least one simple-case-edge:
@@ -107,12 +103,42 @@ In case the decomposition of integers to bytes would be too costly we could
 overapproximate data operations in the non-simple case edges. We would loose 
 precision but we would still be sound.
 
-
 ### Obstacles
-
 We have to initialize the OrigAddress array with zeros. We can do this using 
 the following assume statement at the beginning of the program.
+
     forall i OrigAddress[i]==0
 However, quantifiers are very expensive!
 
 We have much more array operations than before.
+
+# Verification of Portable C Code
+Contact:  [Matthias](https://github.com/Heizmann)
+
+Once, we had a C2Boogie translation that was independent of type sizes (e.g., 
+sizeof(long) is not fixed to 4 bytes).
+We discontinued the support for this setting for good reasons:
+1. Unsound in the SV-COMP
+2. Introduces nonlinear arithmetic
+3. ... ?
+
+Once, our plan was to check use exactly the semantics of the C standard, and 
+not the semantics of common compilers/architectures (e.g., if some operation 
+is implementation defined we should just havoc the resulting variable)
+We discontinued the support for this for good reasons:
+A lot of nondeterminism is expensive.
+
+
+It seems to me that other tool try to become more implementation specific.
+
+Let us don't play (only) where the elephants dance.
+
+Furthermore, other tools might not check portable code, because they have 
+problems that we don't have.
+- We can deal with nonlinear arithmetic.
+- Our C2Boogie translation is quite flexible.
+- Our model checker can deal with a lot of nondeterminism.
+
+I think we can write a nice paper in which we explain how ultimate finds bug in 
+code that should strictly follow the C standard and that was meant to be 
+portable.
