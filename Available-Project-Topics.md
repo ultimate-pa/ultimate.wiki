@@ -21,3 +21,22 @@ Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schil
 
 In a previous project we have laid the grounds for tree automata in our automata library.
 In this project we want to implement standard algorithms such as intersection, difference, determinization, etc. for tree automata.
+
+## Use Modulo Arithmetic to Represent Machine Integer Operations
+Contact:  [Matthias](https://github.com/Heizmann)
+
+We have powerful tools for the logical reasoning over mathematical integers and hence we represent integer data types in computer programs by mathematical integers in our analyses.
+However, using mathematical integers is unsound in general since primitive data types usually have a finite number of values. E.g., an `unsigned int` in C can take only values from 0 to 4294967295. Our analysis can be made sound by using one of the following transformations.
+
+1. **The Falke Transformation**
+We transform a C program over primitive data types into a program over mathematical integers. After each arithmetic operation we apply a modulo operation. E.g., if x is an unsigned int the expression `x + 1` is translated to `(x + 1) % 4294967296`.
+2. **The Nutz Transformation**
+We transform a C program over primitive data types into a program over mathematical integers. Before each comparison operation we apply a modulo operation. E.g., if x and y are unsigned ints, the expression `x == y` is  translated to `(x % 4294967296) == (y % 4294967296)`.
+Check the following examples for more details [NutzTransformation01.c](https://github.com/ultimate-pa/ultimate/blob/dev/trunk/examples/programs/regression/c/NutzTransformation01.c) 
+[NutzTransformation02.c](https://github.com/ultimate-pa/ultimate/blob/dev/trunk/examples/programs/regression/c/NutzTransformation02.c) 
+[NutzTransformation03.c](https://github.com/ultimate-pa/ultimate/blob/dev/trunk/examples/programs/regression/c/NutzTransformation03.c) 
+[NutzTransformation04.c](https://github.com/ultimate-pa/ultimate/blob/dev/trunk/examples/programs/regression/c/NutzTransformation04.c) 
+[NutzTransformation05.c](https://github.com/ultimate-pa/ultimate/blob/dev/trunk/examples/programs/regression/c/NutzTransformation05.c) 
+
+The latter transformation is already implemented. Task: implement the first transformation and evaluate both.
+
