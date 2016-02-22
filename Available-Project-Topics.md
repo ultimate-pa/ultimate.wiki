@@ -40,3 +40,79 @@ Check the following examples for more details [NutzTransformation01.c](https://g
 
 The latter transformation is already implemented. Task: implement the first transformation and evaluate both.
 
+
+## A Sound but Efficient Extension of the Hoenicke-Lindenmann Memory Model
+Contact:  [Matthias](https://github.com/Heizmann)
+
+### Motivation
+
+Our x86 computers store data bytewise. E.g., if a program writes the unsigned 
+int 259 at the address ADDR, the computer will store only the least significant 
+eight bit (here 3 in decimal representation) at ADDR and the next eight bit 
+(here 1 in decimal representation) will be stored at ADDR+1.
+
+In a naive model for the memory of the computer we read and store date 
+bytewise. This is very costly, especially if we use integers to represent 
+data. If the program writes the value of an unsigned int variable x at address 
+ADDR we have to use modulo and division operations to get the value of each 
+byte and we store x%256 at ADDR, we store (x/256)%256 at ADDR+1, ...
+
+The Hoenicke-Lindenmann memory model circumvents this problem. Here, the 
+memory is modeled as an array whose indices are addresses and whose values are 
+integers. If the program writes the value of x to ADDR we just store its value 
+at this address in our array. This is unsound, e.g., in the case were we read 
+data from ADDR+1 (because we stored nothing here).
+See [HoenickeLindenmannConcessions01.c](https://github.com/ultimate-pa/ultimate/blob/e1d141bef1746c16d17de51d66ec50e874e45419/trunk/examples/programs/toy/HoenickeLindenmannConcessions01.c)
+for an example
+
+
+### Basic Idea
+
+Do not store only the integer values in a data array. Use additionally an 
+OrigAddress array and a TypeSize array. The indices of both arrays are 
+addresses. The values of OrigAddress are non-positive integers, the values of 
+TypeSize are positive integers.
+In the OrigAddress array we store how far the real data is displaced. E.g., if 
+we store an int (bytesize four) at ADDR, we also store
+    OrigAddress[ADDR]:=0
+    OrigAddress[ADDR+1]:=-1
+    OrigAddress[ADDR+2]:=-2
+    OrigAddress[ADDR+3]:=-3
+In the TypeSize array we store how many memory cells would be occupied by the
+naive memory model. E.g., if we store an int (bytesize four) at ADDR, we also 
+store
+    TypeSize[ADDR]:=4
+These three arrays will allow us to compute the exact data for each address in 
+a way that does not require composition/decomposition to bytes in most cases.
+
+
+### Optimization
+
+Take care that the control flow graph has two parallel edges for reading data.
+One for the simple case (OrigAddress[ADDR]==0) and one for the case where we 
+have to compose bytes.
+
+Take care that the control flow graph has two parallel edges for storing data.
+One for the simple case (OrigAddress[ADDR]==0 || size >=TypeSize[ADDR] ) and 
+one for the case where we have to decompose into bytes.
+
+Nice feature of traces that contain at least one simple-case-edge:
+Will be infeasible in most cases.
+
+Nice feature of traces that contain only simple-case-edges:
+Additional arrays will be irrelevant in most cases and hence not occur in 
+proofs.
+
+In case the decomposition of integers to bytes would be too costly we could 
+overapproximate data operations in the non-simple case edges. We would loose 
+precision but we would still be sound.
+
+
+### Obstacles
+
+We have to initialize the OrigAddress array with zeros. We can do this using 
+the following assume statement at the beginning of the program.
+    forall i OrigAddress[i]==0
+However, quantifiers are very expensive!
+
+We have much more array operations than before.
