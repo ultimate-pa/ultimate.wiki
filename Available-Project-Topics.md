@@ -9,6 +9,7 @@ Write interpolant automata to file. Use these interpolant automata for the verif
 
 # CDT interface for Ultimate
 Contact: Daniel and [Matthias](https://github.com/Heizmann)
+
 We already have a preliminary version of an [Eclipse CDT](https://eclipse.org/cdt/) interface that works with old versions of Eclipse. Adapt our interface to recent version of Eclipse and improve it.
 
 # Minimization of Büchi Nested Word Automata
