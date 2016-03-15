@@ -21,7 +21,8 @@ Ultimate does not compile (perhaps after you updated your working copy or just a
   select Ultimate's trunk/source folder  
   check all new plugins in the list (the ones not greyed out)  
   "Finish"
- * If the initial run configuration screws up, it might be necessary to clear all related files:  
+ * **Clear all related files**  
+  If the initial run configuration screws up, it might be necessary to clear all related files:  
   "Run" pulldown menu->Run configurations...  
   Choose your Run configuration  
   Go to Configuration tab  
