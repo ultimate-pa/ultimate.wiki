@@ -34,11 +34,6 @@ Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schil
 
 In this project we implement tree automata in our automata library. For this we first need a data structure for trees and extend our parser appropriately. Then we need an automaton representation. Finally, we need an emptiness check as the first basic operation on tree automata.
 
-## Minimization of Nested Word Automata by Reduction to (Max)SAT
-Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schilling/) and [Matthias](https://github.com/Heizmann)
-
-In this project we encode the minimization problem for nested word automata (NWA) as a (propositional) logical formula. Any satisfying assignment corresponds to a quotienting of an equivalent NWA. A "minimal" NWA (with respect to this technique) can then be obtained from a satisfying assignment with a maximum number of ''true'' assignments.
-
 ## Delta Debugger for Model Checkers of C Programs
 Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schilling/)
 
@@ -66,7 +61,7 @@ Contact: [Alexander](http://swt.informatik.uni-freiburg.de/staff/nutz)
 
 The memory model that is currently used by the C-to-Boogie-translation represents C's heap as one large Boogie array (to be precise one per Boogie type). This can cause inefficiency in various places in the verification. We want to apply pointer analysis to be able to split the heap representation into many arrays where we can always be sure which pointer accesses which array.
 
-# Minimization of Büchi Nested Word Automata
+## Minimization of Büchi Nested Word Automata
 Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schilling/) and [Matthias](https://github.com/Heizmann)
 
 Extend ''2005 SIAMCOMP - Etessami, Wilke, Schuller - Fair Simulation Relations, Parity Games, and State Space Reduction for Buchi Automata'' to nested word automata.
