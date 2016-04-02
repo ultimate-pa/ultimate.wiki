@@ -65,3 +65,8 @@ In principle, you need not have any knowledge about the C programming language. 
 Contact: [Alexander](http://swt.informatik.uni-freiburg.de/staff/nutz)
 
 The memory model that is currently used by the C-to-Boogie-translation represents C's heap as one large Boogie array (to be precise one per Boogie type). This can cause inefficiency in various places in the verification. We want to apply pointer analysis to be able to split the heap representation into many arrays where we can always be sure which pointer accesses which array.
+
+# Minimization of Büchi Nested Word Automata
+Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schilling/) and [Matthias](https://github.com/Heizmann)
+
+Extend ''2005 SIAMCOMP - Etessami, Wilke, Schuller - Fair Simulation Relations, Parity Games, and State Space Reduction for Buchi Automata'' to nested word automata.
