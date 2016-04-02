@@ -1,6 +1,6 @@
  * [[Home]]
  * **Ultimate Development**
-  * [[Download and Installation|Installation]]
+  * [[Download and installation|Installation]]
   * [[Troubleshooting]]
   * [[Third party software shipped with Ultimate|ThirdPartySoftware]]
   * [[List of contributors|ListOfContributors]]
@@ -10,10 +10,10 @@
   * [[Run JUnit tests from the command line with Maven|Build/RunMavenTests]]
   * [Jenkins](https://monteverdi.informatik.uni-freiburg.de/ci/) and [Sonar](https://monteverdi.informatik.uni-freiburg.de/sonar/)
  * **Documentation**
-  * [[Build and Usage|Usage]]
+  * [[Build and usage|Usage]]
   * [[Our Boogie dialect|Boogie]]
  * **Project Topics**
   * [[Available|Available Project Topics]]
-  * [[In Progress|Project Topics in Progress]]
+  * [[In progress|Project Topics in Progress]]
   * [[Finished|Finished Project Topics]]
   * [[Old student projects (partly German)|Projekte]]
