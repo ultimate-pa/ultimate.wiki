@@ -1,4 +1,4 @@
-## Error Invariants
+## Fault Localization
 Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schilling/) and [Matthias](https://github.com/Heizmann)
 
 ##### Motivation/Applications:
