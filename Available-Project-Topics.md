@@ -107,7 +107,7 @@ However, quantifiers are very expensive!
 
 We have much more array operations than before.
 
-# Verification of Portable C Code
+## Verification of Portable C Code
 Contact:  [Matthias](https://github.com/Heizmann)
 
 Once, we had a C2Boogie translation that was independent of type sizes (e.g., 
