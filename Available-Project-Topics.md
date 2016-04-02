@@ -2,23 +2,23 @@ This is not a list of elaborated project/thesis proposals. It is rather a list o
 
 For students of the University of Freiburg: Most of these topics can also result in a Bachelor Project, a Bachelor Thesis, a Master Laboratory, a Master Project, as well as a Master Thesis. If you are interested please contact us and we will discuss together how to adapt the topic accordingly.
 
-# Automata Based Regression Verification
+## Automata Based Regression Verification
 Contact: [Matthias](https://github.com/Heizmann)
 
 Write interpolant automata to file. Use these interpolant automata for the verification of similar programs (e.g., the same program to which a patch was applied).
 
-# CDT interface for Ultimate
+## CDT interface for Ultimate
 Contact: Daniel and [Matthias](https://github.com/Heizmann)
 
 We already have a preliminary version of an [Eclipse CDT](https://eclipse.org/cdt/) interface that works with old versions of Eclipse. Adapt our interface to recent version of Eclipse and improve it.
 
-# Follow-up: Implementation of Tree Automata
+## Follow-up: Implementation of Tree Automata
 Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schilling/)
 
 In a previous project we have laid the grounds for tree automata in our automata library.
 In this project we want to implement standard algorithms such as intersection, difference, determinization, etc. for tree automata.
 
-# Use Modulo Arithmetic to Represent Machine Integer Operations
+## Use Modulo Arithmetic to Represent Machine Integer Operations
 Contact:  [Matthias](https://github.com/Heizmann)
 
 We have powerful tools for the logical reasoning over mathematical integers and hence we represent integer data types in computer programs by mathematical integers in our analyses.
@@ -36,8 +36,7 @@ Check the following examples for more details [NutzTransformation01.c](https://g
 
 The latter transformation is already implemented. Task: implement the first transformation and evaluate both.
 
-
-# A Sound but Efficient Extension of the Hoenicke-Lindenmann Memory Model
+## A Sound but Efficient Extension of the Hoenicke-Lindenmann Memory Model
 Contact:  [Matthias](https://github.com/Heizmann)
 ### Motivation
 Our x86 computers store data bytewise. E.g., if a program writes the unsigned 
@@ -139,7 +138,7 @@ I think we can write a nice paper in which we explain how ultimate finds bug in
 code that should strictly follow the C standard and that was meant to be 
 portable.
 
-# Implementation of Hybrid Automata Support
+## Implementation of Hybrid Automata Support
 Contact: [Marius](https://github.com/greitsch)
 
 Hybrid automata are a way to model real-world cyber-physical systems. A hybrid automaton is essentially a non-deterministic automaton, where - in addition - the locations contain invariants over the automaton's variables and some description of the change of the dynamic variables in form of a differential equation. This way, a hybrid automaton is allowed to stay in some location, instead of taking an enabled transition immediately, as long as the invariant of such location is not violated. Its variables are changed according to the specified dynamics as long as it stays in said location.
@@ -152,7 +151,7 @@ The task of this project is to use the already existing SpaceEx XML parser and t
 
 The goal of this project is to end up with a translation of hybrid automata to Boogie code which in turn can be used to check some properties on. Furthermore, when a property has been checked on the Boogie code, we would like to reason about the original hybrid system. Finally, we would like to compare accuracies, run times, pitfalls, etc. of the Boogie translation and Ultimate analysis process to SpaceEx' analysis to find out where either tool can be improved to provide more precise results.
 
-# Loop Acceleration
+## Loop Acceleration
 Contact:  [Matthias](https://github.com/Heizmann)
 We fail to prove that the following program is incorrect, because we have to unroll the loop 10000 times until we find the error.
 
