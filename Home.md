@@ -17,4 +17,7 @@ This section contains instructions and documentation for users of Ultimate.
  * [[Our Boogie dialect|Boogie]]
 
 ## Students 
- * Neue [[Projekte]]
+ * [[Available|Available-Project-Topics]]
+ * [[In progress|Project-Topics-in-Progress]]
+ * [[Finished|Finished-Project-Topics]]
+ * [[Old student projects (partly German)|Projekte]]
