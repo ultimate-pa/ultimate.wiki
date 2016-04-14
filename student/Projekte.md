@@ -13,10 +13,6 @@ Mache, dass wir ein Format, dass auch das Tool Goal kann ein/und auslesen könne
 Implementiere das Master Projekt von Fabian Reiter
 
 
-## Implementiere support für Bitvektoren (Matthias) 
-Code Block soll mehrere TransFormulas bekommen, die on-demand erzeugt werden.
-Eine auch mit Bitvektoren. Verwende entweder SMT Bitvektoren oder explizites Bit Blasting (Informiere dich vorher über Frankenbit)
-
 
 
 ## Integral Hull (Matthias) 
