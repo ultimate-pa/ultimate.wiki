@@ -18,9 +18,6 @@ Code Block soll mehrere TransFormulas bekommen, die on-demand erzeugt werden.
 Eine auch mit Bitvektoren. Verwende entweder SMT Bitvektoren oder explizites Bit Blasting (Informiere dich vorher über Frankenbit)
 
 
-## Large Block Encoding für LTL und Concurrency (Matthias) 
-Erweitere das LBE so, dass es mit LTL und Nebenläufigen Programmen noch Sound ist.
-
 
 ## Integral Hull (Matthias) 
 Berechne Integral Hull für Polyeder welche Transitionsrelationen beschreiben. Bringt und Vollständigkeit bei Synthese von Rankingfunktionen für Integer
