@@ -154,6 +154,7 @@ The goal of this project is to end up with a translation of hybrid automata to B
 
 ## Loop Acceleration
 Contact:  [Matthias](https://github.com/Heizmann)
+
 We fail to prove that the following program is incorrect, because we have to unroll the loop 10000 times until we find the error.
 
     i := 0;
