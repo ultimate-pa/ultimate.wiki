@@ -1,3 +1,11 @@
+# Goals
+ * Construct an "Automizer for Trees"
+    * i.e. working on Tree Automata instead of NWAs
+ * possible applications
+    * Horn clause solving
+    * Data flow proofs
+
+
 # Components
  * Horn clause file format to Horn Clause Graph
     * Convert Horn clauses (in some text format) to a graph stucture (let's call it HornClauseGraph, HCG)
@@ -11,6 +19,11 @@
     * have a Tree<IHornAction> Object or so
     * Build something like SSA from it
  * Basic data structures
-    * Graph node for Horn Clause Graph
-    * Edge for Horn Clause Graph
-    * 
+    * Graph Node and Edge for Horn Clause Graph
+    * Label for Horn Clause Graph edges
+         * similar to IAction?
+         * carries a TransitionFormula, and what else?
+         * needs a connection to the source nodes/edge components for variable tracking
+    * Tree<Label>
+         * the Trees that the tree automata operate on
+         * represents a ground derivation (in the Horn clause case)
