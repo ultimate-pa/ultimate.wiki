@@ -9,6 +9,7 @@
 # Components
  * Convert Horn clause file format to Horn Clause Graph
     * file format possibly: smtlib2 with set-theory HORN as described in https://github.com/sosy-lab/sv-benchmarks/tree/master/clauses
+     and http://smtlib.cs.uiowa.edu/language.shtml
  * Convert Horn clause graph to Program Tree Automaton
     * Convert the Horn Clause Graph to a Tree Automaton, analogous to the "Program Automaton" in Automizer
  * Adapt CegarLoop from Automizer
