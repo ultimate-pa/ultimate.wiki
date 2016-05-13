@@ -27,3 +27,15 @@
     * Tree<Label>
          * the Trees that the tree automata operate on
          * represents a ground derivation (in the Horn clause case)
+
+# Details of components
+
+## Input format/Parsing
+ Using special SMTLib2 files with the following constraints:
+ * filename ends with .smt2
+ * set-logic command is "(set-logic HORN)"
+ * Syntax of assert statements as in https://github.com/sosy-lab/sv-benchmarks/tree/master/clauses
+ * no push/pop
+ * only one (check-sat) at the end of the file)
+
+ We use SMTInterpol's parser (with a special Script) to convert such a file into a Hypergraph in one shot (not like SMTInterpol, which interleaves parsing with solver activity).
