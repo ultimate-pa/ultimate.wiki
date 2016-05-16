@@ -7,8 +7,8 @@ This is the current (improvised) workflow for adding a fresh plugin to Ultimate.
  * Register the new plugin in in MavenParentUltimate/pom.xml . 
     (If this is not done, the Eclipse build will still work, but Jenkins/Maven will not be able to build Ultimate.)
  * Implement the following methods in NewPlugin.java
+    (If this is not done, the new plugin is not "seen" by the Ultimate plugin loader)
     * getPluginName()
     * getPluginID()
     * getPreferences() (if you want a preference page)
-    (If this is not done, the new plugin is not "seen" by the Ultimate plugin loader)
  * Make sure the new plugin and all its dependencies are loaded in your Eclipse debug configuration.
