@@ -20,20 +20,26 @@ You need additional software installed in Eclipse. Install it with "Help" -> "In
 You also need additional m2e connectors. Open the m2e Marketplace with "Window" -> "Preferences" -> "Maven" -> "Discovery" -> "Open Catalog"
  * Search and Install "Tycho Configurator"
 
-Now your Installed Software should look like this (it may be missing the Oomph Setup plugin, depending on which installer you used): 
+Now your `Installed Software` should look like this (it may be missing the Oomph Setup plugin, depending on which installer you used): 
 
 ![](https://github.com/ultimate-pa/ultimate/wiki/img/ultimate-mars-sw.png)
 
-Please also note the [Eclipse Settings](#eclipse-settings) below.
-
 ## Create Ultimate Workspace 
-The Ultimate sources have to be loaded into Eclipse ("ULTIMATE" is used as a abbreviation for the Ultimate trunk directory):
- * Creating a workspace for ULTIMATE
-   * Eclipse asks you to choose a _workspace_ at startup. Use the directory "ULTIMATE/source". If the "Workspace Launcher" dialog is not shown, it can be found by selecting "File -> Switch Workspace".
-   * Choose "File -> Import -> General -> Existing Projects into Workspace".
-   * In "Select root directory", use the directory "ULTIMATE/source". In "Projects", a list of available projects should appear.
-   * Select everything except "Website" and "WebsiteEclipseBridge".
-   * Click on "Finish".
+The various Ultimate plugins have to be loaded into Eclipse ("ULTIMATE" is used as a abbreviation for the Ultimate trunk directory). First, you have to create a workspace:
+  * Eclipse asks you to choose a _workspace_ at startup. Use the directory "ULTIMATE/source". If the "Workspace Launcher" dialog is not shown, it can be found by selecting "File -> Switch Workspace".
+
+Set preferences in your new workspace: 
+  * [Prevent creation of `.gitignore` files](#Git and Eclipse)
+  * Set Ant properties:
+   * Open the dialog "Window -> Preferences -> Ant -> Runtime"
+   * Go to the tab "Properties" and add the following properties if they are not already there (<name>:=<value>):
+     * `workspacedir`:=`${workspace_loc}`
+
+Import all Ultimate plugins: 
+  * Choose "File -> Import -> General -> Existing Projects into Workspace".
+  * In "Select root directory", use the directory "ULTIMATE/source". In "Projects", a list of available projects should appear.
+  * Select everything except "Website" and "WebsiteEclipseBridge".
+  * Click on "Finish".
 
 Now, the "Package Explorer" should be filled with some existing projects.
 
@@ -41,14 +47,14 @@ If you cannot build Ultimate because most of the projects have errors, check the
 
 ## Create Run Configuration 
  * Open the project "BA_SiteRepository" 
- * Open the file `Debug-E4.product` (resp. `Debug-E3.product` if you use Eclipse 3)
+ * Open the file `Debug-E4.product`
  * In tab "Overview", section "Testing": 
   * Click "Synchronize"
   * Click "Launch an Eclipse application"
 
 As a result, Ultimate with Debug View should start and you should have an entry in your Run Configurations and Run History that you can use to run Ultimate from here on. 
   
-For different Configurations (e.g. Console or CDT Plugin), ask your advisor. 
+Different configurations (e.g. Console or CDT Plugin) can be run in the same way, just select another `.product` file.
 
 ## Custom VM Arguments (e.g. more memory) 
  * Open "Run"->"Run Configurations" dialog 
@@ -63,7 +69,7 @@ For different Configurations (e.g. Console or CDT Plugin), ask your advisor.
    * -XX:+UnlockDiagnosticVMOptions 
    * -XX:+UnlockExperimentalVMOptions (for Sun)
 
-## Eclipse Settings
+## Git and Eclipse
 Eclipse creates its own .gitignore files per project by default. Since we use a global .gitignore file for Ultimate in the root directory of the repository, those generated .gitignore files might interfere with our global ignores, if they are accidentally pushed.
 
 To prevent Eclipse from generating own .gitignore files for each project, we recommend to disable the corresponding option:
@@ -72,4 +78,4 @@ To prevent Eclipse from generating own .gitignore files for each project, we rec
 ![](https://github.com/ultimate-pa/ultimate/wiki/img/gitignores.png)
 
 ### Note
-Do not forget to add new developers to the Ultimate mailing list (see [[Add developers|AddDeveloper]]).
+Whoever introduces new developers: do not forget to add her/him to the Ultimate mailing list (see [[Add developers|AddDeveloper]]).
