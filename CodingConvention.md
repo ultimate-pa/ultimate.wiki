@@ -66,7 +66,7 @@ We actually use many more conventions, but instead of listing all of them you sh
   * Unmark non-Java projects like Servers, BA_*, Web*, 
   * Unmark all test projects
  
-**Working with SonarLint**
+**Working with SonarLint**  
 SonarLint will automatically analyse the classes you have open in your editor (during build, when you save, etc.) and synchronize its findings with our sonar server.
 To see Sonar issues for the currently focused editor, you need to use the "SonarLint Issues view". 
  * Go to "Window" -> "Show View" -> "Other..." -> "SonarLint" 
