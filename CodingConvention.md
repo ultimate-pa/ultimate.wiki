@@ -4,6 +4,7 @@ In general, we do not reject contributions that do not match our guidelines, but
 
 ## Important Conventions 
 The following table lists the most important **naming conventions**. 
+
 |                                       	| Description                                                                                                                                                                                                                                                      	|
 |---------------------------------------	|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
 | Class names                           	| Class names should begin with a upper case letter and be CamelCase. They must match the regular expression `^[A-Z][a-zA-Z0-9]*$`.                                                                                                                                	|
