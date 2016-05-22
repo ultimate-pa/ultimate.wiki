@@ -28,6 +28,7 @@ Here are some additional syntactic conventions that often come up:
  * Use the keyword `this` only if necessary, never when not necessary.
  * Document all public API with Javadoc (i.e., all methods that have visibility public)
  * Do not use public fields except for constants. 
+ * All fields, local variables, and method parameters should be final if they can be made final. 
 
 We actually use many more conventions, but instead of listing all of them you should rely on the output of the SonarLint tool, which is available as an Eclipse plugin (see the next section) and as web interface. 
  * [Overview](https://monteverdi.informatik.uni-freiburg.de/sonar/overview?id=6196)
