@@ -48,8 +48,8 @@ We actually use many more conventions, but instead of listing all of them you sh
  * Add a new connection: 
   * Server URL: `https://monteverdi.informatik.uni-freiburg.de/sonar`
   * Server Label: `monteverdi`
-  * Username: <blank>
-  * Password: <blank>
+  * Username: `<blank>`
+  * Password: `<blank>`
  * Test the connection (it should work if you have internet and https://monteverdi.informatik.uni-freiburg.de/sonar is reachable).
  
 **Configure the project bindings**
