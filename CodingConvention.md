@@ -72,3 +72,12 @@ SonarLint will automatically analyse the classes you have open in your editor (d
 To see Sonar issues for the currently focused editor, you need to use the "SonarLint Issues view". 
  * Go to "Window" -> "Show View" -> "Other..." -> "SonarLint" 
  * Open the view "SonarLint Issues"
+
+In certain cases, it may be necessary to tell Sonar that it should ignore certain rules because it is justified in this particular case. 
+You can use the annotation `@SuppressWarnings("<ruleid>")` or `@SuppressWarnings({"<ruleid1>", "<ruleid2>",...})` for this purpose. 
+The suppressed warning will still show up as violation of rule S1309, but this rule has just information level and serves as reminder for all the places were warnings were ignored. 
+Eclipse will per default also issue a warning about an unknown warning type. You should configure your Eclipse to ignore those unknown warning types by switching the flag 
+"Java" -> "Compiler" -> "Errors/Warnings" -> "Annotations" -> "Unhandled Token in '@SuppressWarnings'" from `Warning` to `Ignore`. 
+   
+ 
+ 

@@ -8,6 +8,7 @@
  * **Ultimate Build System**
   * [[Overview|Build/Overview]]
   * [[Run JUnit tests from the command line with Maven|Build/RunMavenTests]]
+  * [[Coding Conventions|CodingConvention]]
   * [Jenkins](https://monteverdi.informatik.uni-freiburg.de/ci/) and [Sonar](https://monteverdi.informatik.uni-freiburg.de/sonar/)
  * **Documentation**
   * [[Build and usage|Usage]]
