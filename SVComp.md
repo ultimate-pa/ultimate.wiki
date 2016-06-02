@@ -18,7 +18,7 @@ git init
 
 3. Add the remote from where to pull later
 ```bash
-git remote add origin https://github.com/dbeyer/sv-benchmarks
+git remote add origin https://github.com/sosy-lab/sv-benchmarks
 ```
 
 4. In order to conserve space on the hard disk, only the c/ directory is going to be checked out. Therefore, it is necessary to tell git to perform a sparse checkout later
