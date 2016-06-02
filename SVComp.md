@@ -1,34 +1,34 @@
 # Run SVComp Benchmarks
 Ultimate allows the user to run benchmarks provided by the Software Verification Competition (SVComp). This page will explain how to check out the benchmarks from their official repository (https://github.com/sosy-lab/sv-benchmarks) and how to use Ultimate to verify the benchmarks.
 
-## Checking out the Repository
+## Checking out the Repository and Creating the Necessary Links
 In the official SVComp benchmark repository, there are different sets of benchmarks that can be used for different purposes. This guide only focuses on the benchmarks written in C.
 
 1. Create a directory for the benchmarks
-```bash
+   ```bash
 cd /some/toplevel/directory
 mkdir svcomp
 ```
 
 2. Create a fresh git repository
-```bash
+   ```bash
 cd svcomp
 git init
 ```
 
 3. Add the remote from where to pull later
-```bash
+   ```bash
 git remote add origin https://github.com/sosy-lab/sv-benchmarks
 ```
 
 4. In order to conserve space on the hard disk, only the c/ directory is going to be checked out. Therefore, it is necessary to tell git to perform a sparse checkout later
-```bash
+   ```bash
 git config --local core.sparsecheckout true
 echo c/ >> .git/info/sparse-checkout
 ```
 
 5. Pull the repository without the history
-```bash
+   ```bash
 git pull origin master --depth=1
 ```
 
