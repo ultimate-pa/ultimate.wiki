@@ -13,6 +13,7 @@
  * **Documentation**
   * [[Build and usage|Usage]]
   * [[Our Boogie dialect|Boogie]]
+  * [[Run SVComp Benchmarks|SVComp]]
  * **Project Topics**
   * [[Available|Available Project Topics]]
   * [[In progress|Project Topics in Progress]]
