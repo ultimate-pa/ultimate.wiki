@@ -18,4 +18,4 @@
 *  If the developer does not have an account at our faculty then follow [the instructions from the SWT service website](https://swt.informatik.uni-freiburg.de/service/subversion-info)
 *  Inform the new developer that she will now receives emails that are written to ultimate@informatik.uni-freiburg.de.
 
-##### 4. Inform new developer about our coding conventions
+##### 4. Inform new developer about our [coding conventions](https://github.com/ultimate-pa/ultimate/wiki/CodingConvention)
