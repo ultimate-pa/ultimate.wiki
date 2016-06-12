@@ -14,6 +14,7 @@
   * [[Build and usage|Usage]]
   * [[Our Boogie dialect|Boogie]]
   * [[Run SVComp Benchmarks|SVComp]]
+  * [[Floating Point Support|Floating-Point-Support]]
  * **Project Topics**
   * [[Available|Available Project Topics]]
   * [[In progress|Project Topics in Progress]]
