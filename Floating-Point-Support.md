@@ -4,7 +4,7 @@ Ultimate is able to verify C and Boogie programs, which are using floating point
 
 The functions, types and constants are mapped to the appropriate SMT functions using the "builtin" keyword in the Boogie translation. It works only if the Bitvectortranslation is used.
 
-Floating Point Literals are handled via the "to_fp" function from the STM Theory, which takes a Real Literal and a Rounding Mode (in this case RNE/RoundNearestTiesToEven) as arguments and translates it to the according float.
+Floating Point Literals are handled via the `to_fp` function from the STM Theory, which takes a Real Literal and a Rounding Mode (in this case RNE/RoundNearestTiesToEven) as arguments and translates it to the according float.
 
 Every Boogie function name is suffixed with one of the floating types (FLOAT, DOUBLE, LONGDOUBLE), depending on which type is used as argument and return value.
 
