@@ -1,9 +1,14 @@
 # Overview
 
-Ultimate is able to verify programs, which are using floating point data types. This is realized with the [Floating Point SMT Theory](http://smtlib.cs.uiowa.edu/theories-FloatingPoint.shtml).
+Ultimate is able to verify C and Boogie programs, which are using floating point data types. This is realized with the [Floating Point SMT Theory](http://smtlib.cs.uiowa.edu/theories-FloatingPoint.shtml).
 
 The functions, types and constants are mapped to the appropriate SMT functions using the "builtin" keyword in the Boogie translation. It works only if the Bitvectortranslation is used.
 
+Floating Point Literals are handled via the "to_fp" function from the STM Theory, which takes a Real Literal and a Rounding Mode (in this case RNE/RoundNearestTiesToEven) as arguments and translates it to the according float.
+
+Every Boogie function name is suffixed with one of the floating types (FLOAT, DOUBLE, LONGDOUBLE), depending on which type is used as argument and return value.
+
+At the moment, every function uses the RNE Rounding Mode, which is the default behavior in C, except for the conversion functions, which use RTZ (RoundTowardsZero) to simulate the integer truncation.
 
 # Usage
 
