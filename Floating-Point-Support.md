@@ -8,7 +8,7 @@ Floating Point Literals are handled via the "to_fp" function from the STM Theory
 
 Every Boogie function name is suffixed with one of the floating types (FLOAT, DOUBLE, LONGDOUBLE), depending on which type is used as argument and return value.
 
-At the moment, every function uses the RNE Rounding Mode, which is the default behavior in C, except for the conversion functions, which use RTZ (RoundTowardsZero) to simulate the integer truncation.
+At the moment, every function uses the RNE Rounding Mode, which is the default behavior in C, except for the conversion functions from floating to int types, which use RTZ (RoundTowardsZero) to simulate the integer truncation.
 
 # Usage
 
