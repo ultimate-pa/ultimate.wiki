@@ -37,6 +37,10 @@ the archive: C:/Program%20Files%20(x86)/Eclipse%20Mars/plugins/org.eclipse.swt.w
    you have encountered a bug in Eclipse Mars. Namely it cannot deal with directory names containing spaces.
    If you do not want to move your Eclipse installation, you may use a solution from [Stackoverflow](http://stackoverflow.com/questions/31140101/eclipse-mars-ant-task-references-missing-swt-library).
    Summary: make a link of all involved directories with spaces that is named such that all spaces are replaced by "%20"
+ * **Java Version of External Tools**
+If there are several Java VMs installed on the system external tools (e.g., Ant) might use the wrong Java version. Set the appropriate version at
+
+Run > External Tools > External Tools Configurations > JRE
 
 ## Ultimate compiles, but does not start due to runtime errors
 
