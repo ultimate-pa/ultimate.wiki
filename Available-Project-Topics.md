@@ -165,15 +165,3 @@ We fail to prove that the following program is incorrect, because we have to unr
 Develop techniques that let us replace the loop by `i := 10000` and find the error immediately. See e.g., [2015FMSD - Kroening, Lewis, Weissenbacher - Under-Approximating Loops in C Programs for Fast Counterexample Detection](http://www.kroening.com/papers/fmsd2015.pdf),
 [2012ISSTA - Strejcek,Trtik - Abstracting Path Conditions](http://dl.acm.org/citation.cfm?doid=2338965.2336772),
 [2010CAV - Bozga,Iosif,Konecny - Fast Acceleration of Ultimately Periodic Relations](http://link.springer.com/chapter/10.1007%2F978-3-642-14295-6_23)
-
-
-## Data flow graphs for parallel programs
-Contact:  [Alex](https://github.com/alexandernutz)
-
-Say we have a way of proving correctness of a program (+ property) given its data flow graph (DFG) which we call data flow proofs.
-
-Given: a parallel program (+ property) P as a set of control flow graphs (one per thread)
-
-Which ways to define the DFG of P are there? What is their effect on the proving power of the data flow proofs?
-
-A trivial way that would retain full proving power is to take the DFG of the interleaving semantics (parallel product) of P (i.e. the CFG that represents all interleavings of the single threads' executions). However the parallel product's size is exponential in the number of threads. Is there a way to avoid this blow-up (at least in some cases)?
