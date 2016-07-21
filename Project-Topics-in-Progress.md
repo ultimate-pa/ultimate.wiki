@@ -60,3 +60,16 @@ The memory model that is currently used by the C-to-Boogie-translation represent
 Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schilling/) and [Matthias](https://github.com/Heizmann)
 
 Extend ''2005 SIAMCOMP - Etessami, Wilke, Schuller - Fair Simulation Relations, Parity Games, and State Space Reduction for Buchi Automata'' to nested word automata.
+
+
+
+## Data flow graphs for parallel programs
+Contact:  [Alex](https://github.com/alexandernutz)
+
+Say we have a way of proving correctness of a program (+ property) given its data flow graph (DFG) which we call data flow proofs.
+
+Given: a parallel program (+ property) P as a set of control flow graphs (one per thread)
+
+Which ways to define the DFG of P are there? What is their effect on the proving power of the data flow proofs?
+
+A trivial way that would retain full proving power is to take the DFG of the interleaving semantics (parallel product) of P (i.e. the CFG that represents all interleavings of the single threads' executions). However the parallel product's size is exponential in the number of threads. Is there a way to avoid this blow-up (at least in some cases)?
