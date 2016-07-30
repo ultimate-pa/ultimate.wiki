@@ -27,3 +27,36 @@ Some ultimate settings are needed to work with floating types:
 At the moment it is not possible to work with Arrays containing floats, because Ultimate does not support the QF_AFPBV Logic.
 
 Also, float pointers are not supported yet.
+
+## what works
+
+* Float literal translation
+* Rounding Modes
+* compare operations
+  * `==`
+  * `!=`
+  * `<=`
+  * `>=`
+  * `<`
+  * `>`
+* basic arithmetics
+  * `+`
+  * `-`
+  * `*`
+  * `/`
+* negation
+* Float contstants
+  * `+-NaN`
+  * `+-Inf`
+  * `+-Zero`
+* casts & implicit conversions
+* post- & präfix Inc-/Decrementer
+
+## what does not work
+
+* Remainder (`%`)
+  * is implemented, but even the simplest examples run out of memory
+* Arrays
+* Pointers
+* Complex Floats
+* more sophisticated arithmetics like `sqrt` and `pow`
