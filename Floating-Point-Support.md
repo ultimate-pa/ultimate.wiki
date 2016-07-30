@@ -21,3 +21,9 @@ Some ultimate settings are needed to work with floating types:
   * [x] use bitvectors instead of ints
 * RCFGBuilder
   * Logic for external solver: `QF_BVFP`
+
+# Limitations & missing Features
+
+At the moment it is not possible to work with Arrays containing floats, because Ultimate does not support the QF_AFPBV Logic.
+
+Also, float pointers are not supported yet.
