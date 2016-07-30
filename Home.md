@@ -16,6 +16,7 @@ This section contains instructions for Ultimate developers.
 This section contains instructions and documentation for users of Ultimate. 
  * [[Build and Usage|Usage]]
  * [[Our Boogie dialect|Boogie]]
+ * [[Floating Point Support]]
 
 ## Students 
 Available and finished student projects:
