@@ -153,7 +153,7 @@ The task of this project is to use the already existing SpaceEx XML parser and t
 The goal of this project is to end up with a translation of hybrid automata to Boogie code which in turn can be used to check some properties on. Furthermore, when a property has been checked on the Boogie code, we would like to reason about the original hybrid system. Finally, we would like to compare accuracies, run times, pitfalls, etc. of the Boogie translation and Ultimate analysis process to SpaceEx' analysis to find out where either tool can be improved to provide more precise results.
 
 ## Loop Acceleration
-Contact:  [Matthias](https://github.com/Heizmann)
+Contact: [Daniel](https://github.com/danieldietsch) or [Matthias](https://github.com/Heizmann)
 
 We fail to prove that the following program is incorrect, because we have to unroll the loop 10000 times until we find the error.
 
