@@ -1,6 +1,6 @@
 # Overview
 
-Ultimate is able to verify C programs, which are using floating point data types. This is realized with the [Floating Point SMT Theory](http://smtlib.cs.uiowa.edu/theories-FloatingPoint.shtml).
+Ultimate is able to verify C programs, that are using floating point data types. This is realized with the [Floating Point SMT Theory](http://smtlib.cs.uiowa.edu/theories-FloatingPoint.shtml).
 
 The functions, types and constants are mapped to the appropriate SMT functions using the "builtin" keyword in the Boogie translation. It works only if the Bitvectortranslation is used.
 
@@ -24,7 +24,7 @@ Some ultimate settings are needed to work with floating types:
 
 # Limitations & missing Features
 
-At the moment it is not possible to work with Arrays containing floats, because Ultimate does not support the QF_AFPBV Logic.
+At the moment it is not possible to work with Arrays containing floats, because there is no SMT-Solver supporting the QF_AFPBV Logic (as of August 2016).
 
 Also, float pointers are not supported yet.
 
@@ -51,6 +51,7 @@ Also, float pointers are not supported yet.
   * `+-Zero`
 * casts & implicit conversions
 * post- & präfix Inc-/Decrementer
+* classification functions
 
 ## what does not work
 
@@ -59,4 +60,4 @@ Also, float pointers are not supported yet.
 * Arrays
 * Pointers
 * Complex Floats
-* more sophisticated arithmetics like `sqrt` and `pow`
+* more sophisticated arithmetics like `sqrt`, `pow` or `fma`
