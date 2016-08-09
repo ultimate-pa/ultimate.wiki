@@ -31,10 +31,10 @@ Also, float pointers are not supported yet.
 ## what works
 
 * Float literal translation
-  * `un/suffixed decimal literal e.g. 3.14, 3.14f`
-  * `decimal literal with exponential sign e.g. 0.42e2`
-  * `hexadecimal floating literal e.g. 0X2A`
-  * `hexadecimal floating literal with exponential sign e.g. 0X0.3p10`
+  * un/suffixed decimal literal e.g. `3.14`, `3.14f`
+  * decimal literal with exponential sign e.g. `3.42e2`
+  * hexadecimal floating literal e.g. `0X2A`
+  * hexadecimal floating literal with exponential sign e.g. `0X0.3p10`
 * Rounding Modes
 * compare operations
   * `==`
