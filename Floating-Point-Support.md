@@ -6,7 +6,7 @@ Most verification algorithms in Ultimate do not operate directly on the input la
 
 Because the Boogie language lacks native support for floating point operations, we represent constants, functions and types in C by uninterpreted constants, functions, and types in Boogie but give them a semantics using the "builtin" attribute (see [Ultimate's Boogie dialect](https://github.com/ultimate-pa/ultimate/wiki/Boogie) for details).
 
-Every Boogie function name is suffixed with one of the floating types (FLOAT, DOUBLE, LONGDOUBLE), depending on which type is used as argument. This solves the problem of Boogies missing capability to overload functions by creating functions for each used argument type separately. Semantically equivalent functions (e.g. fp.addFLOAT, fp.addDOUBLE, fp.addLONGDOUBLE) are all translated to the same SMT function, which supports overloading.
+Every Boogie function name is suffixed with one of the floating types (`FLOAT`, `DOUBLE`, `LONGDOUBLE`), depending on which type is used as argument. This solves the problem of Boogies missing capability to overload functions by creating functions for each used argument type separately. Semantically equivalent functions (e.g. `fp.addFLOAT`, `fp.addDOUBLE`, `fp.addLONGDOUBLE`) are all translated to the same SMT function, which supports overloading.
 
 At the moment, every function uses the RNE (round to nearest even) rounding mode, which is the default behaviour in C, except for the conversion functions from floating to integer types, which use RTZ (round towards zero) to simulate the integer truncation.
 
