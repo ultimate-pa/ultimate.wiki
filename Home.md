@@ -15,6 +15,7 @@ This section contains instructions for Ultimate developers.
 ## Documentation
 This section contains instructions and documentation for users of Ultimate. 
  * [[Build and Usage|Usage]]
+ * [[Most important settings|Settings]]
  * [[Our Boogie dialect|Boogie]]
  * [[Floating Point Support]]
 
