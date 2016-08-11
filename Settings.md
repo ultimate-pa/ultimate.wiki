@@ -27,3 +27,8 @@ The difference can be explained on the following example.
 
 In the first mode, we report that both assert statements can be violated. In the second mode, we report only that the first assert statement can be violated (because under the assumption that x == 5 holds, the inequality x >= 0 also holds).
 
+### Performance-related settings.
+
+## Block Encoding
+Larger Blocks: smaller automata, but larger formula.
+Smaller Blocks: smaller formula, but larger automata.
