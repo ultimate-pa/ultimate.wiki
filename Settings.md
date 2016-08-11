@@ -15,3 +15,15 @@ _Tool Plugins > Automizer > "Stop after first violation was found"_
 Please note that this has major implications with the "Assume correctness of other specifications" setting.
 
 ## Assume correctness of other specifications.
+There are two modes.
+In one the analysis of a specification is independent of all other specifications.
+In the other mode we analyse each specification under the assumption that all other specifications are correct.
+
+The difference can be explained on the following example.
+
+    int x := getSomeRandomValue();
+    assert x == 5;
+    assert x >= 0;
+
+In the first mode, we report that both assert statements can be violated. In the second mode, we report only that the first assert statement can be violated (because under the assumption that x == 5 holds, the inequality x >= 0 also holds).
+
