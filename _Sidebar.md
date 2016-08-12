@@ -12,6 +12,7 @@
   * [Jenkins](https://monteverdi.informatik.uni-freiburg.de/ci/) and [Sonar](https://monteverdi.informatik.uni-freiburg.de/sonar/)
  * **Documentation**
   * [[Build and usage|Usage]]
+  * [[Most important settings|Settings]]
   * [[Our Boogie dialect|Boogie]]
   * [[Run SVComp Benchmarks|SVComp]]
   * [[Floating Point Support|Floating-Point-Support]]
