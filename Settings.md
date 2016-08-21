@@ -27,7 +27,7 @@ The difference can be explained on the following example.
 
 In the first mode, we report that both assert statements can be violated. In the second mode, we report only that the first assert statement can be violated (because under the assumption that x == 5 holds, the inequality x >= 0 also holds).
 
-The corresponding setting is _Tool Plugins > RCFGBuilder > "Add additional assume for each assert."_ (If set to _false_, the first mode is used. If set to _true_ the second mode is used.
+The corresponding setting is _Tool Plugins > RCFGBuilder > "Add additional assume for each assert."_ (If set to _false_, the first mode is used. If set to _true_ the second mode is used.)
 
 # Performance-related settings.
 
