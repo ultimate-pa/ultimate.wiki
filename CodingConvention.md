@@ -19,14 +19,13 @@ The following table lists the most important **naming conventions**.
 Here are some additional syntactic conventions that often come up: 
  * Use only tabs for indentation.
  * You should break lines after 120 chars. 
- * All braces open on the same line and close on their own line.
+ * All curly braces open on the same line and close on their own line.
  * All control statements (`if`, `else`, `for`, `while`, etc.) always use curly braces.
- * There is no whitespace between method name and opening signature brace.
- * There is a whitespace after `if`, `else`, `for`, `while`, etc. and before their condition or brace. 
- * All global fields are declared at the beginning of a class.
- * All nested classes are declared at the end of the parent class. 
- * Use the keyword `this` only if necessary, never when not necessary.
- * Document all public API with Javadoc (i.e., all methods that have visibility public)
+ * There is no whitespace between method name and opening signature parenthesis.
+ * There is a whitespace after `if`, `else`, `for`, `while`, etc. and in front of an opening curly brace.
+ * Class contents are ordered as follows: fields, constructors, methods, nested classes.
+ * Use the keyword `this` only if necessary.
+ * Document all public API with Javadoc (i.e., all methods that have visibility `public`)
  * Do not use public fields except for constants. 
  * All fields, local variables, and method parameters should be final if they can be made final. 
 
