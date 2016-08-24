@@ -36,3 +36,19 @@ Larger Blocks: smaller automata, but larger formula.
 Smaller Blocks: smaller formula, but larger automata.
 
 _Tool Plugins > RCFGBuiler > "Size of a code block"_
+
+## Interpolant automaton enhancement
+We check Hoare triples. Depending on the result, we may add additional edges.
+
+1. PREDICATE_ABSTRACTION _(default)_
+Use as predicates the interpolants (of a trace check) and conjunctions of interpolants.
+
+2. PREDICATE_ABSTRACTION_CONSERVATIVE _(most precise, most expensive)_
+Use as predicates all conjuncts of all interpolants. Additionally, use also all conjunctions.
+
+3. EAGER
+Use as predicates all interpolants and conjunctions of interpolants.
+A check of the Hoare triple ``{ Φ_1 /\ ... /\ Φ_n } st { Ψ_1 /\ ... /\ Ψ_m }`` is approximated by checking instead ``{ Φ_i } st { Ψ_j }`` for all 1<=i<=n, 1<=j<=m.
+
+4. EAGER_CONSERVATIVE
+Similar to EAGER, but we check ``{ Φ_i } st { Ψ_j }`` only if Ψ_j==Φ_i or Ψ_j==false
