@@ -44,7 +44,7 @@ We check Hoare triples. Depending on the result, we may add additional edges.
 Use as predicates the interpolants (of a trace check) and conjunctions of interpolants.
 
 2. PREDICATE_ABSTRACTION_CONSERVATIVE _(most precise, most expensive)_
-Use as predicates all conjuncts of all interpolants. Additionally, use also all conjunctions.
+Use as predicates all conjuncts of all interpolants. Additionally, use also all conjunctions of all conjuncts.
 
 3. EAGER
 Use as predicates all interpolants and conjunctions of interpolants.
