@@ -28,7 +28,7 @@ Also, float pointers are not supported yet.
 
 ## what works
 
-* Float literal translation (according to ISO/IEC 9899 `§6.4.4.2`)
+* Float literal translation (all formats according to ISO/IEC 9899 `§6.4.4.2`)
   * decimal literal with and without suffix, e.g., `3.14`, `3.14f`
   * decimal literal with exponential sign, e.g., `3.42e2`
   * hexadecimal floating literal, e.g., `0X2A`
