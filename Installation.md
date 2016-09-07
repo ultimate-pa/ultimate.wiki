@@ -3,7 +3,7 @@ This page explains how you setup a development environment for Ultimate. If you 
 
 ## Prerequisites 
 Install the following software packages
- * [Eclipse for RCP/Plugin Developers](https://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/neon1rc2) 
+ * [Eclipse for RCP/Plugin Developers](https://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/neonr) 
  * Java JDK (1.8) - note: Java JRE is not sufficient
  * [Maven (>3.0)](http://maven.apache.org/download.cgi)
  * A working copy of Ultimate
