@@ -12,6 +12,7 @@
 * Christoph Hofmann (Ultimate in the cloud)
 * Daniel Dietsch
 * Daniel Christinay (NWA)
+* Daniel Tischner (random automata; finite automata, Büchi and NWA minimization; RERS)
 * Evren Ermis
 * Fabian Reiter (Büchi complementation)
 * Jan Leike (NWA, RankingFunctions, LassoRanker)
