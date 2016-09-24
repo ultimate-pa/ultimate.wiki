@@ -58,3 +58,13 @@ If there are several Java VMs installed on the system external tools (e.g., Ant)
   After a successful run, in the interest of speed, you should uncheck this setting again.
  * **Import new projects**  
   See above
+
+## Update from Eclipse Mars to Eclise Neon
+
+While we suggest to create a new workspace, it is possible (confirmed under Windows with no problems so far) to use the old workspace from Mars in Neon. Several things need to be done by hand.
+
+* Do not uninstall Mars before using Neon. Eclipse will detect the old version and ask you to install all Plugins you had in Mars. There is also an option to first update the plugins to the latest version.
+* When you tell Eclipse to switch to the old workspace, agree to convert the workspace to Neon.
+* Go to Preferences -> Plug-in Development -> Target Platform and click Add -> Default -> Next -> Finish. Choose the newly created configuration.
+* Do a clean build as usual.
+* You need to create new run configurations (or you find out how to adapt the old ones).
