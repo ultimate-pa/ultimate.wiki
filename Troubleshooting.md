@@ -59,7 +59,7 @@ If there are several Java VMs installed on the system external tools (e.g., Ant)
  * **Import new projects**  
   See above
 
-## Update from Eclipse Mars to Eclise Neon
+## Update from Eclipse Mars to Eclipse Neon
 
 While we suggest to create a new workspace, it is possible (confirmed under Windows with no problems so far) to use the old workspace from Mars in Neon. Several things need to be done by hand.
 
