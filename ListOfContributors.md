@@ -17,10 +17,10 @@
 * Fabian Reiter (Büchi complementation)
 * Jan Leike (NWA, RankingFunctions, LassoRanker)
 * Jan Hättig
-* Jan Mortensen (NWA, petri nets)
+* Jan Mortensen (NWA, Petri nets)
 * Jelena Barth (Jung visualization)
 * Jeremi Dzienian (Temporal Properties)
-* Julian Jarecki (petri nets)
+* Julian Jarecki (Petri nets)
 * Jochen Hoenicke
 * Jürgen Christ
 * Justus Bisser
