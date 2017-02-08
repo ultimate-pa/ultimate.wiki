@@ -30,9 +30,11 @@
 * Marius Greitschus
 * Matthias Heizmann
 * Matthias Keil (Prefuse visualization)
+* Mostafa Mahmoud Mohamed (Kojak, Tree Automizer)
 * Nicola Sheldrick (Stalin 1.0, a predecessor of ULTIMATE)
 * Robert Jakob (Stalin 1.0, a predecessor of ULTIMATE)
 * Simon Ley (IC3)
 * Stefan Wissert (Web interface, CDT interface, CACSL2Boogie, IValuations, large block encoding)
 * Vincent Langenfeld (Temporal Properties)
 * Xiaolin Wu (emptiness check for Büchi NWA)
+* Yu-Wen Chen (Equality abstract domain)
