@@ -7,12 +7,12 @@
 * Björn Buchhold (Stalin 2.0, a predecessor of ULTIMATE)
 * Chen Kefei (nested interpolants)
 * Christian Ortolf (Stalin 1.0, a predecessor of ULTIMATE)
-* Christian Schilling (NWA minimization)
+* Christian Schilling
 * Christian Simon (Stalin 2.0, a predecessor of ULTIMATE)
 * Christoph Hofmann (Ultimate in the cloud)
 * Daniel Dietsch
 * Daniel Christinay (NWA)
-* Daniel Tischner (random automata; finite automata, Büchi and NWA minimization; RERS)
+* Daniel Tischner (random automata; finite automata, Büchi and NWA minimization)
 * Evren Ermis
 * Fabian Reiter (Büchi complementation)
 * Jan Leike (NWA, RankingFunctions, LassoRanker)
@@ -24,8 +24,8 @@
 * Jochen Hoenicke
 * Jürgen Christ
 * Justus Bisser
-* Markus Lindenmann (web interface, CDT interface, CACSL2Boogie, Büchi minimierung, C memory model)
-* Markus Pomrehn (formula simplification
+* Markus Lindenmann (web interface, CDT interface, CACSL2Boogie, Büchi minimization, C memory model)
+* Markus Pomrehn (formula simplification)
 * Markus Zeiger (NWA, E-Matching)
 * Marius Greitschus
 * Matthias Heizmann
@@ -35,4 +35,4 @@
 * Simon Ley (IC3)
 * Stefan Wissert (Web interface, CDT interface, CACSL2Boogie, IValuations, large block encoding)
 * Vincent Langenfeld (Temporal Properties)
-* Xiaolin Wu (emptiness check for Büchi nested word automata)
+* Xiaolin Wu (emptiness check for Büchi NWA)
