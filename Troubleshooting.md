@@ -59,6 +59,17 @@ If there are several Java VMs installed on the system external tools (e.g., Ant)
  * **Import new projects**  
   See above
 
+## Ultimate JUnit Plug-in Test throw various RCP/OSGi errors 
+ * Ensure that [Ultimate itself starts without errors](https://github.com/ultimate-pa/ultimate/wiki/Troubleshooting/_edit#ultimate-does-not-compile) 
+ * **Reconfigure Plug-ins**  
+  Go to the Plug-in test Run Configuration and open the Tab "Plug-ins"  
+  Select "Launch with: plug-ins selected below"  
+  Deselect all plug-ins (press "Deselect All")  
+  Ensure that "Include optional dependencies when computing required plug-ins" is disabled  
+  Select the plug-in that contains the plug-in test (usually ..ultimatetest or ..regressiontest)  
+  Press "Add Required Plug-ins"  
+  Try again  
+  
 ## Update from Eclipse Mars to Eclipse Neon
 
 While we suggest to create a new workspace, it is possible (confirmed under Windows with no problems so far) to use the old workspace from Mars in Neon. Several things need to be done by hand.
