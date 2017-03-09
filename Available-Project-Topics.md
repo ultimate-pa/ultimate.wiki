@@ -154,3 +154,13 @@ I think we can write a nice paper in which we explain how ultimate finds bug in
 code that should strictly follow the C standard and that was meant to be 
 portable.
 
+
+## Migrate to Eclipse e4
+Contact: [Daniel](https://github.com/danieldietsch)
+
+Ultimate is still based on the old Eclipse 3.x API. We want to migrate completely to the Eclipse e4 API. 
+Ths requires a comprehensive analysis of the current Eclipse API usage in Ultimate, the identification of necessary changes, and the implementation of those changes. 
+
+For an overview over the topic, see https://wiki.eclipse.org/Rich_Client_Platform and http://www.vogella.com/tutorials/Eclipse4MigrationGuide/article.html#migrating-an-eclipse-3-x-application-completely-to-the-e4-api
+
+
