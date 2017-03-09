@@ -162,16 +162,4 @@ The task of this project is to use the already existing SpaceEx XML parser and t
 
 The goal of this project is to end up with a translation of hybrid automata to Boogie code which in turn can be used to check some properties on. Furthermore, when a property has been checked on the Boogie code, we would like to reason about the original hybrid system. Finally, we would like to compare accuracies, run times, pitfalls, etc. of the Boogie translation and Ultimate analysis process to SpaceEx' analysis to find out where either tool can be improved to provide more precise results.
 
-## Loop Acceleration
-Contact: [Daniel](https://github.com/danieldietsch) or [Matthias](https://github.com/Heizmann)
 
-We fail to prove that the following program is incorrect, because we have to unroll the loop 10000 times until we find the error.
-
-    i := 0;
-    while (i<10000) {
-         i++;
-    }
-    assert i==23;
-Develop techniques that let us replace the loop by `i := 10000` and find the error immediately. See e.g., [2015FMSD - Kroening, Lewis, Weissenbacher - Under-Approximating Loops in C Programs for Fast Counterexample Detection](http://www.kroening.com/papers/fmsd2015.pdf),
-[2012ISSTA - Strejcek,Trtik - Abstracting Path Conditions](http://dl.acm.org/citation.cfm?doid=2338965.2336772),
-[2010CAV - Bozga,Iosif,Konecny - Fast Acceleration of Ultimately Periodic Relations](http://link.springer.com/chapter/10.1007%2F978-3-642-14295-6_23)
