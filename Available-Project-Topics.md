@@ -12,15 +12,18 @@ In a previous project we have extended some simulation-based approaches (direct,
 
 This is ideally a long-term project with both theoretical elaboration and a practical implementation in our automata library. For a short project we would either restrict ourselves to the theoretical part or a reimplementation of the classical algorithm.
 
+
 ## Automata Based Regression Verification
 Contact: [Matthias](https://github.com/Heizmann)
 
 Write interpolant automata to file. Use these interpolant automata for the verification of similar programs (e.g., the same program to which a patch was applied).
 
+
 ## CDT interface for Ultimate
 Contact: [Daniel](https://github.com/danieldietsch) and [Matthias](https://github.com/Heizmann)
 
 We already have a preliminary version of an [Eclipse CDT](https://eclipse.org/cdt/) interface that works with old versions of Eclipse. Adapt our interface to recent version of Eclipse and improve it.
+
 
 ## Implementation of Tree Automata Operations
 Contact: [Alexander](http://swt.informatik.uni-freiburg.de/staff/nutz/)
@@ -28,6 +31,7 @@ Contact: [Alexander](http://swt.informatik.uni-freiburg.de/staff/nutz/)
 In a previous project we have laid the grounds for tree automata in our automata library.
 In this project we want to review standard algorithms such as intersection, difference, determinization, etc. for tree automata from the literature and implement them.
 In particular, for efficiency reasons, we want to develop new on-the-fly algorithms which do not construct the whole automaton at once but only on demand.
+
 
 ## Use Modulo Arithmetic to Represent Machine Integer Operations
 Contact:  [Matthias](https://github.com/Heizmann)
@@ -46,6 +50,7 @@ Check the following examples for more details [NutzTransformation01.c](https://g
 [NutzTransformation05.c](https://github.com/ultimate-pa/ultimate/blob/dev/trunk/examples/programs/regression/c/NutzTransformation05.c) 
 
 The latter transformation is already implemented. Task: implement the first transformation and evaluate both.
+
 
 ## A Sound but Efficient Extension of the Hoenicke-Lindenmann Memory Model
 Contact:  [Matthias](https://github.com/Heizmann)
@@ -148,18 +153,4 @@ problems that we don't have.
 I think we can write a nice paper in which we explain how ultimate finds bug in 
 code that should strictly follow the C standard and that was meant to be 
 portable.
-
-## Implementation of Hybrid Automata Support
-Contact: [Marius](https://github.com/greitsch)
-
-Hybrid automata are a way to model real-world cyber-physical systems. A hybrid automaton is essentially a non-deterministic automaton, where - in addition - the locations contain invariants over the automaton's variables and some description of the change of the dynamic variables in form of a differential equation. This way, a hybrid automaton is allowed to stay in some location, instead of taking an enabled transition immediately, as long as the invariant of such location is not violated. Its variables are changed according to the specified dynamics as long as it stays in said location.
-
-A network of hybrid automata contains multiple hybrid automata that share some variables. A run of such a network of hybrid automata considers all contained hybrid automata in parallel.
-
-A well-known model checker for networks of hybrid systems is [SpaceEx](http://spaceex.imag.fr) which is specialized for the computation of differential equations. It performs a reachability analysis of the state space of the network and checks for safety properties. SpaceEx' input is an [XML file](http://spaceex.imag.fr/documentation/user-documentation/spaceex-modeling-language-33) that contains a description of the hybrid automaton network.
-
-The task of this project is to use the already existing SpaceEx XML parser and to implement the construction of the parallel product of all hybrid automata contained in a network of hybrid automata. Furthermore, this "flattened" SpaceEx model should then be translated into a Boogie program, thus enabling Ultimate's analysis plugins, such as Automizer or Abstract Interpretation, to perform some analyses on the result.
-
-The goal of this project is to end up with a translation of hybrid automata to Boogie code which in turn can be used to check some properties on. Furthermore, when a property has been checked on the Boogie code, we would like to reason about the original hybrid system. Finally, we would like to compare accuracies, run times, pitfalls, etc. of the Boogie translation and Ultimate analysis process to SpaceEx' analysis to find out where either tool can be improved to provide more precise results.
-
 

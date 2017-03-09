@@ -1,7 +1,6 @@
 Liste möglicher zukünftiger (teilweise noch nicht ausgereifter) Projekte.
 
 ## Softwareverifikation mit Nutzerinteraktion (Matthias)  
-
 Scheitert die Verifikation soll der Benutzer Rückmeldung bekommen was für das Tool schwierig war sodass der Benutzer mit Annotationen (z.B. Schleifeninvarianten) nachhelfen kann. Das Projekt wurde in Ultimate Besprechung am 2.5.2014 lange und emotional disskutiert. Ich glaube wir gehen es vorerst lieber nicht an.
 
 
@@ -11,8 +10,6 @@ Mache, dass wir ein Format, dass auch das Tool Goal kann ein/und auslesen könne
 
 ## Ramsey based Büchi complementation for Nested Word Automata (Matthias) 
 Implementiere das Master Projekt von Fabian Reiter
-
-
 
 
 ## Integral Hull (Matthias) 
@@ -27,8 +24,6 @@ Erweitere das auf Nested Word Automaten. Verwende es als Hilfsmittel um den Fort
 ## Alias Analyse für unsere Heap Repräsentation (Matthias) 
 Nimm einfache Analyse um herauszufinden welche Speicherbereiche garantiert separiert sind. Jeder diese Speicherbereiche bekommt sein eigenes Heap Array. Angeblich beschreibt folgendes Papier solch eine Idee. ''Ernie Cohen, Michal Moskal, Stephan Tobies, Wolfram Schulte: A Precise Yet Efficient Memory Model For C''
 
-## Abstract Interpretation Domains (Daniel, Marius)  
-Mittlerweile gibt es das Abstract Interpretation Framework, aber es könnte spannend sein, mehr Domains zu implementieren (z.B. Polytop, Points-To, Equality, ...) 
 
 ## Heuristics (Daniel, Martin W., et al.)  
 Die verschiedenen Modelchecker bei uns könnten unter Umständen an verschiedenen Stellen von Heuristiken profitieren. 
@@ -51,10 +46,6 @@ Wir haben eine neue Website, aber immer noch keine Anbindung an Rise4Fun
 
 ## Interrupts unterstützen (Daniel, Sergio)  
  - Ein komplizierteres Projekt. Man muss für eine gegebene Microarchitektur (z.B. MSPxxxx) ein Environment-Format definieren, mit dem man Interrupts modellieren kann. 
-
-## Frontends verbessern (Alex, Daniel) 
- - CLI Interface sollte Java Options benutzen und nicht so schwierig zu erweitern sein (z.B. Witness Checking) -- nett wäre auch, wenn man Optionen auf der Commandline setzten könnte. 
- - CDT Interface ist seit der Rückübersetzungsveränderung nicht mehr so richtig angepasst worden. Da wäre (a) Eclipse Update nett, (b), Maintainence notwendig (erstmal so, das alles wieder läuft) 
 
 
 ## C to Boogie Übersetzung (Alex) 
