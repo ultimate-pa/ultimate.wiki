@@ -16,9 +16,19 @@
 | [Ace](http://ace.ajax.org) | ? | ? | Only in web interface (not distributed) |
 | [JSTL](https://jstl.java.net) | CDDL and GPLv2 | ? | ?, but if then only in web interface (not distributed) |
 | [JSON](http://www.json.org/) | ? | ? | ?, but if then only in web interface (not distributed) |
+| [SMTInterpol](https://github.com/ultimate-pa/smtinterpol) | [LGPLv3](https://github.com/ultimate-pa/smtinterpol/blob/master/COPYING.LESSER) | [Compatible to LGPLv3](https://www.gnu.org/licenses/license-list.html#LGPL)  | Used |
+| ojAlgo | ? | ? | ? |
+| Apache commons Lang | ? | ? | ? |
+| JavaBDD | ? | ? | ? |
+| log4j2 | ? | ? | ? |
+| Disruptor | ? | ? | ? |
 
 ## Binaries
 | Name | License | Compatibility | Status |
 | --- | --- | --- | --- |
 | [Z3](https://github.com/Z3Prover/z3) | MIT License | [Redistributable](https://www.gnu.org/licenses/license-list.html#Expat) | Used |
+| [MathSAT](http://mathsat.fbk.eu/) | [Custom](http://mathsat.fbk.eu/download.html) | ? | Used |
+| [CVC4](http://cvc4.cs.stanford.edu/web/) | Custom | ? | Used |
+| ltl2aut | ? | ? | ? |
+
 
