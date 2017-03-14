@@ -3,16 +3,6 @@ This is not a list of elaborated project/thesis proposals. It is rather a list o
 For students of the University of Freiburg: Most of these topics can also result in a Bachelor Project, a Bachelor Thesis, a Master Laboratory, a Master Project, as well as a Master Thesis. If you are interested please contact us and we will discuss together how to adapt the topic accordingly.
 
 
-## Minimization of Büchi Nested Word Automata by Lookahead Simulation
-Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schilling/)
-
-The classical approach to Büchi automata minimization is by computing simulation relations. Such a relation is usually obtained by reduction to a two-player game. The most efficient approach for standard Büchi automata is lookahead simulation (published in the paper [Advanced Automata Minimization](http://arxiv.org/abs/1210.6624)) and there exists an [open-source implementation](http://www.languageinclusion.org/doku.php?id=tools).
-
-In a previous project we have extended some simulation-based approaches (direct, delayed, and fair simulation) to Büchi nested word automata. In this project we want to extend lookahead simulation to Büchi nested word automata.
-
-This is ideally a long-term project with both theoretical elaboration and a practical implementation in our automata library. For a short project we would either restrict ourselves to the theoretical part or a reimplementation of the classical algorithm.
-
-
 ## Automata Based Regression Verification
 Contact: [Matthias](https://github.com/Heizmann)
 
