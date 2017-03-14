@@ -164,8 +164,7 @@ Users expect program analysis tools to be able to analyze programs that are scat
 
 The main goal of this project is making Ultimate's C interface able to create one analysable representation (one control flow graph) from a C program distributed over several input files and headers.
 
-We expect that the main (early) work will be research regarding the inner workings of CDT. You can see how we currently use CDT in the class
-[../blob/dev/trunk/source/CDTParser/src/de/uni_freiburg/informatik/ultimate/cdt/parser/CDTParser.java](`de.uni_freiburg.informatik.ultimate.cdt.parser.CDTParser`) and there in the method `parseAST(...)`.
+We expect that the main (early) work will be research regarding the inner workings of CDT. You can see how we currently use CDT in the class [`de.uni_freiburg.informatik.ultimate.cdt.parser.CDTParser`](../blob/dev/trunk/source/CDTParser/src/de/uni_freiburg/informatik/ultimate/cdt/parser/CDTParser.java) and there in the method `parseAST(...)`.
 There, we create a wrapper node around an `IASTTranslationUnit`. The first question will be: can we create just one translation unit from the whole program (i.e., from multiple input files), or do we have to find another approach?
 
 
