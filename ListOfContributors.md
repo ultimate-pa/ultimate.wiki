@@ -30,7 +30,7 @@ Most Ultimate developers are students and researchers in the software engineerin
 * Jan Mortensen (NWA, Petri nets) 
 * Jeffery Hsu (incremental inclusion) 
 * Jens Stimpfle (NWA minimization) 
-* Jelena Barth (Jung visualization) 
+* Jelena Barth ([University of Freiburg](https://swt.informatik.uni-freiburg.de/staff/barth)) (Jung visualization) 
 * Jeremi Dzienian (Temporal Properties) 
 * [Julian Jarecki](https://github.com/IARI) (Petri nets) 
 * [Jochen Hoenicke](https://github.com/jhoenicke) ([University of Freiburg](https://swt.informatik.uni-freiburg.de/staff/hoenicke))
