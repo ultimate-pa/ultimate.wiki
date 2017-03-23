@@ -45,6 +45,7 @@ Most Ultimate developers are students and researchers in the software engineerin
 * [Matthias Heizmann](https://github.com/Heizmann) ([University of Freiburg](https://swt.informatik.uni-freiburg.de/staff/heizmann))
 * Matthias Keil (Prefuse visualization) 
 * Maximilian Rohland (floating point) 
+* Mostafa Mahmoud Mohamed (Kojak, TreeAutomizer)
 * Nicola Sheldrick (predecessor of ULTIMATE) 
 * [Numair Mansur](https://github.com/numairmansur) (fault localization) 
 * Robert Jakob (predecessor of ULTIMATE) 
