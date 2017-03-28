@@ -31,15 +31,15 @@ The various Ultimate plugins have to be loaded into Eclipse ("ULTIMATE" is used 
 Set preferences in your new workspace: 
   * [Prevent creation of `.gitignore` files](#git-and-eclipse)
   * Set Ant properties:
-   * Open the dialog "Window -> Preferences -> Ant -> Runtime"
-   * Go to the tab "Properties" and add the following properties if they are not already there (<name>:=<value>):
-     * `workspacedir`:=`${workspace_loc}`
+    * Open the dialog "Window -> Preferences -> Ant -> Runtime"
+    * Go to the tab "Properties" and add the following properties if they are not already there (<name>:=<value>):
+      * `workspacedir`:=`${workspace_loc}`
 
 Import all Ultimate plugins: 
   * Choose "File -> Import -> General -> Existing Projects into Workspace".
   * In "Select root directory", use the directory "ULTIMATE/source". In "Projects", a list of available projects should appear.
   * Select everything except "Website" and "WebsiteEclipseBridge".
-  * Click on "Finish".
+  * Click "Finish".
 
 Now, the "Package Explorer" should be filled with some existing projects.
 
@@ -60,14 +60,14 @@ Different configurations (e.g. Console or CDT Plugin) can be run in the same way
  * Open "Run"->"Run Configurations" dialog 
  * Open tab "Arguments"
  * Write in field "VM Arguments": -Xmx4096M -Xms1024M
- * The first argument sets the maximum heap size to 4096M (mega byte) and the second one the initial heap size to 1024M.
- * Never forget the M, otherwise Java uses bytes.
+   * The first argument sets the maximum heap size to 4096M (mega byte) and the second one the initial heap size to 1024M.
+   * Never forget the M, otherwise Java uses bytes.
  * `-agentlib:hprof=depth=7,cpu=samples` can be used for profiling.
- * for more options see [http://stas-blogspot.blogspot.de/2011/07/most-complete-list-of-xx-options-for.html] or 
-  * use java -XX:+PrintFlagsFinal to print available -XX options. 
-  * More diagnostic and experimental options can be added to list with following options: 
-   * -XX:+UnlockDiagnosticVMOptions 
-   * -XX:+UnlockExperimentalVMOptions (for Sun)
+ * for more options see [[http://stas-blogspot.blogspot.de/2011/07/most-complete-list-of-xx-options-for.html]] or 
+   * use java -XX:+PrintFlagsFinal to print available -XX options. 
+   * More diagnostic and experimental options can be added to list with following options: 
+     * -XX:+UnlockDiagnosticVMOptions 
+     * -XX:+UnlockExperimentalVMOptions (for Sun)
 
 ## Git and Eclipse
 Eclipse creates its own .gitignore files per project by default. Since we use a global .gitignore file for Ultimate in the root directory of the repository, those generated .gitignore files might interfere with our global ignores, if they are accidentally pushed.
