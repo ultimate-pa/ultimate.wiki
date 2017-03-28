@@ -1,5 +1,5 @@
 # Download and Installation
-This page explains how you setup a development environment for Ultimate. If you only want to produce a binary and use some of the tools, please have a look at [Build and Usage](Usage).
+This page explains how you setup a development environment for Ultimate. If you only want to produce a binary and use some of the tools, please have a look at [[Build and Usage|Usage]].
 
 ## Prerequisites 
 Install the following software packages
@@ -25,11 +25,11 @@ Now your `Installed Software` should look like this (it may be missing the Oomph
 ![](https://github.com/ultimate-pa/ultimate/wiki/img/ultimate-mars-sw.png)
 
 ## Create Ultimate Workspace 
-The various Ultimate plugins have to be loaded into Eclipse ("ULTIMATE" is used as a abbreviation for the Ultimate trunk directory). First, you have to create a workspace:
+The various Ultimate plugins have to be loaded into Eclipse ("ULTIMATE" is used as abbreviation for the Ultimate trunk directory). First, you have to create a workspace:
   * Eclipse asks you to choose a _workspace_ at startup. Use the directory "ULTIMATE/source". If the "Workspace Launcher" dialog is not shown, it can be found by selecting "File -> Switch Workspace".
 
 Set preferences in your new workspace: 
-  * [Prevent creation of `.gitignore` files](#Git and Eclipse)
+  * [Prevent creation of `.gitignore` files](#git-and-eclipse)
   * Set Ant properties:
    * Open the dialog "Window -> Preferences -> Ant -> Runtime"
    * Go to the tab "Properties" and add the following properties if they are not already there (<name>:=<value>):
@@ -43,7 +43,7 @@ Import all Ultimate plugins:
 
 Now, the "Package Explorer" should be filled with some existing projects.
 
-If you cannot build Ultimate because most of the projects have errors, check the [Troubleshooting](Troubleshooting) section of the Wiki. 
+If you cannot build Ultimate because most of the projects have errors, check the [[Troubleshooting]] section of the Wiki. 
 
 ## Create Run Configuration 
  * Open the project "BA_SiteRepository" 
