@@ -2,7 +2,7 @@
 This section contains instructions for Ultimate developers. 
  * [[Download and Installation|Installation]]
  * [[Troubleshooting]]
- * [[Third party software shipped with Ultimate|ThirdPartySoftware]]
+ * [[License]]
  * [[List of contributors|ListOfContributors]]
  * [[How-to add new developers|AddDeveloper]]
 
