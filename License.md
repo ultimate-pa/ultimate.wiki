@@ -1,3 +1,7 @@
+# License
+Ultimate consists of many plugins, all of whom are licensed under [LGPLv3](https://www.gnu.org/licenses/lgpl.html) with a custom linking exception unless noted on this page.
+We use several libraries that are compatible with LGPLv3 and list them in the following.
+
 ## Libraries
 | Library | License | Compatibility | Status |
 | --- | --- | --- | --- |
