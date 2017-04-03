@@ -2,7 +2,7 @@
 * **Ultimate Development**
   * [[Download and installation|Installation]]
   * [[Troubleshooting]]
-  * [[Third party software shipped with Ultimate|ThirdPartySoftware]]
+  * [[License|License]]
   * [[List of contributors|ListOfContributors]]
   * [[How-to add new developers|AddDeveloper]] 
 * **Ultimate Build System**
