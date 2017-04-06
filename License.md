@@ -21,10 +21,10 @@ We use several libraries that are compatible with LGPLv3 and list them in the fo
 | [JSTL](https://jstl.java.net) | CDDL and GPLv2 | ? | ?, but if then only in web interface (not distributed) |
 | [JSON](http://www.json.org/) | ? | ? | ?, but if then only in web interface (not distributed) |
 | [SMTInterpol](https://github.com/ultimate-pa/smtinterpol) | [LGPLv3](https://github.com/ultimate-pa/smtinterpol/blob/master/COPYING.LESSER) | [Compatible to LGPLv3](https://www.gnu.org/licenses/license-list.html#LGPL)  | Used |
-| ojAlgo | MIT License | [Compatible to LGPLv3](https://www.gnu.org/licenses/license-list.html#X11License) | Currently unused and not distributed |
+| [ojAlgo](http://ojalgo.org/) | MIT License | [Compatible to LGPLv3](https://www.gnu.org/licenses/license-list.html#X11License) | Currently unused and not distributed |
 | Apache commons Lang | ? | ? | ? |
 | JavaBDD | ? | ? | ? |
-| log4j2 | ? | ? | ? |
+| [log4j2](https://logging.apache.org/log4j/2.x/) | Apache 2.0 (included in jar-file) | [Compatible to LGPLv3](https://www.gnu.org/licenses/license-list.html#apache2) | Currently unused and not distributed |
 | Disruptor | ? | ? | ? |
 
 ## Binaries
