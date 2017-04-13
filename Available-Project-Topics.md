@@ -204,4 +204,5 @@ The project would involve integrating JavaSMT into Ultimate, implementing a wrap
 
 ## Polyhedral Danger Invariants
 Contact: [Matthias](https://github.com/Heizmann)
+
 Transfer idea of [2016FM - David,Kesseli,Kroening,Lewis - Danger Invariants](www.kroening.com/papers/fm2016-danger.pdf) to polyhedral invariants and implement the approach in Ultimate.
