@@ -9,7 +9,7 @@
 ##### 2. Get write access to the github repository.
 
 * New developer needs a GitHub account.
-* [Invite new developer](https://github.com/orgs/ultimate-pa/invitations/new)
+* [Invite new developer](https://github.com/orgs/ultimate-pa/people)
 * Developers with privileges for this task: ???
 
 ##### 3. Subscribe to ultimate@informatik.uni-freiburg.de mailalias
