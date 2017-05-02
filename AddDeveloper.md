@@ -14,8 +14,8 @@
 
 ##### 3. Subscribe to ultimate@informatik.uni-freiburg.de mailalias
 
-*  If the developer has an account at our faculty.  Use the tftool and execute `subscribe ultimate alice` (where alice is the name of her account). Developers with privileges for this task: Jochen, Matthias
-*  If the developer does not have an account at our faculty then follow [the instructions from the SWT service website](https://swt.informatik.uni-freiburg.de/service/subversion-info)
-*  Inform the new developer that she will now receives emails that are written to ultimate@informatik.uni-freiburg.de.
+*  If the developer has an account at our faculty, use the tftool and execute `subscribe ultimate alice` (where alice is the name of her account). Developers with privileges for this task: Jochen, Matthias
+*  If the developer does not have an account at our faculty, follow [the instructions from the SWT service website](https://swt.informatik.uni-freiburg.de/service/subversion-info)
+*  Inform the new developer that she will now receive emails that are written to ultimate@informatik.uni-freiburg.de.
 
 ##### 4. Inform new developer about our [coding conventions](https://github.com/ultimate-pa/ultimate/wiki/CodingConvention)
