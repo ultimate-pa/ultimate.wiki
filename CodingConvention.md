@@ -54,12 +54,11 @@ We actually use many more conventions, but instead of listing all of them you sh
  
 **Configure the project bindings**
  * Mark the projects you want to work with.
-
-  If you want to work with all projects, mark them as follows
-  * Mark all projects in your Ultimate Workspace
-  * Unmark all that already have Sonar bindings 
-  * Unmark non-Java projects like Servers, BA_*, Web*, 
-  * Unmark all test projects
+ If you want to work with all projects, mark them as follows
+   * Mark all projects in your Ultimate Workspace
+   * Unmark all that already have Sonar bindings 
+   * Unmark non-Java projects like Servers, BA_*, Web*, 
+   * Unmark all test projects
  * Right-click on the marked projects and select "SonarLint" -> "Bind to a Sonar Qube Project..."
   * The following dialog presents you with the local name of your projects in the left column, and the remote name on the right column.
   * First, click "Refresh project list" in the dialog
