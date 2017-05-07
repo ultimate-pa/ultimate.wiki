@@ -18,22 +18,18 @@ Check the following:
  * **xjc not found**  
   If there are errors in ToolchainData.java during the build, the reason might be that `xjc` is not found. `xjc` is part of the Java SDK. Add `/path/to/jdk/bin` to your PATH environment variable and restart Eclipse.
  * **Environment variable not set**  
-  An Ant script may fail with the message  
-<code>
-generate_ast:
-     [java] Error: Could not find or load main class de.uni_freiburg.informatik.ultimate.astbuilder.Main
-     [java] Java Result: 1
-</code>  
+  An Ant script may fail with the message
+  <code>generate_ast:
+  [java] Error: Could not find or load main class de.uni_freiburg.informatik.ultimate.astbuilder.Main
+  [java] Java Result: 1</code>
   This can mean that a variable mapping is missing. 
-  1. Open the dialog "Window -> Preferences -> Ant -> Runtime" 
-  1. Go to the tab "Properties" 
-  1. Check if you have a mapping from the global property "workspacedir" to the value "${workspace_loc}". 
-  1. If it is missing, add it. 
+    1. Open the dialog "Window -> Preferences -> Ant -> Runtime"
+    2. Go to the tab "Properties"
+    3. Check if you have a mapping from the global property `workspacedir` to the value `${workspace_loc}`.
+    4. If it is missing, add it. 
  * **Spaces in Eclipse path**  
   If you work with Eclipse Mars under Windows and get an error message like  
-<code>
-the archive: C:/Program%20Files%20(x86)/Eclipse%20Mars/plugins/org.eclipse.swt.win32.win32.x86_64_3.104.0.v20150528-0211.jar which is referenced by the classpath, does not exist.
-</code>  
+  <code>the archive: C:/Program%20Files%20(x86)/Eclipse%20Mars/plugins/org.eclipse.swt.win32.win32.x86_64_3.104.0.v20150528-0211.jar which is referenced by the classpath, does not exist</code>
    you have encountered a bug in Eclipse Mars. Namely it cannot deal with directory names containing spaces.
    If you do not want to move your Eclipse installation, you may use a solution from [Stackoverflow](http://stackoverflow.com/questions/31140101/eclipse-mars-ant-task-references-missing-swt-library).
    Summary: make a link of all involved directories with spaces that is named such that all spaces are replaced by "%20"
