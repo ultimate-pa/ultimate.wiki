@@ -45,11 +45,12 @@ We actually use many more conventions, but instead of listing all of them you sh
  * Go to "Window" -> "Show View" -> "Other..." -> "SonarLint" 
  * Open the view "SonarQube Servers"
  * Find the SonarQube Servers view in your workspace 
- * Add a new connection: 
-  * Server URL: `https://monteverdi.informatik.uni-freiburg.de/sonar`
-  * Server Label: `monteverdi`
-  * Username: `<blank>`
+ * Add a new connection: (Note: The names have changed with SonarLint v3.1.)
+  * URL: `https://monteverdi.informatik.uni-freiburg.de/sonar`
+  * Username / Token: `<blank>`
   * Password: `<blank>`
+  * Organization: `<blank>`
+  * Name: `monteverdi`
  * Test the connection (it should work if you have internet and https://monteverdi.informatik.uni-freiburg.de/sonar is reachable).
  
 **Configure the project bindings**
