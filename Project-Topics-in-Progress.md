@@ -1,3 +1,8 @@
+## Error Localization
+Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schilling/) and [Matthias](https://github.com/Heizmann)
+
+[[Link to project page|Error-Localization]]
+
 ## Minimization of Büchi Nested Word Automata by Lookahead Simulation
 Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schilling/)
 
@@ -43,7 +48,7 @@ Contact: [Alexander](http://swt.informatik.uni-freiburg.de/staff/nutz)
 The memory model that is currently used by the C-to-Boogie-translation represents C's heap as one large Boogie array (to be precise one per Boogie type). This can cause inefficiency in various places in the verification. We want to apply pointer analysis to be able to split the heap representation into many arrays where we can always be sure which pointer accesses which array.
 
 ## Data flow graphs for parallel programs
-Contact:  [Alex](https://github.com/alexandernutz)
+Contact: [Alexander](https://github.com/alexandernutz)
 
 Say we have a way of proving correctness of a program (+ property) given its data flow graph (DFG) which we call data flow proofs.
 
