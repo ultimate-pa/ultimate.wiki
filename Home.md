@@ -5,6 +5,7 @@ This section contains instructions for Ultimate developers.
  * [[License]]
  * [[List of contributors|ListOfContributors]]
  * [[How-to add new developers|AddDeveloper]]
+ * [[How-to add a new automata operation|AddAutomataOperation]]
 
 ### Ultimate Build System
  * [[Overview|Build/Overview]]
