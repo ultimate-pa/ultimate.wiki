@@ -38,3 +38,9 @@ Some preliminary ideas.
 * One possible answer: When some (or only the last?) function whose result is influenced by user/network has the @ symbol. (Means that specific user input can trigger bug)
 
 One task: Check the ``trunk/examples/programs/toy/faultlocalization/vadim/`` examples that Vadim Mutilin form the Linux Verification Center has sent to us.
+
+# Improve Performance
+Find bottlenecks in analysis of large counterexamples.
+Matthias: The bottleneck for the LDV examples seems to be the array quantifier elimination during the computation of WP for summaries (resp. the return statements).
+* The array quantifier elimination can be improved significantly (explicit index-value comparison instead of simplifyDDA postprocessing).
+* Compute WP without explicit summaries (use symbolic summary for return, compute preliminary WP up to call, instanciate symbolic summary, obtain  final WP via post-processing).
