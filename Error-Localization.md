@@ -32,3 +32,7 @@ Some preliminary ideas.
 * "Error Supporting"
 * "Error Fostering"
 * Something related to "Security"
+
+# Security Analysis
+* When is a bug a security bug?
+* One possible answer: When some (or only the last?) function whose result is influenced by user/network has the @ symbol. (Means that specific user input can trigger bug)
