@@ -17,3 +17,18 @@ If Hoare triple `{P} pi[i] {Q}` is unsatisfiable and `pi[i]` is in the unsatisfi
  * if `pi[i]` is a havoc statement `havoc(x)`, then `P => WP(Q, havoc(x))` does not hold.
 
 # Skeleton for the paper
+
+
+# Terminology
+(my email form 2017-02-14)
+How should we call the "normal" relevancy and the "Golden Frame" relevancy?
+
+Some preliminary ideas.
+"Assignment Relevancy" and "Havoc Relevancy"
+"Restrictive Relevancy" and "Relaxing Relevancy"
+"Input Relevancy"
+Something that does not have "Relevancy" in its name.
+"Error Enforcing" and "Error Admitting"
+"Error Supporting"
+"Error Fostering"
+Something related to "Security"
