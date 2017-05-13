@@ -24,11 +24,11 @@ If Hoare triple `{P} pi[i] {Q}` is unsatisfiable and `pi[i]` is in the unsatisfi
 How should we call the "normal" relevancy and the "Golden Frame" relevancy?
 
 Some preliminary ideas.
-"Assignment Relevancy" and "Havoc Relevancy"
-"Restrictive Relevancy" and "Relaxing Relevancy"
-"Input Relevancy"
-Something that does not have "Relevancy" in its name.
-"Error Enforcing" and "Error Admitting"
-"Error Supporting"
-"Error Fostering"
-Something related to "Security"
+* "Assignment Relevancy" and "Havoc Relevancy"
+* "Restrictive Relevancy" and "Relaxing Relevancy"
+* "Input Relevancy"
+* Something that does not have "Relevancy" in its name.
+* "Error Enforcing" and "Error Admitting"
+* "Error Supporting"
+* "Error Fostering"
+* Something related to "Security"
