@@ -18,6 +18,7 @@ Another possible criteria to determine the relevancy of an assume statement is :
 ### Call/return statements?
 
 # Comparison to related work
+* Do others also consider assume statements?
 * Why do we replace assignments by havoc and not by skip? 
 <br />One example why we need it: `x:=7; x:=7; assert x!=7;` (TODO: more convincing example)
 
