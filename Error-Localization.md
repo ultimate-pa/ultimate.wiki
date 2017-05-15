@@ -1,6 +1,6 @@
 # More types of statements
-* Should we handle assume statements separately?
-* Call/return statements?
+### Should we handle assume statements separately?
+### Call/return statements?
 
 # Comparison to related work
 * test
