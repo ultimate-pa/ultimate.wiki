@@ -15,6 +15,14 @@ I think the triple will **always** be unsatisfiable, but the assume statement is
 
 Another possible criteria to determine the relevancy of an assume statement is : <br />
 ![image](https://cloud.githubusercontent.com/assets/4897599/26059804/46866b7c-3983-11e7-9cf6-36bbf989ddcc.png) is relevant if replacing this assume statement with ![image](https://cloud.githubusercontent.com/assets/4897599/26060348/0c2064c2-3985-11e7-869f-b079d328ff2c.png) (else) and the corresponding else branch does not lead us to the error anymore
+
+#### 2017-05-17 Discussion assume statements
+* do not try to find relevance criterion for assume statements
+* our analysis finds "only" error relevant value assignments
+* in a trace we cannot pinpoint the assume statement that causes the error -- the programmer could always introduce an `assume false` and the error would not be reachable on this trace
+* we take control flow structure of program as given and find only "faulty assignments"
+
+
 ### Call/return statements?
 
 # Comparison to related work
