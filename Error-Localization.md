@@ -10,7 +10,7 @@ Should we consider several error traces?
 
 How?
 
-# Proof of correctness
+# Proof of correctness of our Algorithm
 We proved that if an assignment statement `Pi[i]` of the form `x:=t` at position **i** is relevant then `P => WP(Q, havoc(x))` does not hold. Where `Q = not WP(false; pi[i+1, n])` and `P = not WP(false; pi[i,n])`.<br />
 But the way our algorithm actually works is, it checks if the hoare triple `{P} pi[i] {Q}` is valid  (that is the triple (P, pi[i], -Q) is unsatisfiable ) and it checks if the statement `x:=t` is in the unsatisfiable core. If yes, then the statement is marked as relevant.
 
