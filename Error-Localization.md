@@ -12,14 +12,15 @@ How?
 
 # Proof of correctness
 We proved that if an assignment statement `Pi[i]` of the form `x:=t` at position **i** is relevant then `P => WP(Q, havoc(x))` does not hold. Where `Q = not WP(false; pi[i+1, n])` and `P = not WP(false; pi[i,n])`.<br />
-But the way our algorithm actually works is, it checks if the hoare triple `{P} pi[i] {Q}` is valid <br />
-**TO BE CONTINED**
+But the way our algorithm actually works is, it checks if the hoare triple `{P} pi[i] {Q}` is valid  (that is the triple (P, pi[i], -Q) is unsatisfiable ) and it checks if the statement `x:=t` is in the unsatisfiable core. If yes, then the statement is marked as relevant.
 
+In case of the havoc statement, our algorithm checks if the hoare triple is satisfiable. If yes, then the havoc is relevant.
 
-Add a lemma that says:
-If Hoare triple `{P} pi[i] {Q}` is unsatisfiable and `pi[i]` is in the unsatisfiable core, then
- * if `pi[i]` is an assignment statement `x := t`, then `P => WP(Q, havoc(x))` does not hold.
- * if `pi[i]` is a havoc statement `havoc(x)`, then `P => WP(Q, havoc(x))` does not hold.
+Add 2 lemmas stating:
+
+- If `pi[i]` is an assignment statement of the form`x := t` and the hoare triple `{P} pi[i] {Q}` is unsatisfiable and `pi[i]` is in the unsatisfiable core, then  `P => WP(Q, havoc(x))` does not hold.
+
+- if `pi[i]` is a havoc statement of the form `havoc(x)` and the hoare triple `{P} pi[i] {Q}` is satisfiable then `P => WP(Q, havoc(x))` does not hold.
 
 # Skeleton for the paper
 
