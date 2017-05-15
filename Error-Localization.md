@@ -1,5 +1,13 @@
 # More types of statements
 ### Should we handle assume statements separately?
+Suppose we have an `assume` statement 
+![image](https://cloud.githubusercontent.com/assets/4897599/26057681/ed2585e8-397a-11e7-8398-ea1260c2d427.png)
+
+To check if the assume statement is relevant or not, our algorithm checks if the following triple is unsatisfiable:
+![image](https://cloud.githubusercontent.com/assets/4897599/26058063/738c37d4-397c-11e7-9e8f-fe8e05e5d9ee.png)
+
+
+I think the triple will **always** be unsatisfiable, but the assume statement is never in the unsatisfiable core and hence never marked as relevant in our implementation.
 ### Call/return statements?
 
 # Comparison to related work
