@@ -19,6 +19,7 @@ Another possible criteria to determine the relevancy of an assume statement is :
 
 # Comparison to related work
 * test
+* Why do we replace assignments by havoc and not by skip? (one example: x:=7; x:=7; assert x!=7;)
 
 # Several error traces
 Should we consider several error traces?
