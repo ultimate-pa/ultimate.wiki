@@ -1,6 +1,7 @@
 # More types of statements
 ### Should we handle assume statements separately?
 Suppose we have an `assume` statement 
+
 ![image](https://cloud.githubusercontent.com/assets/4897599/26057681/ed2585e8-397a-11e7-8398-ea1260c2d427.png)
 
 To check if the assume statement is relevant or not, our algorithm checks if the following triple is unsatisfiable:
