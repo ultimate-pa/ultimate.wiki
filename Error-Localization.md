@@ -25,6 +25,7 @@ Another possible criteria to determine the relevancy of an assume statement is :
 
 
 ### Call/return statements?
+TODO check examples (better small ones with procedure calls, probably SV-COMP benchmarks form subcategory/folder recursive)
 
 # Comparison to related work
 * Do others also consider assume statements?
