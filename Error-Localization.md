@@ -37,6 +37,8 @@ Add 2 lemmas stating:
 
 - if `pi[i]` is a havoc statement of the form `havoc(x)` and the hoare triple `{P} pi[i] {Q}` is satisfiable then `P => WP(Q, havoc(x))` does not hold.
 
+No need to state the lemmas. Just a paragraph explaining how we do it in practice
+
 # Skeleton for the paper
 
 
