@@ -21,6 +21,7 @@ Another possible criteria to determine the relevancy of an assume statement is :
 * our analysis finds "only" error relevant value assignments
 * in a trace we cannot pinpoint the assume statement that causes the error -- the programmer could always introduce an `assume false` and the error would not be reachable on this trace
 * we take control flow structure of program as given and find only "faulty assignments"
+* TODO find good arguments (maybe in related work) why we do not analyze assumes
 
 
 ### Call/return statements?
