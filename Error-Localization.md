@@ -10,6 +10,11 @@ To check if the assume statement is relevant or not, our algorithm checks if the
 
 
 I think the triple will **always** be unsatisfiable, but the assume statement is never in the unsatisfiable core and hence never marked as relevant in our implementation.
+<br />**Possible Solution:**
+<br />Maybe we don't need to consider the relevancy of an assume statement . We should consider the branch after the assume statement. If the branch is relevant, then the assume statement is relevant. 
+
+Another possible criteria to determine the relevancy of an assume statement is : <br />
+![image](https://cloud.githubusercontent.com/assets/4897599/26059804/46866b7c-3983-11e7-9cf6-36bbf989ddcc.png) is relevant if replacing this assume statement with ![image](https://cloud.githubusercontent.com/assets/4897599/26060348/0c2064c2-3985-11e7-869f-b079d328ff2c.png) (else) and the corresponding else branch does not lead us to the error anymore
 ### Call/return statements?
 
 # Comparison to related work
