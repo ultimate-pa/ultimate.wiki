@@ -33,6 +33,15 @@ If you implement an operation that works only on finite automata, you might want
 
 Nonetheless, the syntax of Automata Script allows you to define a finite automaton (without explicitly setting empty call/return alphabets). This syntax can be seen in our [finite automata demonstration example](https://monteverdi.informatik.uni-freiburg.de/tomcat/Website/?ui=int&tool=automata_library&task=automataScript&sample=606706886).
 
+## Where can I Find Büchi Automata?
+We do not encode the accepting condition in automata data structures. Hence every automaton can be seen as a Büchi automaton or as an automaton on finite words. Operations for Büchi automata have the prefix buchi (e.g., buchiAccepts, buchiIsEmpty) whereas operations on finite words do not have this prefix (e.g., accepts, isEmpty).
+
+
+## Do you Support Other Types of Omega Automata?
+Not yet, but if you want to implement support for these we are happy to assist you.
+
+## Construction of Automata for non-on-demand operations
+If you want to construct an automaton, you can construct an instance of the `NestedWordAutomata` class, this class has methods for adding states and transitions.
 
 
 ## Limitations of Automata Script
@@ -47,7 +56,3 @@ Hence, if your operation takes as input or returns a different type (e.g., HashS
 
 ## On-demand Operations
 TODO
-
-bring everything that is visible from outside in a consistent state.
-
-Every operation should check if 
