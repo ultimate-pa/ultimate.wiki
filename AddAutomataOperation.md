@@ -44,7 +44,11 @@ Not yet, but if you want to implement support for these we are happy to assist y
 If you want to construct an automaton, you can construct an instance of the `NestedWordAutomata` class, this class has methods for adding states and transitions.
 
 ## Operations with on-demand construction of automata
-In our applications, we often apply operations in a row. E.g., if we check an inclusion A ⊆ B, we check emptiness of an intersection where one operand is the complementation of a totalized and determinized input automaton B. If we would construct determinization of B explicitly this would probably be a wast of resources since in many cases the intersection does not have to see the full state space of the determinized automaton.
+In our applications, we often apply operations in a row. E.g., if we check an inclusion A ⊆ B, we check emptiness of an intersection where one operand is the complementation of a totalized and determinized input automaton B. If we would construct determinization of B explicitly this would probably be a waste of resources since in many cases the intersection does not have to see the full state space of the determinized automaton.
+In our program verification algorithm the problem is even more severe because the automaton B is not given explicitly and the check if specific transition exists is costly (in fact we do not check if a certain transition exists by we ask for all successors of a given state under a given symbol).
+We approach this problem by supporting *on-demand automata implemementations*. These implementations do not store all states and transitions of the automaton explicitly but must only be able to provide initial states and successor transitions for given states.
+TODO
+
 
 ## Limitations of Automata Script
 The types supported by the Automata Script Interpreter are
@@ -53,7 +57,3 @@ The types supported by the Automata Script Interpreter are
 * all types of automata supported by ultimate
 * various kinds of words (word, lasso-shaped omega words, nested words, lasso-shaped omega nested words, trees)
 Hence, if your operation takes as input or returns a different type (e.g., HashSet of automata) you will not be able to use the operation in the Automata Script Interpreter.
-
-
-
-
