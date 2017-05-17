@@ -26,6 +26,15 @@ This method should be called in every time consuming loop.
 In case this method returns false the operation should throw a `AutomataOperationCanceledException`.
 Callers of automata operations will catch this exception and handle it accordingly.
 
+## Where can I Find Finite Automata?
+We consider finite automata as a special case of nested word automata (resp. visibly pushdown automata) where the call alphabet is empty, the return alphabet is empty, there are no call transitions and there are no return transitions.
+We use the data structures for nested word automata to represent finite automata and you can use every operation for nested word automata also for finite automata.
+If you implement an operation that works only on finite automata, you might want to use the static `NestedWordAutomataUtil.isFiniteAutomaton(....)` method to check you operand(s) and throw an UnsupportedOperationException if the operand is not a finite automaton.
+
+Nonetheless, the syntax of Automata Script allows you to define a finite automaton (without explicitly setting empty call/return alphabets). This syntax can be seen in our [finite automata demonstration example](https://monteverdi.informatik.uni-freiburg.de/tomcat/Website/?ui=int&tool=automata_library&task=automataScript&sample=606706886).
+
+
+
 ## Limitations of Automata Script
 The types supported by the Automata Script Interpreter are
 * bool
