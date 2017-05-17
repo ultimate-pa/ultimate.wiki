@@ -1,4 +1,4 @@
-# How-to add a new automata operation
+# How-to Add a new Automata Operation
 
 ## Automata in Ultimate
 The automata support in Ultimate is split into two "modules".
@@ -7,7 +7,7 @@ If you want to integrate our automata library in your tool, this module is suffi
 * The Automata Script Interpreter which is a text-based user interface for the automata library.
 Automata Script is a file format that allows you to write down automata and to write down automata operations that should be executed by Ultimate. You can find several examples of these files on the [Automata Library website](https://ultimate.informatik.uni-freiburg.de/automata_library)
 
-## Add a new Operation
+## Add a new operation
 Implement an [IOperation](../../blob/dev/trunk/source/Library-Automata/src/de/uni_freiburg/informatik/ultimate/automata/IOperation.java) according to the conventions written in the class documentation.
 If your class file is stored in one of the following packages or subfolders, it will be immediately available to the Automata Script Interpreter.
 * "de.uni_freiburg.informatik.ultimate.automata.alternating",
@@ -18,7 +18,7 @@ If your class file is stored in one of the following packages or subfolders, it 
 
 We note that automata operations in Automata Script are not case sensitive.
 
-## Timeout Management
+## Timeout management
 Ultimate does not have any capabilities to kill running operations. Ultimate provides only a service that knows if the timeout specified by the caller is already overdue or the operations was cancelled externally for a different reason.
 The constructor or each operation should takes as first argument a AutomataLibraryServices object.
 The cancellation request is queried by `mServices.getProgressAwareTimer().continueProcessing()`.
@@ -26,18 +26,18 @@ This method should be called in every time consuming loop.
 In case this method returns false the operation should throw a `AutomataOperationCanceledException`.
 Callers of automata operations will catch this exception and handle it accordingly.
 
-## Where can I Find Finite Automata?
+## Where can I find finite automata?
 We consider finite automata as a special case of nested word automata (resp. visibly pushdown automata) where the call alphabet is empty, the return alphabet is empty, there are no call transitions and there are no return transitions.
 We use the data structures for nested word automata to represent finite automata and you can use every operation for nested word automata also for finite automata.
 If you implement an operation that works only on finite automata, you might want to use the static `NestedWordAutomataUtil.isFiniteAutomaton(....)` method to check you operand(s) and throw an UnsupportedOperationException if the operand is not a finite automaton.
 
 Nonetheless, the syntax of Automata Script allows you to define a finite automaton (without explicitly setting empty call/return alphabets). This syntax can be seen in our [finite automata demonstration example](https://monteverdi.informatik.uni-freiburg.de/tomcat/Website/?ui=int&tool=automata_library&task=automataScript&sample=606706886).
 
-## Where can I Find Büchi Automata?
+## Where can I find Büchi automata?
 We do not encode the accepting condition in automata data structures. Hence every automaton can be seen as a Büchi automaton or as an automaton on finite words. Operations for Büchi automata have the prefix buchi (e.g., buchiAccepts, buchiIsEmpty) whereas operations on finite words do not have this prefix (e.g., accepts, isEmpty).
 
 
-## Do you Support Other Types of Omega Automata?
+## Do you support other types of omega automata?
 Not yet, but if you want to implement support for these we are happy to assist you.
 
 ## Construction of Automata for non-on-demand operations
@@ -50,7 +50,7 @@ We approach this problem by supporting *on-demand automata implemementations*. T
 TODO
 
 
-## Limitations of Automata Script
+## Limitations of automata script
 The types supported by the Automata Script Interpreter are
 * bool
 * int
