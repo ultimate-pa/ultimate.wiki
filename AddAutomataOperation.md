@@ -43,6 +43,8 @@ Not yet, but if you want to implement support for these we are happy to assist y
 ## Construction of Automata for non-on-demand operations
 If you want to construct an automaton, you can construct an instance of the `NestedWordAutomata` class, this class has methods for adding states and transitions.
 
+## Operations with on-demand construction of automata
+In our applications, we often apply operations in a row. E.g., if we check an inclusion A ⊆ B, we check emptiness of an intersection where one operand is the complementation of a totalized and determinized input automaton B. If we would construct determinization of B explicitly this would probably be a wast of resources since in many cases the intersection does not have to see the full state space of the determinized automaton.
 
 ## Limitations of Automata Script
 The types supported by the Automata Script Interpreter are
@@ -54,5 +56,4 @@ Hence, if your operation takes as input or returns a different type (e.g., HashS
 
 
 
-## On-demand Operations
-TODO
+
