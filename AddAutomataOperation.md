@@ -40,14 +40,15 @@ We do not encode the accepting condition in automata data structures. Hence ever
 ## Do you support other types of omega automata?
 Not yet, but if you want to implement support for these we are happy to assist you.
 
-## Construction of Automata for non-on-demand operations
+## Construction of automata for non-on-demand operations
 If you want to construct an automaton, you can construct an instance of the `NestedWordAutomata` class, this class has methods for adding states and transitions.
 
 ## Operations with on-demand construction of automata
 In our applications, we often apply operations in a row. E.g., if we check an inclusion A ⊆ B, we check emptiness of an intersection where one operand is the complementation of a totalized and determinized input automaton B. If we would construct determinization of B explicitly this would probably be a waste of resources since in many cases the intersection does not have to see the full state space of the determinized automaton.
 In our program verification algorithm the problem is even more severe because the automaton B is not given explicitly and the check if specific transition exists is costly (in fact we do not check if a certain transition exists by we ask for all successors of a given state under a given symbol).
 We approach this problem by supporting *on-demand automata implemementations*. These implementations do not store all states and transitions of the automaton explicitly but must only be able to provide initial states and successor transitions for given states.
-TODO
+
+TODO: explain link to interface and nice implementation
 
 
 ## Limitations of automata script
