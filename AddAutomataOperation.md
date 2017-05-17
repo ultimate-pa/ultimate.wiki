@@ -51,10 +51,10 @@ We approach this problem by supporting *on-demand automata implemementations*. T
 TODO: explain link to interface and nice implementation
 
 
-## Limitations of automata script
-The types supported by the Automata Script Interpreter are
+## Limitations of Automata Script
+The types supported by the Automata Script interpreter are
 * bool
 * int
 * all types of automata supported by Ultimate
 * various kinds of words (word, lasso-shaped omega words, nested words, lasso-shaped omega nested words, trees)
-Hence, if your operation takes as input or returns a different type (e.g., HashSet of automata) you will not be able to use the operation in the Automata Script Interpreter.
+Hence, if your operation takes as input or returns a different type (e.g., HashSet of automata) you will not be able to use the operation in the Automata Script interpreter.
