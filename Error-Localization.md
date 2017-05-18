@@ -1,3 +1,5 @@
+# Extension in Relevancy definition.
+
 # More types of statements
 ### Should we handle assume statements separately?
 Suppose we have an `assume` statement 
