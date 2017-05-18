@@ -21,8 +21,11 @@ Another possible criteria to determine the relevancy of an assume statement is :
 * our analysis finds "only" error relevant value assignments
 * in a trace we cannot pinpoint the assume statement that causes the error -- the programmer could always introduce an `assume false` and the error would not be reachable on this trace
 * we take control flow structure of program as given and find only "faulty assignments"
-* TODO find good arguments (maybe in related work) why we do not analyze assumes
-
+* **TODO** find good arguments (maybe in related work) why we do not analyze assumes
+### Why we don't analyze assume statements?
+**[Trying to provide some good arguments]**
+We don't analyze assume statements because they don't have any impact on the state of the program. We are interested in transitions that can have an impact on the program states. We are interested in transitions that can potentially take the program in a state Q, such that if we execute the rest of the trace from the program state Q, the error is not reachable anymore. <br />
+A statement is relevant if changing it to havoc cause some assume to become restrictive. that means that the value we assign to the variable in the assignment is important to reach the error. Assume statements do not change the values of the variables.In our analysis we are interested in how different transition's effect on program states effect the reachability of error.
 
 ### Call/return statements?
 TODO check examples (better small ones with procedure calls, probably SV-COMP benchmarks form subcategory/folder recursive)
