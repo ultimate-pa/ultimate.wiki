@@ -1,8 +1,8 @@
 ## Ultimate development
 This section contains instructions for Ultimate developers. 
  * [[Download and Installation|Installation]]
- * [[Run analyses using the developer GUI|Developer GUI]]
  * [[Troubleshooting]]
+ * [[Run analyses using the developer GUI|Developer GUI]]
  * [[License]]
  * [[List of contributors|ListOfContributors]]
  * [[How-to add new developers|AddDeveloper]]
