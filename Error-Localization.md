@@ -28,7 +28,13 @@ Another possible criteria to determine the relevancy of an assume statement is :
 TODO check examples (better small ones with procedure calls, probably SV-COMP benchmarks form subcategory/folder recursive)
 
 # Comparison to related work
-* Do others also consider assume statements?
+### Do others also consider assume statements?
+At least not in the approach with error invariants. <br />
+In the error invariants paper, they calculate the error invariant for each location. 
+<br /> An **invariant** is a formula that is satisfied by all states that are reachable at the position by the execution of the trace till that point. 
+<br /> An **error invariant** is an invariant for a position in an error trace that only captures states that will still produce the error, if the execution of the trace is continued from that position.
+<br /> **Inductive error invariants** are those error invariants that hold for consecutive positions in an error trace. They characterize statements in the trace that are not relevant for the error.
+
 ### Why do we replace assignments by havoc and not by skip? 
 Consider the following program:
 ```
@@ -55,6 +61,8 @@ Output on Ultimate:
 ```
 From the error trace, we see that if we would have replaced the second assignment with skip, then the assume statement in the end is not becoming restrictive and hence it would not be marked relevant. Infact none of the two assignments are relevant if we replace them with skip to check there relevance.<br />
 We want to see that if there is a possible assignment to x, which will cause the program to transition into `-error`. Replacing the assignment with skip does not allow us to see that. The only way to model this is to replace the assignment with havoc.
+![why havoc -](https://cloud.githubusercontent.com/assets/4897599/26199295/bc4e59e4-3bc9-11e7-8819-65c4f14aff7e.png)
+<br />  `x=7 `is the error state in this case. By replacing the assignment with `havoc`, we see that now there are transitions that lead us to the state <br /> `-error`
 
 # Several error traces
 Should we consider several error traces?
