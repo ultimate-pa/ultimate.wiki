@@ -8,7 +8,7 @@ If you want to integrate our automata library in your tool, this module is suffi
 Automata Script is a file format that allows you to write down automata and to write down automata operations that should be executed by Ultimate. You can find several examples of these files on the [Automata Library website](https://ultimate.informatik.uni-freiburg.de/automata_library)
 
 ## Add a new operation
-Implement an [IOperation](../blob/dev/trunk/source/Library-Automata/src/de/uni_freiburg/informatik/ultimate/automata/IOperation.java) according to the conventions written in the class documentation.
+Implement an [IOperation](../blob/dev/trunk/source/Library-Automata/src/de/uni_freiburg/informatik/ultimate/automata/IOperation.java) according to the conventions written in the interface documentation.
 If your class file is stored in one of the following packages or subfolders, it will be immediately available to the Automata Script Interpreter.
 * "de.uni_freiburg.informatik.ultimate.automata.alternating",
 * "de.uni_freiburg.informatik.ultimate.automata.nestedword.buchi",
