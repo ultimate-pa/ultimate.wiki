@@ -71,9 +71,19 @@ We want to see that if there is a possible assignment to x, which will cause the
 <br />  `x=7 `is the error state in this case. By replacing the assignment with `havoc`, we see that now there are transitions that lead us to the state <br /> `-error`
 
 # Several error traces
-Should we consider several error traces?
-
-How?
+### Should we consider several error traces?
+In the paper [From Symptom to Cause: Localizing Errors in Counterexample Traces](http://www.seas.upenn.edu/~mhnaik/pubs/popl03.pdf), the authors analyze multiple error traces.
+<br /> They present a technique that localize an error cause in an error trace, report a single error trace per error cause, and generate multiple error traces per error cause. 
+<br /> Algo:
+<br /> error trace t1 = [1,2,4,5]
+<br /> correct trace t2 = [1,2,3,5,6,7,9]
+<br /> Declare `line 4` is the cause of the error.
+<br /> Replace `line 4` by **halt** (halt statement instructs the model checker to stop exploring paths throught the statement at line 4) [skip ?].
+<br /> invoke the model checker again.
+<br /> the model checker now returns a new error trace, t3 = [1,2,3,5,6,8,9].
+<br /> Again compare t3 with the correct trace t2 and we see that `line 8` is responsible for the error.
+<br /> Another halt statement is introduced at `line 8` and the model checker is invoked for the 3rd time. Now the model checker says there are no more error in the program. 
+<br /> In summary the author's algorithm automatically produces two error traces t1 and t3 with different causes for the error. 
 
 # Proof of correctness of our Algorithm
 We proved that if an assignment statement `Pi[i]` of the form `x:=t` at position **i** is relevant then `P => WP(Q, havoc(x))` does not hold. Where `Q = not WP(false; pi[i+1, n])` and `P = not WP(false; pi[i,n])`.<br />
