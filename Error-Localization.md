@@ -29,6 +29,7 @@ A statement is relevant if changing it to havoc cause some assume to become rest
 
 ### Call/return statements?
 TODO check examples (better small ones with procedure calls, probably SV-COMP benchmarks form subcategory/folder recursive)
+**[Pending]**
 
 # Comparison to related work
 ### Do others also consider assume statements?
