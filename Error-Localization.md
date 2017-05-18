@@ -29,8 +29,32 @@ TODO check examples (better small ones with procedure calls, probably SV-COMP be
 
 # Comparison to related work
 * Do others also consider assume statements?
-* Why do we replace assignments by havoc and not by skip? 
-<br />One example why we need it: `x:=7; x:=7; assert x!=7;` (TODO: more convincing example)
+### Why do we replace assignments by havoc and not by skip? 
+Consider the following program:
+```
+procedure foo()
+{
+  var y: int;
+  var x: int; 
+  var z: int; 
+  x := 7;
+  x := 7;
+  assert(x != 7);
+}
+```
+The error trace will be: <br />
+`x := 7;  x := 7;  assume (x = 7)` <br />
+Output on Ultimate:
+```
+[L9]         -  x := 7;
+       VAL      [x=7]
+[L10]        *  x := 7;
+       VAL      [x=7]
+[L11]        -  assert x != 7;
+       VAL      [x=7]
+```
+From the error trace, we see that if we would have replaced the second assignment with skip, then the assume statement in the end is not becoming restrictive and hence it would not be marked relevant. Infact none of the two assignments are relevant if we replace them with skip to check there relevance.<br />
+We want to see that if there is a possible assignment to x, which will cause the program to transition into `-error`. Replacing the assignment with skip does not allow us to see that. The only way to model this is to replace the assignment with havoc.
 
 # Several error traces
 Should we consider several error traces?
