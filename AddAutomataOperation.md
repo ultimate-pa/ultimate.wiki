@@ -60,8 +60,13 @@ In order to get a well-tested operation you should do two things:
 1. Use assert statements in you .ats file. A test run of an .ats file is considered erroneous if some assert statement was evaluated to false.
 2. Implement the `checkResult(...)` method of your IOperation. If you run the JavaVM with assertions enabled (parameter -ea), the Automata Script interpreter will run the checkResult methods after each run of an operation and will throw an AssertionError if the `checkResult(...)` method returned false.
 
-A typical example for such a test suite is the [AutomataLibraryRegressionTestSuite](../blob/dev/trunk/source/UltimateRegressionTest/src/de/uni_freiburg/informatik/ultimate/regressiontest/generic/AutomataLibraryRegressionTestSuite.java). It executes all `.ats` files of the examples folder.
+### Manual tests
+A typical example for such a test suite is the [AutomataScriptTestSuite](../blob/dev/trunk/source/UltimateTest/src/de/uni_freiburg/informatik/ultimate/ultimatetest/suites/automatascript/AutomataScriptTestSuite.java). It executes all `.ats` files from the folders which are hardcoded in this test suite .java file.
+You run the testsuite by opening this file in Eclipse and "Run As > JUnit Plug-in Test" (not "JUnit Test"!).
+Do not forget to set the enable assertions (-ea) parameter for the Java virtual machine.
 
+### Automatic tests
+Every night we run all `.ats` files that are in the `trunk/examples/Automata/regression/` subfolder. You can see the results online (TODO find link). Furthermore you can see the line coverage of your tests (TODO find link).
 
 
 ## Run benchmarks on multiple files
