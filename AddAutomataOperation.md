@@ -40,6 +40,9 @@ We do not encode the acceptance condition in automata data structures. Hence eve
 ## Do you support other types of ω-automata?
 Not yet, but if you want to implement support for these we are happy to assist you.
 
+## Construction of states
+TODO: Link to IStateFactory, write documentation there
+
 ## Construction of automata for non-on-demand operations
 If you want to construct an automaton, you can construct an instance of the `NestedWordAutomaton` class.
 This class provides methods for adding states and transitions.
@@ -51,6 +54,11 @@ We approach this problem by supporting *on-demand automata implemementations*. T
 
 TODO: explain link to interface and nice implementation
 
+## Test operation on multiple files
+TODO
+
+## Run benchmarks on multiple files
+TODO
 
 ## Limitations of Automata Script
 The types supported by the Automata Script interpreter are
