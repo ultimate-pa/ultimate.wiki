@@ -55,7 +55,14 @@ We approach this problem by supporting *on-demand automata implemementations*. T
 TODO: explain link to interface and nice implementation
 
 ## Test operation on multiple files
-TODO
+We do not use unit tests in the automata library. Instead, we write for each operation a bunch of `.ats` files and use the testing framework of Ultimate to run the Automata Script interpreter on several files.
+In order to get a well-tested operation you should do two things:
+1. Use assert statements in you .ats file. A test run of an .ats file is considered erroneous if some assert statement was evaluated to false.
+2. Implement the `checkResult(...)` method of your IOperation. If you run the JavaVM with assertions enabled (parameter -ea), the Automata Script interpreter will run the checkResult methods after each run of an operation and will throw an AssertionError if the `checkResult(...)` method returned false.
+
+A typical example for such a test suite is the [AutomataLibraryRegressionTestSuite](../blob/dev/trunk/source/UltimateRegressionTest/src/de/uni_freiburg/informatik/ultimate/regressiontest/generic/AutomataLibraryRegressionTestSuite.java). It executes all `.ats` files of the examples folder.
+
+
 
 ## Run benchmarks on multiple files
 TODO
