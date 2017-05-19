@@ -71,6 +71,13 @@ Every night we run all `.ats` files that are in the `trunk/examples/Automata/reg
 
 ## Run benchmarks on multiple files
 TODO
+* we use testframework also for benchmarks
+* settings files for single operation, override commands in `.ats` file
+* use AutomataOperationStatistics
+* get csv for surfire folder
+* see example TODO link
+* do not use -ea
+
 
 ## Limitations of Automata Script
 The types supported by the Automata Script interpreter are
