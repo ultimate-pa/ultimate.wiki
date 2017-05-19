@@ -41,6 +41,8 @@ We do not encode the acceptance condition in automata data structures. Hence eve
 Not yet, but if you want to implement support for these we are happy to assist you.
 
 ## Construction of states
+We construct states in our automata library according to the [interface documentation of the IStateFactory](../blob/dev/trunk/source/Library-Automata/src/de/uni_freiburg/informatik/ultimate/automata/statefactory/IStateFactory.java)
+
 TODO: Link to IStateFactory, write documentation there
 
 ## Construction of automata for non-on-demand operations
