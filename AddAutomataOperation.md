@@ -74,9 +74,10 @@ In order to evaluate automata operations on several (hundreds, thousands) automa
 Typically, you have to provide two ingredients for an evaluation.
 1. _Automata_. You will find automata produced by Ultimate Automizer in our [automata benchmark repository](https://github.com/ultimate-pa/automata-benchmarks). If these are not appropriate for your purpose, ask [Matthias](http://swt.informatik.uni-freiburg.de/staff/heizmann) for other automata.
 2. _Support for statistics data_. Use the [AutomataOperationStatistics](../blob/dev/trunk/source/Library-Automata/src/de/uni_freiburg/informatik/ultimate/automata/AutomataOperationStatistics.java) to collect interesting information about input, output an behaviour of your operation.
- 
-TODO
-* settings files for single operation, override commands in `.ats` file
+
+Writing the operation that you want to evaluate into several (hundreds, thousands) of automata files can be tedious. Therefore the Automata Script interpreter has a special mode in which all operations written in the `.ats` file are ignored and a user defined expression is executed.  In this expression $1 refers to the first automaton that is defined in the `.ats` file, $2 refers to the second automaton...
+You find examples for preference files (.epf) that enable this special mode in the [Automata Script preference file folder](../blob/dev/trunk/examples/settings/AutomataScript).
+
 * get csv for surfire folder
 * see example TODO link
 * do not use -ea
