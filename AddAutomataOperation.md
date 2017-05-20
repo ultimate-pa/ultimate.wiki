@@ -73,7 +73,7 @@ Every night we run all `.ats` files that are in the `trunk/examples/Automata/reg
 In order to evaluate automata operations on several (hundreds, thousands) automata we also use our testing framework (see above).
 Typically, you have to provide two ingredients for an evaluation.
 1. _Automata_. You will find automata produced by Ultimate Automizer in our [automata benchmark repository](https://github.com/ultimate-pa/automata-benchmarks). If these are not appropriate for your purpose, ask [Matthias](http://swt.informatik.uni-freiburg.de/staff/heizmann) for other automata.
-2. _Support for statistics data_. Use the [AutomataOperationStatistics](../blob/dev/trunk/source/UltimateTest/src/de/uni_freiburg/informatik/ultimate/automata/AutomataOperationStatistics.java) to collect interesting information about input, output an behaviour of your operation.
+2. _Support for statistics data_. Use the [AutomataOperationStatistics](../blob/dev/trunk/source/Library-Automata/src/de/uni_freiburg/informatik/ultimate/automata/AutomataOperationStatistics.java) to collect interesting information about input, output an behaviour of your operation.
  
 TODO
 * settings files for single operation, override commands in `.ats` file
