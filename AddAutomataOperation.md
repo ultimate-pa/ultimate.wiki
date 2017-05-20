@@ -43,8 +43,6 @@ Not yet, but if you want to implement support for these we are happy to assist y
 ## Construction of states
 We construct states in our automata library according to the [interface documentation of the IStateFactory](../blob/dev/trunk/source/Library-Automata/src/de/uni_freiburg/informatik/ultimate/automata/statefactory/IStateFactory.java)
 
-TODO: Link to IStateFactory, write documentation there
-
 ## Construction of automata for non-on-demand operations
 If you want to construct an automaton, you can construct an instance of the `NestedWordAutomaton` class.
 This class provides methods for adding states and transitions.
@@ -72,10 +70,13 @@ Every night we run all `.ats` files that are in the `trunk/examples/Automata/reg
 
 
 ## Run benchmarks on multiple files
+In order to evaluate automata operations on several (hundreds, thousands) automata we also use our testing framework (see above).
+Typically, you have to provide two ingredients for an evaluation.
+1. _Automata_. You will find automata produced by Ultimate Automizer in our [automata benchmark repository](https://github.com/ultimate-pa/automata-benchmarks). If these are not appropriate for your purpose, ask [Matthias](http://swt.informatik.uni-freiburg.de/staff/heizmann) for other automata.
+2. _Support for statistics data_. Use the [AutomataOperationStatistics](../blob/dev/trunk/source/UltimateTest/src/de/uni_freiburg/informatik/ultimate/automata/AutomataOperationStatistics.java) to collect interesting information about input, output an behaviour of your operation.
+ 
 TODO
-* we use testframework also for benchmarks
 * settings files for single operation, override commands in `.ats` file
-* use AutomataOperationStatistics
 * get csv for surfire folder
 * see example TODO link
 * do not use -ea
