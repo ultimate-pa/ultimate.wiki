@@ -78,6 +78,8 @@ Typically, you have to provide two ingredients for an evaluation.
 Writing the operation that you want to evaluate into several (hundreds, thousands) of automata files can be tedious. Therefore the Automata Script interpreter has a special mode in which all operations written in the `.ats` file are ignored and a user defined expression is executed.  In this expression $1 refers to the first automaton that is defined in the `.ats` file, $2 refers to the second automaton...
 You find examples for preference files (.epf) that enable this special mode in the [Automata Script preference file folder](../blob/dev/trunk/examples/settings/AutomataScript).
 
+Using your preference files, you write a testsuite analogously to e.g., the [BuchiComplementationTestSuite](../blob/dev/trunk/source/UltimateTest/src/de/uni_freiburg/informatik/ultimate/ultimatetest/suites/automatascript/BuchiComplementationTestSuite.java) or the [AutomataMinimizationTestSuite](../blob/dev/trunk/source/UltimateTest/src/de/uni_freiburg/informatik/ultimate/ultimatetest/suites/automatascript/AutomataMinimizationTestSuite.java).
+
 * get csv for surfire folder
 * see example TODO link
 * do not use -ea
