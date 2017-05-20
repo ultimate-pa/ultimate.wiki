@@ -79,10 +79,11 @@ Writing the operation that you want to evaluate into several (hundreds, thousand
 You find examples for preference files (.epf) that enable this special mode in the [Automata Script preference file folder](../blob/dev/trunk/examples/settings/AutomataScript).
 
 Using your preference files, you write a testsuite analogously to e.g., the [BuchiComplementationTestSuite](../blob/dev/trunk/source/UltimateTest/src/de/uni_freiburg/informatik/ultimate/ultimatetest/suites/automatascript/BuchiComplementationTestSuite.java) or the [AutomataMinimizationTestSuite](../blob/dev/trunk/source/UltimateTest/src/de/uni_freiburg/informatik/ultimate/ultimatetest/suites/automatascript/AutomataMinimizationTestSuite.java).
+Please note that the name of operations typically occurs twice. First as name of the preference file, but second in a filter of the output CSV.
 
-* get csv for surfire folder
-* see example TODO link
-* do not use -ea
+Next, you run the testfile as explained in the Test section above. However, for your benchmarks you probably want to drop the `-ea` argument for the Java Virtual Machine.
+
+After the test suite was run successfully you find the output in the your `trunk/source/UltimateTest/target/surefire-reports/` folder. The output also includes a CSV file that contains the collected statistics data of all operations.
 
 
 ## Limitations of Automata Script
