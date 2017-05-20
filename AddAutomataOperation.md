@@ -66,7 +66,7 @@ You run the testsuite by opening this file in Eclipse and "Run As > JUnit Plug-i
 Do not forget to set the enable assertions (-ea) parameter for the Java virtual machine.
 
 ### Automatic tests
-Every night we run all `.ats` files that are in the `trunk/examples/Automata/regression/` subfolder. You can see the results online (TODO find link). Furthermore you can see the line coverage of your tests (TODO find link).
+Every night we run all `.ats` files that are in the `trunk/examples/Automata/regression/` subfolder. You can see the [results online](https://monteverdi.informatik.uni-freiburg.de/ci/job/Ultimate%20Nightly/lastBuild/testReport/). Furthermore you can see the [line coverage of your tests](https://monteverdi.informatik.uni-freiburg.de/sonar/code?id=de.uni_freiburg.informatik.ultimate%3Amavenparent&selected=de.uni_freiburg.informatik.ultimate%3Ade.uni_freiburg.informatik.ultimate.lib.automata).
 
 
 ## Run benchmarks on multiple files
