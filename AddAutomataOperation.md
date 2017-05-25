@@ -52,8 +52,8 @@ In our applications, we often apply operations in a row. E.g., if we check an in
 In our program verification algorithm the problem is even more severe because the automaton B is not given explicitly and the check if a specific transition exists is costly (in fact, we do not check if a certain transition exists but we ask for all successors of a given state under a given symbol).
 We approach this problem by supporting *on-demand automata implemementations*. These implementations do not store all states and transitions of the automaton explicitly but must only be able to provide initial states and successor transitions for given states.
 
-The most basic interface for the construction of on-demand operations is the [INwaOutgoingLetterAndTransitionProvider](../blob/dev/trunk/source/Library-Automata/src/de/uni_freiburg/informatik/ultimate/automata/nestedword/INwaOutgoingLetterAndTransitionProvider.java)
-TODO: explain link to interface and nice implementation
+The most basic interface for the construction of on-demand operations is the [INwaOutgoingLetterAndTransitionProvider](../blob/dev/trunk/source/Library-Automata/src/de/uni_freiburg/informatik/ultimate/automata/nestedword/INwaOutgoingLetterAndTransitionProvider.java), a more developer-friendly variation is the [INwaSuccessorStateProvider](../blob/dev/trunk/source/Library-Automata/src/de/uni_freiburg/informatik/ultimate/automata/nestedword/INwaSuccessorStateProvider.java).
+Examples for implementations are the [BuchiComplementFKVNwa](../blob/dev/trunk/source/Library-Automata/src/de/uni_freiburg/informatik/ultimate/automata/nestedword/buchi/BuchiComplementNCSBNwa.java) and the [BuchiComplementFKVNwa](../blob/dev/trunk/source/Library-Automata/src/de/uni_freiburg/informatik/ultimate/automata/nestedword/buchi/BuchiComplementNCSBNwa.java).
 
 ## Test operation on multiple files
 We do not use unit tests in the automata library. Instead, we write for each operation a bunch of `.ats` files and use the testing framework of Ultimate to run the Automata Script interpreter on several files.
