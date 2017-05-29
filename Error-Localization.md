@@ -118,7 +118,9 @@ procedure f() returns(f: int)
 <br />
 Our algorithm marks `"x := x+1"` as relevant. 
 According to our [new definition of relevancy](https://github.com/numairmansur/Error-Localization/wiki/new-definition-of-Relevancy), if we replace the assignment with `havoc` and we get a trace which has more blocked executions then before, then the assignment is relevant.
-If we would have replaced the assignment statement with a`skip`, we would not have gotten the same result, infact we would get a trace with less blocking executions then before.
+If we would have replaced the assignment statement with a`skip`, we would not have gotten the same result, infact we would get a trace with less blocking executions then before. [IT IS NOT CORRECT]
+<br /> come up with an example in which the error trace already have blockig executions and the replacing the relevant assignemnt with `skip` reduces the blocking executions and replacing it with havoc increases it.
+<br /> 
 
 # Several error traces
 ### Should we consider several error traces?
