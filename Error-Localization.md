@@ -70,6 +70,7 @@ We want to see that if there is a possible assignment to x, which will cause the
 ![why havoc -](https://cloud.githubusercontent.com/assets/4897599/26199295/bc4e59e4-3bc9-11e7-8819-65c4f14aff7e.png)
 <br />  `x=7 `is the error state in this case. By replacing the assignment with `havoc`, we see that now there are transitions that lead us to the state <br /> `-error`
 <br /> 
+**Factorial Example:** <br />
 Consider a program to find a factorial for a number:
 ```
 procedure f() returns(f: int)
