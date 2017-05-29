@@ -69,7 +69,55 @@ From the error trace, we see that if we would have replaced the second assignmen
 We want to see that if there is a possible assignment to x, which will cause the program to transition into `-error`. Replacing the assignment with skip does not allow us to see that. The only way to model this is to replace the assignment with havoc.
 ![why havoc -](https://cloud.githubusercontent.com/assets/4897599/26199295/bc4e59e4-3bc9-11e7-8819-65c4f14aff7e.png)
 <br />  `x=7 `is the error state in this case. By replacing the assignment with `havoc`, we see that now there are transitions that lead us to the state <br /> `-error`
-<br /> A real world example (maybe bubble sort ?)
+<br /> 
+Consider a program to find a factorial for a number:
+```
+procedure f() returns(f: int)
+{
+  var x: int;
+  x := 2;
+  f := 1;
+  while(x > 0)
+  {
+    f := f + x; // error. Should be multiplication here
+    x := x -1;
+  }
+  assert f == 2;
+}
+```
+
+**Error Trace**<br />
+```"x := 2;" "f := 1;" "assume x > 0;" "f := f + x;" "x := x - 1;" "assume x > 0;" "f := f + x;" "x := x - 1;" "assume !(x > 0);" "assume !(f == 2);"```
+
+<br /> **Output on ultimate**
+```
+[L8]               *  x := 2;
+       VAL            [x=2]
+[L9]               *  f := 1;
+       VAL            [f=1, x=2]
+[L10]  COND TRUE   -  x > 0
+       VAL            [f=1, x=2]
+[L12]              *  f := f + x;
+       VAL            [f=3, x=2]
+[L13]              *  x := x - 1;
+       VAL            [f=3, x=1]
+[L10]  COND TRUE   -  x > 0
+       VAL            [f=3, x=1]
+[L12]              *  f := f + x;
+       VAL            [f=4, x=1]
+[L13]              *  x := x - 1;
+       VAL            [f=4, x=0]
+[L10]  COND FALSE  -  !(x > 0)
+       VAL            [f=4, x=0]
+[L15]              -  assert f == 2;
+       VAL            [f=4, x=0]
+```
+<br />Consider the last 4 elements(?) of the trace <br />
+`"f := f + x;" "x := x - 1;" "assume !(x > 0);" "assume !(f == 2); `
+<br />
+Our algorithm marks `"x := x+1"` as relevant. 
+According to our [new definition of relevancy](https://github.com/numairmansur/Error-Localization/wiki/new-definition-of-Relevancy), if we replace the assignment with `havoc` and we get a trace which has more blocked executions then before, then the assignment is relevant.
+If we would have replaced the assignment statement with a`skip`, we would not have gotten the same result, infact we would get a trace with less blocking executions then before.
 
 # Several error traces
 ### Should we consider several error traces?
