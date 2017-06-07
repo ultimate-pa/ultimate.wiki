@@ -1,5 +1,6 @@
 # Implementation changes
-Here is the white board picture for our discussion on 6.June.2017
+Here is the white board picture for our discussion on 6.June.2017[Click here](https://user-images.githubusercontent.com/4897599/26859586-095dc23c-4b39-11e7-9889-0be708d16f6e.png) for a larger version.
+
 ![image](https://user-images.githubusercontent.com/4897599/26859586-095dc23c-4b39-11e7-9889-0be708d16f6e.png)
 # Extension in Relevancy definition.
 Copy the new definition here.
