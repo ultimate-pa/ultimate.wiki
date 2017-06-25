@@ -37,94 +37,22 @@ TODO check examples (better small ones with procedure calls, probably SV-COMP be
 <br />**[Pending]**
 
 # Comparison to related work
+### Examples demonstrating the difference b/w our approach and existing ones:
+Consider the following program: <br />
+```
+x := 7
+x := 7
+assert(x >= 10)
+```
+Our algorithm says that the second statement is relevant but according to the [Error Invariant Paper](http://cs.nyu.edu/wies/publ/error_invariants.pdf), since after the second statement, the error invariant is the same (inductive invariant) so the second statement is irrelevant but the first one is relevant. <br />
+But also intuitively the second statement should be reported relevant to the user because if we report the first statement as relevant and even if the user fix it, the program still has a bug in it. <br />
+In this example we have a different result and our result probably makes more sense.
 ### Do others also consider assume statements?
 At least not in the approach with error invariants. <br />
 In the error invariants paper, they calculate the error invariant for each location. 
 <br /> An **invariant** is a formula that is satisfied by all states that are reachable at the position by the execution of the trace till that point. 
 <br /> An **error invariant** is an invariant for a position in an error trace that only captures states that will still produce the error, if the execution of the trace is continued from that position.
 <br /> **Inductive error invariants** are those error invariants that hold for consecutive positions in an error trace. They characterize statements in the trace that are not relevant for the error.
-
-### Why do we replace assignments by havoc and not by skip? 
-Consider the following program:
-```
-procedure foo()
-{
-  var y: int;
-  var x: int; 
-  var z: int; 
-  x := 7;
-  x := 7;
-  assert(x != 7);
-}
-```
-The error trace will be: <br />
-`x := 7;  x := 7;  assume (x = 7)` <br />
-Output on Ultimate:
-```
-[L9]         -  x := 7;
-       VAL      [x=7]
-[L10]        *  x := 7;
-       VAL      [x=7]
-[L11]        -  assert x != 7;
-       VAL      [x=7]
-```
-From the error trace, we see that if we would have replaced the second assignment with skip, then the assume statement in the end is not becoming restrictive and hence it would not be marked relevant. Infact none of the two assignments are relevant if we replace them with skip to check there relevance.<br />
-We want to see that if there is a possible assignment to x, which will cause the program to transition into `-error`. Replacing the assignment with skip does not allow us to see that. The only way to model this is to replace the assignment with havoc.
-![why havoc -](https://cloud.githubusercontent.com/assets/4897599/26199295/bc4e59e4-3bc9-11e7-8819-65c4f14aff7e.png)
-<br />  `x=7 `is the error state in this case. By replacing the assignment with `havoc`, we see that now there are transitions that lead us to the state <br /> `-error`
-<br /> 
-**Factorial Example:** <br />
-Consider a program to find a factorial for a number:
-```
-procedure f() returns(f: int)
-{
-  var x: int;
-  x := 2;
-  f := 1;
-  while(x > 0)
-  {
-    f := f + x; // error. Should be multiplication here
-    x := x -1;
-  }
-  assert f == 2;
-}
-```
-
-**Error Trace**<br />
-```"x := 2;" "f := 1;" "assume x > 0;" "f := f + x;" "x := x - 1;" "assume x > 0;" "f := f + x;" "x := x - 1;" "assume !(x > 0);" "assume !(f == 2);"```
-
-<br /> **Output on ultimate**
-```
-[L8]               *  x := 2;
-       VAL            [x=2]
-[L9]               *  f := 1;
-       VAL            [f=1, x=2]
-[L10]  COND TRUE   -  x > 0
-       VAL            [f=1, x=2]
-[L12]              *  f := f + x;
-       VAL            [f=3, x=2]
-[L13]              *  x := x - 1;
-       VAL            [f=3, x=1]
-[L10]  COND TRUE   -  x > 0
-       VAL            [f=3, x=1]
-[L12]              *  f := f + x;
-       VAL            [f=4, x=1]
-[L13]              *  x := x - 1;
-       VAL            [f=4, x=0]
-[L10]  COND FALSE  -  !(x > 0)
-       VAL            [f=4, x=0]
-[L15]              -  assert f == 2;
-       VAL            [f=4, x=0]
-```
-<br />Consider the last 4 elements(?) of the trace <br />
-`"f := f + x;" "x := x - 1;" "assume !(x > 0);" "assume !(f == 2); `
-<br />
-Our algorithm marks `"x := x+1"` as relevant. 
-According to our [new definition of relevancy](https://github.com/numairmansur/Error-Localization/wiki/new-definition-of-Relevancy), if we replace the assignment with `havoc` and we get a trace which has more blocked executions then before, then the assignment is relevant.
-If we would have replaced the assignment statement with a`skip`, we would not have gotten the same result, infact we would get a trace with less blocking executions then before. [IT IS NOT CORRECT]
-<br /> come up with an example in which the error trace already have blockig executions and the replacing the relevant assignemnt with `skip` reduces the blocking executions and replacing it with havoc increases it.
-<br /> 
-
 # Several error traces
 ### Should we consider several error traces?
 In the paper [From Symptom to Cause: Localizing Errors in Counterexample Traces](http://www.seas.upenn.edu/~mhnaik/pubs/popl03.pdf), the authors analyze multiple error traces.
