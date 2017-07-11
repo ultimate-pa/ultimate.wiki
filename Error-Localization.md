@@ -68,7 +68,7 @@ In the paper [From Symptom to Cause: Localizing Errors in Counterexample Traces]
 <br /> Another halt statement is introduced at `line 8` and the model checker is invoked for the 3rd time. Now the model checker says there are no more error in the program. 
 <br /> In summary the author's algorithm automatically produces two error traces t1 and t3 with different causes for the error. 
 
-# Proof of correctness of our Algorithm
+# Proof of correctness of our Algorithm [DONE]
 We proved that if an assignment statement `Pi[i]` of the form `x:=t` at position **i** is relevant then `P => WP(Q, havoc(x))` does not hold. Where `Q = not WP(false; pi[i+1, n])` and `P = not WP(false; pi[i,n])`.<br />
 But the way our algorithm actually works is, it checks if the hoare triple `{P} pi[i] {Q}` is valid  (that is the triple (P, pi[i], -Q) is unsatisfiable ) and it checks if the statement `x:=t` is in the unsatisfiable core. If yes, then the statement is marked as relevant.
 
