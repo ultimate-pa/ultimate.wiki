@@ -36,7 +36,7 @@ A statement is relevant if changing it to havoc cause some assume to become rest
 TODO check examples (better small ones with procedure calls, probably SV-COMP benchmarks form subcategory/folder recursive)
 <br />**[Pending]**
 
-# Comparison to related work
+# Comparison to related work [DONE]
 ### Examples demonstrating the difference b/w our approach and existing ones:
 Consider the following program: <br />
 ```
