@@ -53,7 +53,7 @@ In the error invariants paper, they calculate the error invariant for each locat
 <br /> An **invariant** is a formula that is satisfied by all states that are reachable at the position by the execution of the trace till that point. 
 <br /> An **error invariant** is an invariant for a position in an error trace that only captures states that will still produce the error, if the execution of the trace is continued from that position.
 <br /> **Inductive error invariants** are those error invariants that hold for consecutive positions in an error trace. They characterize statements in the trace that are not relevant for the error.
-# Several error traces
+# Several error traces [DONE]
 ### Should we consider several error traces?
 In the paper [From Symptom to Cause: Localizing Errors in Counterexample Traces](http://www.seas.upenn.edu/~mhnaik/pubs/popl03.pdf), the authors analyze multiple error traces.
 <br /> They present a technique that localize an error cause in an error trace, report a single error trace per error cause, and generate multiple error traces per error cause. 
