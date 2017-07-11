@@ -82,8 +82,6 @@ Add 2 lemmas stating:
 
 No need to state the lemmas. Just a paragraph explaining how we do it in practice
 
-# Skeleton for the paper
-
 
 # Terminology
 (my email form 2017-02-14)
