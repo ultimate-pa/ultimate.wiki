@@ -21,6 +21,8 @@ Need translation of transition relation into linear inequalities.
 
 * Use large block encoding to improve performance (`LargeBlockEncodingIcfgTransformer`, `mApplyLargeBlockEncoding`)
 
+* Use live variables to optimize size of templates (`generateLiveVariables`, `USE_LIVE_VARIABLES`)
+
 ### Differences
 * Synthesis of safety invariants also works with overapproximations of transition relation.
 * We can check correctness of a safety invariant (by checking Hoare triples)
