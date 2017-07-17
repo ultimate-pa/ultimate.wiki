@@ -17,6 +17,8 @@ Need translation of transition relation into linear inequalities.
 
 * Use SMT solver to get satisfying assignments for contraints. Apply simplification to obtain simple solution.
 
+* We start with small templates and iteratiable increase the size of the template.
+
 ### Differences
 * Synthesis of safety invariants also works with overapproximations of transition relation.
 
