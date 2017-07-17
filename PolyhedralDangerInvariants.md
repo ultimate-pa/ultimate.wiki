@@ -22,6 +22,7 @@ Need translation of transition relation into linear inequalities.
 ### Differences
 * Synthesis of safety invariants also works with overapproximations of transition relation.
 * We can check correctness of a safety invariant (by checking Hoare triples)
+* safety invariants: error locations annotated with false, danger invariants: error locations annotated with true
 
 ## Tasks
 * Translation of transition relation into linear inequalities: check if we can detect overapproximations.
