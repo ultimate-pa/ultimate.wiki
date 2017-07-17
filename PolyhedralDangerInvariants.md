@@ -28,6 +28,7 @@ Need translation of transition relation into linear inequalities.
 * We can check correctness of a safety invariant (by checking Hoare triples)
 * safety invariants: error locations annotated with false, danger invariants: error locations annotated with true
 * we do not use unsatisfiable cores while synthesizing danger invariants
+* we do not use over/underapproximations of reachable states to guide constrution of templates ( `loc2underApprox` `loc2overApprox`)
 
 ## Tasks
 * Translation of transition relation into linear inequalities: check if we can detect overapproximations.
