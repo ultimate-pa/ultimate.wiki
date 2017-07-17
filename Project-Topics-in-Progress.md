@@ -1,3 +1,12 @@
+
+## Polyhedral Danger Invariants
+Contact: [Matthias](https://github.com/Heizmann)
+
+Transfer idea of [2016FM - David,Kesseli,Kroening,Lewis - Danger Invariants](www.kroening.com/papers/fm2016-danger.pdf) to polyhedral invariants and implement the approach in Ultimate.
+
+[[Link to project page|PolyhedralDangerInvariants]]
+
+
 ## Error Localization
 Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schilling/) and [Matthias](https://github.com/Heizmann)
 
