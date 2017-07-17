@@ -34,6 +34,7 @@ Need translation of transition relation into linear inequalities.
 * we do not use unsatisfiable cores while synthesizing danger invariants 
 * we do not use over/underapproximations of reachable states to guide constrution of templates ( `loc2underApprox` `loc2overApprox`)
 * We have Skolem function
+* Code of safety invariant synthesis is probably not well-structures and only partly documented. The code for danger invariant should be fully documented
 
 ## Tasks
 * Translation of transition relation into linear inequalities: check if we can detect overapproximations.
