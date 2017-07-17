@@ -23,6 +23,8 @@ Need translation of transition relation into linear inequalities.
 
 * Use live variables to optimize size of templates (`generateLiveVariables`, `USE_LIVE_VARIABLES`)
 
+* We use classes that implement the `IPredicate` interface to represent sets of states
+
 ### Differences
 * Synthesis of safety invariants also works with overapproximations of transition relation.
 * We can check correctness of a safety invariant (by checking Hoare triples)
