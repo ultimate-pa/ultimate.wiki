@@ -25,11 +25,13 @@ Need translation of transition relation into linear inequalities.
 
 * We use classes that implement the `IPredicate` interface to represent sets of states
 
+* Different strategies to increase size of templates. (maybe we can use the same classes and interfaces, maybe not `ILinearInequalityInvariantPatternStrategy`)
+
 ### Differences
 * Synthesis of safety invariants also works with overapproximations of transition relation.
 * We can check correctness of a safety invariant (by checking Hoare triples)
 * safety invariants: error locations annotated with false, danger invariants: error locations annotated with true
-* we do not use unsatisfiable cores while synthesizing danger invariants
+* we do not use unsatisfiable cores while synthesizing danger invariants 
 * we do not use over/underapproximations of reachable states to guide constrution of templates ( `loc2underApprox` `loc2overApprox`)
 
 ## Tasks
