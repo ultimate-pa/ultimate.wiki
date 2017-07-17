@@ -202,10 +202,6 @@ To this end, we want to use [JavaSMT](https://github.com/sosy-lab/java-smt), an 
 
 The project would involve integrating JavaSMT into Ultimate, implementing a wrapper from our own data structures to JavaSMT and back, and compare the performance with our IPC approach. 
 
-## Polyhedral Danger Invariants
-Contact: [Matthias](https://github.com/Heizmann)
-
-Transfer idea of [2016FM - David,Kesseli,Kroening,Lewis - Danger Invariants](www.kroening.com/papers/fm2016-danger.pdf) to polyhedral invariants and implement the approach in Ultimate.
 
 
 ## Bitvector to Integer translation
