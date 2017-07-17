@@ -13,6 +13,8 @@
 * Polyhedra-based (both use Boolean combinations of linear inequalities)
 Need translation of transition relation into linear inequalities.
 
+* Apply Motzkin transformation to constraints in order to reduce non-linear arithmetic and to get rid of quantifier alternation
+
 ### Differences
 * Synthesis of safety invariants also works with overapproximations of transition relation.
 
