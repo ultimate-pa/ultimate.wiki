@@ -27,6 +27,7 @@ Need translation of transition relation into linear inequalities.
 * Synthesis of safety invariants also works with overapproximations of transition relation.
 * We can check correctness of a safety invariant (by checking Hoare triples)
 * safety invariants: error locations annotated with false, danger invariants: error locations annotated with true
+* we do not use unsatisfiable cores while synthesizing danger invariants
 
 ## Tasks
 * Translation of transition relation into linear inequalities: check if we can detect overapproximations.
