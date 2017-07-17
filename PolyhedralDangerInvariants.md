@@ -15,6 +15,8 @@ Need translation of transition relation into linear inequalities.
 
 * Apply Motzkin transformation to constraints in order to reduce non-linear arithmetic and to get rid of quantifier alternation
 
+* Use SMT solver to get satisfying assignments for contraints. Apply simplification to obtain simple solution.
+
 ### Differences
 * Synthesis of safety invariants also works with overapproximations of transition relation.
 
