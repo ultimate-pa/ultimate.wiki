@@ -11,6 +11,7 @@
 * Calls and Returns are not yet supported. We use our Boogie procedure inlining to handle programs with several procedures (hence, we cannot handle recursive programs).
 
 * Polyhedra-based (both use Boolean combinations of linear inequalities)
+Need translation of transition relation into linear inequalities.
 
 ### Differences
 * Synthesis of safety invariants also works with overapproximations of transition relation.
