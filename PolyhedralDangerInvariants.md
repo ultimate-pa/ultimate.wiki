@@ -35,6 +35,7 @@ Need translation of transition relation into linear inequalities.
 * we do not use over/underapproximations of reachable states to guide constrution of templates ( `loc2underApprox` `loc2overApprox`)
 * We have Skolem function
 * Code of safety invariant synthesis is probably not well-structures and only partly documented. The code for danger invariant should be fully documented
+* For the synthesis of safety invariants we do not have to synthesize annotation for the initial location(s), we can use the preconditions. (Same does not hold for danger invariants)
 
 ## Tasks
 * Translation of transition relation into linear inequalities: check if we can detect overapproximations.
@@ -43,3 +44,4 @@ Need translation of transition relation into linear inequalities.
 * Generalize LinearInequalityInvariantPatternProcessor
    1. Change hardcoded init and error annotation
    2. Allow multiple init locations and error locations (not important)
+   3. Make synthesis of invariant for initial location(s) optional
