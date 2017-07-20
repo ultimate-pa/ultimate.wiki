@@ -36,6 +36,7 @@ Need translation of transition relation into linear inequalities.
 * We have Skolem function
 * Code of safety invariant synthesis is probably not well-structures and only partly documented. The code for danger invariant should be fully documented
 * For the synthesis of safety invariants we do not have to synthesize annotation for the initial location(s), we can use the preconditions. (Same does not hold for danger invariants)
+* Constraints for safety invariant can be built for each transition separately whereas constraint for danger invariants need all successor transitions of a location.
 
 ## Tasks
 * Translation of transition relation into linear inequalities: check if we can detect overapproximations.
