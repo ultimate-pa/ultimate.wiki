@@ -42,6 +42,6 @@ Need translation of transition relation into linear inequalities.
 * How can we check correctness of a danger invariant (warning: do not implement this, something similar might have been already implemented in Ultimate)?
 * Which statistical data is interesting for our synthesis of danger invariants?
 * Generalize LinearInequalityInvariantPatternProcessor
-   1. Change hardcoded init and error annotation
+   1. Change hardcoded init and error annotation *(done)*
    2. Allow multiple init locations and error locations (not important)
-   3. Make synthesis of invariant for initial location(s) optional
+   3. Make synthesis of invariant for initial location(s) optional *(done)*
