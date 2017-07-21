@@ -46,3 +46,4 @@ Need translation of transition relation into linear inequalities.
    1. Change hardcoded init and error annotation *(done)*
    2. Allow multiple init locations and error locations (not important)
    3. Make synthesis of invariant for initial location(s) optional *(done)*
+* Add DangerInvariantResult
