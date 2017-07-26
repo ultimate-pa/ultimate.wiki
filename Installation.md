@@ -16,6 +16,15 @@ You need additional software installed in Eclipse. Install it with "Help" -> "In
   * C/C++ Development Tools	(version as of time of writing: 8.8.0.xxx)
   * C/C++ Development Tools SDK	(version as of time of writing: 8.8.0.xxx)
   * m2e - Maven Integration for Eclipse (includes Incubating components) (version as of time of writing: 1.6.2.xxx) (automatically included for some versions of Eclipse)
+ * Optional components for developing Ultimate's web frontend
+  * JST Server Adapters
+  * JST Server Adapters Extension
+  * Eclipse Java EE Developer Tools
+  * WAR Products (Incubation)
+  * Equinox Target Components
+  * Eclipse Java Web Developer Tools
+  * Eclipse Web Developer Tools
+
 
 You also need additional m2e connectors. Open the m2e Marketplace with "Window" -> "Preferences" -> "Maven" -> "Discovery" -> "Open Catalog"
  * Search and Install "Tycho Configurator"
