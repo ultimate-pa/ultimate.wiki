@@ -27,6 +27,9 @@ Below are our configuration suggestions.
   * Organization: `<blank>`
   * Name: `monteverdi`
 * Test the connection (it should work if https://monteverdi.informatik.uni-freiburg.de/sonar is reachable).
+* If the connection is rejected due to missing username and/or password, use the dummy Sonar login:
+  * Username: ultimate
+  * Password: ultimate
 
 ### Project binding configuration
 * Mark the projects you want to work with.
