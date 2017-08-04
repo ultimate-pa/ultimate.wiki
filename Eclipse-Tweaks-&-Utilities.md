@@ -20,6 +20,15 @@ Below are our configuration suggestions.
 ### Server configuration
 * Go to `Window` -> `Show View` -> _Other..._, type _SonarQube Servers_, and select it.
 * Find the new _SonarQube Servers_ view in your workspace and select _Connect to a SonarQube server..._.
+* Select _SonarQube_.
+* Use the following URL: `https://monteverdi.informatik.uni-freiburg.de/sonar`.
+* Select _Username + Password_.
+  * Username: `ultimate`
+  * Password: `ultimate`
+* Keep the connection name `monteverdi.informatik.uni-freiburg.de`.
+
+<!---
+Old configuration:
 * Add a new connection: (Note: The names have changed with SonarLint v3.1 and the setup currently does not work with v3.2)
   * URL: `https://monteverdi.informatik.uni-freiburg.de/sonar`
   * Username / Token: `<blank>`
@@ -28,8 +37,7 @@ Below are our configuration suggestions.
   * Name: `monteverdi`
 * Test the connection (it should work if https://monteverdi.informatik.uni-freiburg.de/sonar is reachable).
 * If the connection is rejected due to missing username and/or password, use the dummy Sonar login:
-  * Username: ultimate
-  * Password: ultimate
+-->
 
 ### Project binding configuration
 * Mark the projects you want to work with.
@@ -108,6 +116,12 @@ Go to `Window` -> `Preferences` -> `Java` -> `FindBugs`
 
 
 # Eclipse settings
+
+<!-- Keep this one the first item as it is referenced on the installation page -->
+* Eclipse creates its own .gitignore files per project by default.
+  Since we use a global .gitignore file for Ultimate in the root directory of the repository, those generated .gitignore files might interfere with our global ignores if they are accidentally pushed.
+  Go to `Window` -> `Preferences` -> `Team` -> `Git` -> `Projects` and uncheck _Automatically ignore derived resources by adding them to .gitignore_.
+
 * You may want to deactivate automatic building.
   This option is found under `Project` -> _Build Automatically_.
 
