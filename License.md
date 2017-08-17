@@ -26,6 +26,7 @@ We use several libraries that are compatible with LGPLv3 and list them in the fo
 | JavaBDD | ? | ? | ? |
 | [log4j2](https://logging.apache.org/log4j/2.x/) | Apache 2.0 (included in jar-file) | [Compatible to LGPLv3](https://www.gnu.org/licenses/license-list.html#apache2) | Currently unused and not distributed |
 | Disruptor | ? | ? | ? |
+| [Trove](http://trove.starlight-systems.com/) | LGPL v2 or later |  Compatible to LGPLv3 | Used |
 
 ## Binaries
 | Name | License | Compatibility | Status |
@@ -34,5 +35,6 @@ We use several libraries that are compatible with LGPLv3 and list them in the fo
 | [MathSAT](http://mathsat.fbk.eu/) | [Custom](http://mathsat.fbk.eu/download.html) | ? | Used |
 | [CVC4](http://cvc4.cs.stanford.edu/web/) | Custom | ? | Used |
 | ltl2aut | ? | ? | ? |
+
 
 
