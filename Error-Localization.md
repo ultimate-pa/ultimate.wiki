@@ -1,9 +1,11 @@
-# Implementation changes [DONE]
+[!IMPORTANT!] This page is not up to date  anymore. Current work on fault localization is being maintained on [THIS WEBPAGE](https://numairmansur.github.io/faultlocalization///0086/01/01/opentasks/). 
+
+## Implementation changes [DONE]
 Here is the white board picture for our discussion on 6.June.2017 <br />
 [Click here](https://user-images.githubusercontent.com/4897599/26859586-095dc23c-4b39-11e7-9889-0be708d16f6e.png) for a larger version.
 
 ![image](https://user-images.githubusercontent.com/4897599/26859586-095dc23c-4b39-11e7-9889-0be708d16f6e.png)
-# More types of statements [ALMOST DONE]
+## More types of statements [ALMOST DONE]
 ### Should we handle assume statements separately?
 Suppose we have an `assume` statement 
 
@@ -36,7 +38,7 @@ A statement is relevant if changing it to havoc cause some assume to become rest
 TODO check examples (better small ones with procedure calls, probably SV-COMP benchmarks form subcategory/folder recursive)
 <br />**[Pending]**
 
-# Comparison to related work [DONE]
+## Comparison to related work [DONE]
 ### Examples demonstrating the difference b/w our approach and existing ones:
 Consider the following program: <br />
 ```
@@ -53,7 +55,7 @@ In the error invariants paper, they calculate the error invariant for each locat
 <br /> An **invariant** is a formula that is satisfied by all states that are reachable at the position by the execution of the trace till that point. 
 <br /> An **error invariant** is an invariant for a position in an error trace that only captures states that will still produce the error, if the execution of the trace is continued from that position.
 <br /> **Inductive error invariants** are those error invariants that hold for consecutive positions in an error trace. They characterize statements in the trace that are not relevant for the error.
-# Several error traces [DONE]
+## Several error traces [DONE]
 ### Should we consider several error traces?
 In the paper [From Symptom to Cause: Localizing Errors in Counterexample Traces](http://www.seas.upenn.edu/~mhnaik/pubs/popl03.pdf), the authors analyze multiple error traces.
 <br /> They present a technique that localize an error cause in an error trace, report a single error trace per error cause, and generate multiple error traces per error cause. 
@@ -68,7 +70,7 @@ In the paper [From Symptom to Cause: Localizing Errors in Counterexample Traces]
 <br /> Another halt statement is introduced at `line 8` and the model checker is invoked for the 3rd time. Now the model checker says there are no more error in the program. 
 <br /> In summary the author's algorithm automatically produces two error traces t1 and t3 with different causes for the error. 
 
-# Proof of correctness of our Algorithm [DONE]
+## Proof of correctness of our Algorithm [DONE]
 We proved that if an assignment statement `Pi[i]` of the form `x:=t` at position **i** is relevant then `P => WP(Q, havoc(x))` does not hold. Where `Q = not WP(false; pi[i+1, n])` and `P = not WP(false; pi[i,n])`.<br />
 But the way our algorithm actually works is, it checks if the hoare triple `{P} pi[i] {Q}` is valid  (that is the triple (P, pi[i], -Q) is unsatisfiable ) and it checks if the statement `x:=t` is in the unsatisfiable core. If yes, then the statement is marked as relevant.
 
@@ -83,7 +85,7 @@ Add 2 lemmas stating:
 No need to state the lemmas. Just a paragraph explaining how we do it in practice
 
 
-# Terminology
+## Terminology
 (my email form 2017-02-14)
 How should we call the "normal" relevancy and the "Golden Frame" relevancy?
 
@@ -97,13 +99,13 @@ Some preliminary ideas.
 * "Error Fostering"
 * Something related to "Security"
 
-# Security Analysis
+## Security Analysis
 * When is a bug a security bug?
 * One possible answer: When some (or only the last?) function whose result is influenced by user/network has the @ symbol. (Means that specific user input can trigger bug)
 
 One task: Check the ``trunk/examples/programs/toy/faultlocalization/vadim/`` examples that Vadim Mutilin form the Linux Verification Center has sent to us.
 
-# Improve Performance
+## Improve Performance
 Find bottlenecks in analysis of large counterexamples.
 Matthias: The bottleneck for the LDV examples seems to be the array quantifier elimination during the computation of WP for summaries (resp. the return statements).
 * The array quantifier elimination can be improved significantly (note for MH: explicit index-value comparison instead of simplifyDDA postprocessing).
