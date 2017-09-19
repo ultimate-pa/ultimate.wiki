@@ -10,7 +10,8 @@ Transfer idea of [2016FM - David,Kesseli,Kroening,Lewis - Danger Invariants](www
 ## Error Localization
 Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schilling/) and [Matthias](https://github.com/Heizmann)
 
-[[Link to project page|Error-Localization]]
+[[Link to project page|Error-Localization]] <br />
+[Link to the new webpage](https://numairmansur.github.io/faultlocalization///0086/01/01/opentasks/)
 
 ## Minimization of Büchi Nested Word Automata by Lookahead Simulation
 Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schilling/)
