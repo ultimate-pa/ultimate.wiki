@@ -17,7 +17,7 @@ Most Ultimate developers are students and researchers in the software engineerin
 * David Zschocke (invariant synthesis) 
 * [Daniel Dietsch](https://github.com/danieldietsch) ([University of Freiburg](https://swt.informatik.uni-freiburg.de/staff/dietsch)) 
 * Daniel Christiany (NWA) 
-* Daniel Tischner (random automata, DFA minimization, Büchi minimization, NWA minimization) 
+* Daniel Tischner (random automata (FA, NWA, TA), automata minimization (FA, Büchi, NWA, TA))
 * [Daniel Wadehn](https://github.com/danielwdn) (delta debugger) 
 * Dirk Steinmetz (invariant synthesis) 
 * Dominik Nuber (floating point) 
