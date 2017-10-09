@@ -59,7 +59,7 @@ If there are several Java VMs installed on the system external tools (e.g., Ant)
  * Ensure that [Ultimate itself starts without errors](https://github.com/ultimate-pa/ultimate/wiki/Troubleshooting/_edit#ultimate-does-not-compile) 
  * **Reconfigure Plug-ins**  
   Go to the Plug-in test Run Configuration and open the Tab "Plug-ins"  
-  Select "Launch with: plug-ins selected below"  
+  Select "Launch with: plug-ins selected below only"  
   Deselect all plug-ins (press "Deselect All")  
   Ensure that "Include optional dependencies when computing required plug-ins" is disabled  
   Select the plug-in that contains the plug-in test (usually ..ultimatetest or ..regressiontest)  
