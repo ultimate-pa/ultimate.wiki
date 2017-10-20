@@ -88,7 +88,7 @@ Different configurations (e.g., command line or CDT plugin) can be run in the sa
      * -XX:+UnlockExperimentalVMOptions (for Sun)
 
 ## Next steps
-See [[Usage|Usage#Developer-GUI]] for working with the developer GUI.  
+See [[Usage|https://github.com/ultimate-pa/ultimate/wiki/Usage#developer-gui]] for working with the developer GUI.  
 See [[Eclipse-Settings]] for more settings recommendations of Eclipse.  
 See [[CodingConvention]] for our coding conventions.
 
