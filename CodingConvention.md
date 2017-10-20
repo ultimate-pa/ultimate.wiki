@@ -29,7 +29,7 @@ Here are some additional syntactic conventions that often come up:
  * Do not use public fields except for constants. 
  * All fields, local variables, and method parameters should be final if they can be made final. 
 
-We actually use many more conventions, but instead of listing all of them you should rely on the output of the SonarLint tool, which is available as an Eclipse plugin (see [[this page|Eclipse-Tweaks-&-Utilities]]) and as web interface. 
+We actually use many more conventions, but instead of listing all of them you should rely on the output of the SonarLint tool, which is available as an Eclipse plugin (see [[Eclipse-Settings]]) and as web interface. 
  * [Overview](https://monteverdi.informatik.uni-freiburg.de/sonar/overview?id=6196)
  * [Dashboard](https://monteverdi.informatik.uni-freiburg.de/sonar/dashboard?id=Ultimate%3AMavenParentUltimate&did=1)
  * [Hotspots](https://monteverdi.informatik.uni-freiburg.de/sonar/dashboard?id=Ultimate%3AMavenParentUltimate&did=2)

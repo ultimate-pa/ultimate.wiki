@@ -4,7 +4,8 @@
   * [[Troubleshooting]]
   * [[License|License]]
   * [[List of contributors|ListOfContributors]]
-  * [[How-to add new developers|AddDeveloper]] 
+  * [[How-to add new developers|AddDeveloper]]
+  * [[Eclipse-Settings|Eclipse Settings]]
 * **Ultimate Build System**
   * [[Overview|Build/Overview]]
   * [[Run JUnit tests from the command line with Maven|Build/RunMavenTests]]

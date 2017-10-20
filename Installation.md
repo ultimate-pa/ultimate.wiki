@@ -44,7 +44,7 @@ The various Ultimate plugins have to be loaded into Eclipse ("ULTIMATE" is used 
   * Eclipse asks you to choose a _workspace_ at startup. Use the directory "ULTIMATE/source". If the "Workspace Launcher" dialog is not shown, it can be found by selecting "File -> Switch Workspace".
 
 #### Set preferences in your new workspace: 
-  * Prevent creation of `.gitignore` files ([[see first item here|Eclipse-Tweaks-&-Utilities#eclipse-settings]]).
+  * Prevent creation of `.gitignore` files ([[see first item here|Eclipse-Settings#eclipse-settings]]).
   * Set Ant properties:
     * Open the dialog "Window -> Preferences -> Ant -> Runtime".
     * Go to the tab "Properties" and add the following property if it is not already there (<name>:=<value>):
@@ -88,9 +88,9 @@ Different configurations (e.g., command line or CDT plugin) can be run in the sa
      * -XX:+UnlockExperimentalVMOptions (for Sun)
 
 ## Next steps
-See [[this page|Developer-GUI]] for working with the developer GUI.  
-See [[this page|Eclipse-Tweaks-&-Utilities]] for more settings recommendations of Eclipse.  
-See [[this page|CodingConvention]] for our coding conventions.
+See [[Usage#Developer GUI]] for working with the developer GUI.  
+See [[Eclipse-Settings]] for more settings recommendations of Eclipse.  
+See [[CodingConvention]] for our coding conventions.
 
 ## Note
 Whoever introduces new developers:
