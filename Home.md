@@ -2,7 +2,6 @@
 This section contains instructions for Ultimate developers. 
  * [[Download and Installation|Installation]]
  * [[Troubleshooting]]
- * [[Run analyses using the developer GUI|Developer GUI]]
  * [[Eclipse-Settings|Eclipse Settings]]
  * [[License]]
  * [[List of contributors|ListOfContributors]]
