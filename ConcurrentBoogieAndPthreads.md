@@ -28,8 +28,21 @@ Example programs that we would like to handle are in the pthreads* subfolders of
 
 ## Project Goals
 - Erweitere Boogie in Ultimate um Support für Nebenläufigkeit.
-    + Herausfinden ob existierende Boogie Erweiterungen geeignet sind.
-    (z.B. CIVIL siehe oben)
     + Erweitere unseren Boogie AST um neue Sprachkonstrukte.
     + Erweitere unseren Boogie Parser.
-- Erweitere unsere C-> Boogie Übersetzung um Support für pthread.
+    + Erweitere unsere Boogie-zu-Boogie Transformationen um Support für neue Sprachkonstrukte.
+- Erweitere unsere Boogie-zu-Kontrollflußgraph um Support  für neue Sprachkonstrukte.
+- Erweitere unsere C-zu-Boogie Übersetzung um Support für pthread.
+
+## First Idea for Boogie Extension
+Add two new statements
+### Fork
+Syntax: `` fork Expr Id Expr* ``
+
+Semantics: Call procedure ``Id`` as a new thread. First argument: thread identifier, Second argument: name of called procedure, Other arguments: arguments of called procedure
+
+### Join
+Syntax: `` join Expr``
+
+Semantics: Wait until thread with thread identifier ``Expr`` has been finished.
+
