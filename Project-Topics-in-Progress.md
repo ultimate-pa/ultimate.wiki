@@ -1,3 +1,8 @@
+## Pthreads support in Ultimate
+Contact: [Matthias](https://github.com/Heizmann)
+Develop an extension of Boogie that allows us to model concurrent programs
+Translate C programs into the (extended Boogie)
+[[Link to project page|ConcurrentBoogieAndPthreads]]
 
 ## Polyhedral Danger Invariants
 Contact: [Matthias](https://github.com/Heizmann)
