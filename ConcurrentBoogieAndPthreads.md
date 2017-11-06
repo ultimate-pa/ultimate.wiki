@@ -27,6 +27,7 @@ Example programs that we would like to handle are in the pthreads* subfolders of
     + Erweitere unsere Boogie-zu-Boogie Transformationen um Support für neue Sprachkonstrukte.
 - Erweitere unsere Boogie-zu-Kontrollflußgraph um Support  für neue Sprachkonstrukte.
 - Erweitere unsere C-zu-Boogie Übersetzung um Support für pthread.
+- Create a document or wikipage that documents our extension
 
 ## First Idea for a Boogie Extension
 Add two new statements
