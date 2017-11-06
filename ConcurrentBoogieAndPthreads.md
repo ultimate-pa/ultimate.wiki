@@ -5,19 +5,14 @@
 ### Boogie
 * Boogie specification (noch kein Support für Nebenläufigkeit)[This is Boogie 2](http://research.microsoft.com/en-us/um/people/leino/papers/krml178.pdf)
 * Microsoft's tool for Boogie verification[Boogie @ rise4fun](http://rise4fun.com/Boogie)
-
-[Boogie interpreter](http://rise4fun.com/Boogaloo)
-
-[Some extension of Boogie for concurrency](http://research.microsoft.com/apps/pubs/?id=238907) (maybe not what we want)
+* A Boogie interpreter [Boogaloo](http://comcom.csail.mit.edu/comcom/#Boogaloo)
+* Some extension of Boogie for concurrency (maybe not what we want)[CIVL](http://research.microsoft.com/apps/pubs?id=238907) 
 
 ### Ultimate
-[Web interface of Ultimate Automizer](https://ultimate.informatik.uni-freiburg.de/automizer/)
-
-[Installation instructions](https://github.com/ultimate-pa/ultimate/wiki/Installation)
-
-[Our workaround for verification of concurrent programs](https://ultimate.informatik.uni-freiburg.de/?ui=int&tool=concurrent_trace_abstraction)
-
-[Our Boogie extensions](https://github.com/ultimate-pa/ultimate/wiki/Boogie)
+* [Web interface of Ultimate Automizer](https://ultimate.informatik.uni-freiburg.de/automizer/)
+* [Installation instructions](https://github.com/ultimate-pa/ultimate/wiki/Installation)
+* [Our workaround for verification of concurrent programs](https://ultimate.informatik.uni-freiburg.de/?ui=int&tool=concurrent_trace_abstraction)
+* [Our Boogie extensions](https://github.com/ultimate-pa/ultimate/wiki/Boogie)
 
 ### Pthreads
 [Pthreads in Wikipedia](https://en.wikipedia.org/wiki/POSIX_Threads)
