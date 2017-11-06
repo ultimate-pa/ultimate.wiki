@@ -30,7 +30,6 @@ Here are some additional syntactic conventions that often come up:
  * All fields, local variables, and method parameters should be final if they can be made final. 
 
 We actually use many more conventions, but instead of listing all of them you should rely on the output of the SonarLint tool, which is available as an Eclipse plugin (see [[Eclipse-Settings]]) and as web interface. 
- * [Overview](https://monteverdi.informatik.uni-freiburg.de/sonar/overview?id=6196)
- * [Dashboard](https://monteverdi.informatik.uni-freiburg.de/sonar/dashboard?id=Ultimate%3AMavenParentUltimate&did=1)
- * [Hotspots](https://monteverdi.informatik.uni-freiburg.de/sonar/dashboard?id=Ultimate%3AMavenParentUltimate&did=2)
- * [Issue overview](https://monteverdi.informatik.uni-freiburg.de/sonar/dashboard?id=Ultimate%3AMavenParentUltimate&did=1)
+ * [Dashboard](https://monteverdi.informatik.uni-freiburg.de/sonar/dashboard?id=de.uni_freiburg.informatik.ultimate%3Amavenparent)
+ * [Coverage](https://monteverdi.informatik.uni-freiburg.de/sonar/component_measures/domain/Coverage?id=de.uni_freiburg.informatik.ultimate%3Amavenparent)
+ * [Issue overview](https://monteverdi.informatik.uni-freiburg.de/sonar/project/issues?id=de.uni_freiburg.informatik.ultimate%3Amavenparent&resolved=false)
