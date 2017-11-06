@@ -30,12 +30,12 @@ Example programs that we would like to handle are in the pthreads* subfolders of
 
 ## First Idea for a Boogie Extension
 Add two new statements
-### Fork
+### Fork Statement
 Syntax: `` fork Expr Id Expr* ``
 
 Semantics: Call procedure ``Id`` as a new thread. First argument: thread identifier, Second argument: name of called procedure, Other arguments: arguments of called procedure
 
-### Join
+### Join Statement
 Syntax: `` join Expr``
 
 Semantics: Wait until thread with thread identifier ``Expr`` has been finished.
