@@ -3,7 +3,7 @@
 ## Introductory Material
 
 ### Boogie
-[Spezifikation von Boogie (noch kein Support für Nebenläufigkeit)](http://research.microsoft.com/en-us/um/people/leino/papers/krml178.pdf)
+* Boogie specification (noch kein Support für Nebenläufigkeit)[This is Boogie 2](http://research.microsoft.com/en-us/um/people/leino/papers/krml178.pdf)
 
 [Other tool for verifying Boogie](http://rise4fun.com/Boogie)
 
