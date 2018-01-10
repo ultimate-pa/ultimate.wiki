@@ -1,21 +1,28 @@
 # Build and Usage
-If you only want to build and use Ultimate, maybe to run your own experiments, use the instructions here. Please be aware that Ultimate and the associated tools are all ongoing research, and thus (a) may contain bugs, and (b) have quite unfriendly user interfaces. If you only want to play around with our various tools, we recommend you visit our [web interface](https://ultimate.informatik.uni-freiburg.de).
+Please be aware that Ultimate and the associated tools are all ongoing research, and thus (a) may contain bugs, and (b) have quite unfriendly user interfaces. If you only want to play around with our various tools, we recommend you visit our [web interface](https://ultimate.informatik.uni-freiburg.de).
+
+If you only want to use a fairly recent Ultimate version, you should first try the [latest release](https://github.com/ultimate-pa/ultimate/releases/latest). 
+
+If you really need to build Ultimate, use the instructions here. 
 
 If you have any questions, do not hesitate and open an issue or write a mail to one of the tool authors.
 
 ## Building Ultimate
-Ultimate should run on all major platforms (Windows, Linux, MacOS) and the build process is always the same. 
+Ultimate can be build on Windows and Linux with the same build process. MacOS should work, but has currently no build support. If you really need a macOS version, contact [Daniel](https://github.com/danieldietsch). 
+
+Note that for most purposes, you also need binaries of CVC4, Mathsat and Z3 in your path.  
 
 ### Build Prerequisites 
  * Java JDK (1.8) - note: Java JRE is not sufficient
  * [Maven (>3.0)](http://maven.apache.org/download.cgi)
+ * A bash shell (Windows 10 provides one with WSL/LXSS, but you can also use Cygwin)
 
 ### Build
 * Checkout Ultimate to ``ultimate/``
-* ``cd ultimate/trunk/source/BA_MavenParentUltimate``
-* ``mvn install -Pmaterialize``
+* ``cd ultimate/releaseScripts/default``
+* ``./makeFresh.sh``
 
-Now you can find binaries for various platforms, architectures and tools in ``ultimate/trunk/source/BA_SiteRepository/target/products``. 
+Now you can find *.zip files and folders for the main Ultimate tools (in their Linux and Windows version) in the current folder.
 
 ## Usage
 
@@ -23,7 +30,7 @@ Now you can find binaries for various platforms, architectures and tools in ``ul
 _Instructions coming soon_
 
 ### Developer GUI 
-Ultimate has a graphical user interface which can be used by Ultimate developers. For users we recommand the command line interface or the web interface.
+Ultimate has a graphical user interface which can be used by Ultimate developers. For users we recommend the command line interface or the web interface.
 
 In Eclipse this developer GUI is called `Debug-E4.product`. Please follow the [[Download and Installation|Installation]] in order to start it.
 
