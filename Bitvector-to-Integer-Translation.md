@@ -34,3 +34,9 @@ Exercises
 * [SMT at Wikipedia](https://en.wikipedia.org/wiki/Satisfiability_modulo_theories)
 * [SMT-LIB Website](https://smtlib.org/)
 * [Webinterface of the Z3 SMT solver](https://rise4fun.com/Z3)
+
+### Task 2: Get familiar with Boogie
+Exercises
+1. Write an SMT script that demonstrates that the formula `x * x <= 5 /\ x > 1` is satisfiable.
+2. What is a satisfiable assignment for `x`.
+3. Add another conjunct such that the formula becomes unsatisfiable.
