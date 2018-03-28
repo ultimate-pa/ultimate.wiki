@@ -35,7 +35,7 @@ Exercises
 * [SMT-LIB Website](https://smtlib.org/)
 * [Webinterface of the Z3 SMT solver](https://rise4fun.com/Z3)
 
-### Task 2: Get familiar with Boogie
+### Task 2: Get familiar with SMT-LIB
 Exercises
 1. Write an SMT script that demonstrates that the formula `x * x <= 5 /\ x > 1` is satisfiable. The Sort of the variable `x` should be `Int`.
 2. What is a satisfiable assignment for `x`.
