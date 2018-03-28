@@ -28,3 +28,9 @@ Exercises
 3. Write some (small) Boogie program where Ultimate is unable to decide correctness.
 4. Write some (small) Boogie program that is nonterminating.
 5. Write some (small) Boogie program that is terminating.
+
+
+### SMT-LIB
+* [SMT at Wikipedia](https://en.wikipedia.org/wiki/Satisfiability_modulo_theories)
+* [SMT-LIB Website](https://smtlib.org/)
+* [Webinterface of the Z3 SMT solver](https://rise4fun.com/Z3)
