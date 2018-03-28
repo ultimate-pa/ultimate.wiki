@@ -22,8 +22,8 @@ In this project we will develop more of these several translations (e.g., use di
 * [Synthesis of ranking functions and nontermination arguments in Ultimate](https://ultimate.informatik.uni-freiburg.de/lasso_ranker/)
 
 ### Exercises to get familiar with Boogie
-* Write some (small) Boogie program that is correct.
-* Write some (small) Boogie program that not correct.
-* Write some (small) Boogie program where Ultimate is unable to decide correctness.
-* Write some (small) Boogie program that is nonterminating.
-* Write some (small) Boogie program that is terminating.
+1. Write some (small) Boogie program that is correct.
+2. Write some (small) Boogie program that not correct.
+3. Write some (small) Boogie program where Ultimate is unable to decide correctness.
+4. Write some (small) Boogie program that is nonterminating.
+5. Write some (small) Boogie program that is terminating.
