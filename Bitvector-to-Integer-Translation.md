@@ -37,6 +37,6 @@ Exercises
 
 ### Task 2: Get familiar with Boogie
 Exercises
-1. Write an SMT script that demonstrates that the formula `x * x <= 5 /\ x > 1` is satisfiable.
+1. Write an SMT script that demonstrates that the formula `x * x <= 5 /\ x > 1` is satisfiable. The Sort of the variable `x` should be `Int`.
 2. What is a satisfiable assignment for `x`.
 3. Add another conjunct such that the formula becomes unsatisfiable.
