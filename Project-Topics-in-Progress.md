@@ -1,5 +1,7 @@
 ## Bitvector to Integer translation
+Translate a bitvector representation of a program into an integer representation of a program.
 Contact: [Matthias](https://github.com/Heizmann)
+
 [[Link to project page|Bitvector-to-Integer-Translation]]
 
 ## Pthreads support in Ultimate
