@@ -14,14 +14,15 @@ In this project we will develop more of these several translations (e.g., use di
 ## Introductory Material
 
 ### Boogie
-* Boogie specification (noch kein Support für Nebenläufigkeit)[This is Boogie 2](http://research.microsoft.com/en-us/um/people/leino/papers/krml178.pdf)
+* Boogie specification [This is Boogie 2](http://research.microsoft.com/en-us/um/people/leino/papers/krml178.pdf)
 * Microsoft's tool for Boogie verification[Boogie @ rise4fun](http://rise4fun.com/Boogie)
 * A Boogie interpreter [Boogaloo](http://comcom.csail.mit.edu/comcom/#Boogaloo)
 * [Verification of safety properties in Ultimate](https://ultimate.informatik.uni-freiburg.de/automizer/)
 * [Termination analysis in Ultimate](https://ultimate.informatik.uni-freiburg.de/büchi_automizer/) (link currently not working, problem with umlauts)
 * [Synthesis of ranking functions and nontermination arguments in Ultimate](https://ultimate.informatik.uni-freiburg.de/lasso_ranker/)
 
-### Exercises to get familiar with Boogie
+### Task 1: Get familiar with Boogie
+Exercises
 1. Write some (small) Boogie program that is correct.
 2. Write some (small) Boogie program that not correct.
 3. Write some (small) Boogie program where Ultimate is unable to decide correctness.
