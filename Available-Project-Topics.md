@@ -144,36 +144,6 @@ I think we can write a nice paper in which we explain how ultimate finds bug in
 code that should strictly follow the C standard and that was meant to be 
 portable.
 
-
-## Parse and preprocess multiple C files 
-Contact: [Daniel](https://github.com/danieldietsch)
-
-Ultimate relies on the [CDT](https://eclipse.org/cdt/) infrastructure to parse C files. But Ultimate currently supports only programs that are contained in a single file and are already preprocessed. 
-
-Users expect program analysis tools to be able to analyze programs that are scattered over multiple files, e.g. source files and headers. Our target audience is usually familiar with command line tools and compilers, especially gcc. Our user interface should therefore be similar to gcc's command line interface (i.e., we may add options ff:or specifying files, headers and entry function separately). There are many examples of gcc's syntax for this, e.g. [this one](http://gribblelab.org/CBootcamp/12_Compiling_linking_Makefile_header_files.html).
-
-The main goal of this project is making Ultimate's C interface able to create one analysable representation (one control flow graph) from a C program distributed over several input files and headers.
-
-We expect that the main (early) work will be research regarding the inner workings of CDT. You can see how we currently use CDT in the class [`CDTParser`](../blob/dev/trunk/source/CDTParser/src/de/uni_freiburg/informatik/ultimate/cdt/parser/CDTParser.java) and there in the method `parseAST(...)`.
-There, we create a wrapper node around an `IASTTranslationUnit`. The first question will be: can we create just one translation unit from the whole program (i.e., from multiple input files), or do we have to find another approach?
-
-
-## Verify real-world software 
-Contact: [Daniel](https://github.com/danieldietsch)
-
-As Ultimate matures, we are interested in gathering experience with the verification of real-world software written in C. To this end, we want to use existing tools (naturally, Ultimate among them) to verify properties of real-world software. 
-
-The properties may range from rather simple common runtime errors (e.g., nullpointer dereferences, division by zero, etc.) over finding over/underflows to functional properties specified by annotations. 
-
-Possible software sources are  
-* Parts of [Trezor](https://trezor.io/), a hardware bitcoin wallet.
-* [Newlib](https://sourceware.org/newlib/), an open-source math library  
-* Closed-source examples
-* Own proposals 
-
-The project would involve selecting a suitable problem, trying to solve it with Ultimate and/or various other tools, and reporting the results. 
-
-
 ## Migrate to Eclipse e4
 Contact: [Daniel](https://github.com/danieldietsch)
 
@@ -181,16 +151,6 @@ Ultimate is still based on the old Eclipse 3.x API. We want to migrate completel
 Ths requires a comprehensive analysis of the current Eclipse API usage in Ultimate, the identification of necessary changes, and the implementation of those changes. 
 
 For an overview over the topic, see [the description of RCP](https://wiki.eclipse.org/Rich_Client_Platform) and [a small migration tutorial](http://www.vogella.com/tutorials/Eclipse4MigrationGuide/article.html#migrating-an-eclipse-3-x-application-completely-to-the-e4-api).
-
-
-## Implement "Property driven reachability"
-Contact: [Daniel](https://github.com/danieldietsch)
-
-* [Interpolating Property Directed Reachability](https://pdfs.semanticscholar.org/1791/885f1ee387f8112f29b7afebc49eb7f43053.pdf)
-* [Efficient implementation of property directed reachability](http://www.cs.utexas.edu/users/hunt/FMCAD/fmcad11/papers/7.pdf)
-* [IC3 - Flipping the E in ICE](https://link.springer.com/chapter/10.1007/978-3-319-52234-0_28)
-
-Description follows. 
 
 
 ## Native access to SMT solvers using JavaSMT
