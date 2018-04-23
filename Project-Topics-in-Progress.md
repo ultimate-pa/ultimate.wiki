@@ -4,6 +4,7 @@ Contact: [Daniel](https://github.com/danieldietsch)
 
 Description follows. 
 
+
 ## Implement "Property driven reachability"
 Contact: [Daniel](https://github.com/danieldietsch)
 
@@ -12,6 +13,12 @@ Contact: [Daniel](https://github.com/danieldietsch)
 * [IC3 - Flipping the E in ICE](https://link.springer.com/chapter/10.1007/978-3-319-52234-0_28)
 
 Description follows. 
+
+
+## Array Content Analysis for Abstract Interpretation
+Contact: [Daniel](https://github.com/danieldietsch)
+
+* [POPL11. Cousot, Cousot, Logozzo. A Parametric Segmentation Functor for Fully Automatic and Scalable Array Content Analysis.](https://www.di.ens.fr/~cousot/publications.www/CousotCousotLogozzo-POPL11-ACM-p105-118-2011.pdf)
 
 
 ## Parse and preprocess multiple C files 
@@ -42,11 +49,13 @@ Possible software sources are
 
 The project would involve selecting a suitable problem, trying to solve it with Ultimate and/or various other tools, and reporting the results. 
 
+
 ## Bitvector to Integer translation
 Translate a bitvector representation of a program into an integer representation of a program.
 Contact: [Matthias](https://github.com/Heizmann)
 
 [[Link to project page|Bitvector-to-Integer-Translation]]
+
 
 ## Pthreads support in Ultimate
 Contact: [Matthias](https://github.com/Heizmann)
@@ -54,6 +63,7 @@ Contact: [Matthias](https://github.com/Heizmann)
 2. Translate C programs into the (extended Boogie)
 
 [[Link to project page|ConcurrentBoogieAndPthreads]]
+
 
 ## Polyhedral Danger Invariants
 Contact: [Matthias](https://github.com/Heizmann)
@@ -68,6 +78,7 @@ Contact: [Christian](http://swt.informatik.uni-freiburg.de/staff/christian_schil
 
 [[Link to project page|Error-Localization]] <br />
 [Link to the new webpage](https://numairmansur.github.io/faultlocalization///0086/01/01/opentasks/)
+
 
 ## Loop Acceleration
 Contact: [Daniel](https://github.com/danieldietsch) or [Matthias](https://github.com/Heizmann)
@@ -88,6 +99,7 @@ Develop techniques that let us replace the loop by `i := 10000` and find the err
 Contact: [Alexander](http://swt.informatik.uni-freiburg.de/staff/nutz)
 
 The memory model that is currently used by the C-to-Boogie-translation represents C's heap as one large Boogie array (to be precise one per Boogie type). This can cause inefficiency in various places in the verification. We want to apply pointer analysis to be able to split the heap representation into many arrays where we can always be sure which pointer accesses which array.
+
 
 ## Data flow graphs for parallel programs
 Contact: [Alexander](https://github.com/alexandernutz)
