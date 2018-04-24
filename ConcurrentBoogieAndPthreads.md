@@ -41,7 +41,7 @@ Syntax: `` join Expr``
 
 Semantics: Wait until thread with thread identifier ``Expr`` has been finished.
 
-### Tasks
-## Boogie examples
+## Tasks
+### Boogie examples
 
-Implement algorithms that solve the [mutual exclusion problem](https://en.wikipedia.org/wiki/Mutual_exclusion) and implement them our (extended) Boogie language. Take e.g., the algorithms that have already been implemented in our [webinterface](https://monteverdi.informatik.uni-freiburg.de/tomcat/Website/?ui=int&tool=concurrent_trace_abstraction).
+Implement algorithms that solve the [mutual exclusion problem](https://en.wikipedia.org/wiki/Mutual_exclusion) and implement them our (extended) Boogie language. Take e.g., the algorithms that have already been implemented in our [webinterface](https://monteverdi.informatik.uni-freiburg.de/tomcat/Website/?ui=int&tool=concurrent_trace_abstraction). We will use these examples as regression tests.
