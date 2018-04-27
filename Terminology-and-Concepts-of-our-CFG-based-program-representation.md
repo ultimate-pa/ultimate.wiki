@@ -1,4 +1,4 @@
-### Program State
+### Program state
 
 * Q: What is a *state* of a program?
 * A: A map that assigns each variable a value. (Alternative terminology: call this map a *valuation* and say that a state is a pair of a location and a valuation. In fact for programs with several procedures the first component is not a location but a stack of locations, for multithreaded programs the first component is a list of locations, and for multithreaded programs with procedure calls it would be a list of stacks of locations.)
