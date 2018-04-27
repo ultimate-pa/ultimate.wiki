@@ -21,6 +21,7 @@ This section contains instructions and documentation for users of Ultimate.
  * [[Our Boogie dialect|Boogie]]
  * [[Run SVComp Benchmarks|SVComp]]
  * [[Floating Point Support]]
+ * [[Terminology and Concepts of our CFG based program representation]]
 
 ## Students 
 Available and finished student projects:
