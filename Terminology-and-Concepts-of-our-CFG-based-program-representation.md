@@ -15,5 +15,5 @@ In our representation, the edges of a CFG are not labelled with program statemen
 ### Transition relations
 * Q: How do we represent a transition relation?
 * A: Conceptually, we use a formula over primed and unprimed program variables. The unprimed variables represent the value before executing the transition, the primed variables represent the values after executing the transition.
-* E.g., if we want to state that the variable x was incremented by one and that the variable y was not changed, we use the formula ``x' = x+1 /\ y' = y``.
-* In our implementation, we use the [TransFormula class](https://github.com/ultimate-pa/ultimate/blob/dev/trunk/source/Library-ModelCheckerUtils/src/de/uni_freiburg/informatik/ultimate/modelcheckerutils/cfg/transitions/TransFormula.java) to represent binary transition relations over primed and unprimed variables.
+E.g., if we want to state that the variable x was incremented by one and that the variable y was not changed, we use the formula ``x' = x+1 /\ y' = y``.
+In our implementation, we use the [TransFormula class](https://github.com/ultimate-pa/ultimate/blob/dev/trunk/source/Library-ModelCheckerUtils/src/de/uni_freiburg/informatik/ultimate/modelcheckerutils/cfg/transitions/TransFormula.java) to represent binary transition relations over primed and unprimed variables.
