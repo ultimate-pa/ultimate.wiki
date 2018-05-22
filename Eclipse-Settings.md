@@ -54,6 +54,8 @@ Old configuration:
   * You can also click _Auto bind selected projects_ which will work for most projects.
   * After you are finished, click _Finish_.
 
+_2018-05-22: There might be problems see [#347](https://github.com/ultimate-pa/ultimate/issues/347) for a workaround._
+
 ### Other settings
 You may want to deactivate sending anonymous data: `Window` -> `Preferences` -> `SonarLint` -> `Miscellaneous` -> _Share anonymous SonarLint statistics_
 
