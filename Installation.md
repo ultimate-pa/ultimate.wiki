@@ -2,11 +2,16 @@
 This page explains how you setup a development environment for Ultimate. If you only want to produce a binary and use some of the tools, please have a look at [[Build and Usage|Usage]].
 
 ## Prerequisites 
-Install the following software packages:
- * [Eclipse for RCP/Plugin Developers](https://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/neonr) - note: the default Eclipse version is not sufficient
- * Java JDK (1.8) - note: Java JRE is not sufficient
- * [Maven (>3.0)](http://maven.apache.org/download.cgi) - note: comes with recent versions of Eclipse
- * A working copy of Ultimate
+ * [Eclipse for RCP/Plugin Developers](https://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/neonr) 
+   **Note**: the default Eclipse version is not sufficient.  
+   **Note**: we are currently using Eclipse Oxygen. Different versions might work, but we do not know.  
+ * Java JDK (1.8)  
+   **Note**: Java JRE is not sufficient.  
+   **Note**: Currently Java 9 or 10 will not work. 
+ * [Maven (>3.0)](http://maven.apache.org/download.cgi)  
+   **Note**: comes with recent versions of Eclipse
+ * A cloned repository of Ultimate  
+  **Note**: Parts of the repository use very long paths. Check our troubleshooting section [git clone fails because paths are too long](https://github.com/ultimate-pa/ultimate/wiki/Troubleshooting#git-clone-fails-because-paths-are-too-long) beforehand.
 
 ## Prepare Eclipse 
 When you first start Eclipse, create some workspace (not the Ultimate Workspace).
