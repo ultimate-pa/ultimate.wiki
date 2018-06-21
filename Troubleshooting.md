@@ -1,4 +1,18 @@
 # Troubleshooting
+## git clone fails because paths are too long
+If you are using Linux you have to use a filesystem that supports long path names. 
+
+If you are using Windows 10, you have to enable long paths both in Git and in Windows
+ * **Enable long path in Windows 10**  
+  Open Local group policy editor (press ``Windows`` key and then enter ``gpedit.msc``)  
+  Navigate to ``Local Computer Policy > Computer Configuration > Administrative Templates > System > Filesystem``  
+  Enable the option ``Enable Win32 long paths``
+ * **Enable long paths in Git**  
+  Start a shell with admin rights  
+  Enter ``git config --system core.longpaths true``
+
+Older Windows versions do not support long paths. Contact your advisor in this case. 
+
 ## Ultimate does not compile
 Perhaps after you updated your working copy or just after your initial setup, Ultimate does not compile. 
 Check the following: 
