@@ -29,6 +29,6 @@ Proceed as follows:
  * Register the new plugin as module in the top-level scope (i.e., not in any profile) in Ultimate's parent pom file in `BA_MavenParentUltimate/pom.xml`. 
  * If you have written JUnit tests, register them as module in the profile `coverage`
  * Check the "Dependencies" tab of all `feature.xml` files in BA_FeatureUltimate* (CLI, Debug, etc.):
-  * Go to the tab and press the button "Compute".
-  * If your plugin is shown in the list, add it under the tab "Included Plug-Ins".
-  * Remove all Dependencies that were added by your "Compute" action. 
+   * Go to the tab and press the button "Compute".
+   * If your plugin is shown in the list, add it under the tab "Included Plug-Ins".
+   * Remove all Dependencies that were added by your "Compute" action. 
