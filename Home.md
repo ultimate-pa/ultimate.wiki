@@ -7,6 +7,7 @@ This section contains instructions for Ultimate developers.
  * [[List of contributors|ListOfContributors]]
  * [[How-to add new developers|AddDeveloper]]
  * [[How-to add a new automata operation|AddAutomataOperation]]
+ * [[How-to add a new plugin|Creating-a-new-plugin]]
 
 ### Ultimate Build System
  * [[Overview|Build/Overview]]
