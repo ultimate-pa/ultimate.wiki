@@ -11,16 +11,16 @@ Note that for Libaries, there is usually no ``plugin.xml``, no  ``*PluginName.ja
    * `BundleName` (``MANIFEST.MF``), `Activator.PLUGIN_NAME` (``Activator.java``), and `groupId` (``pom.xml``) must be the same string and represent a human-readable name of your plugin. 
    * `Bundle-SymbolicName` (``MANIFEST.MF``), `Activator.PLUGIN_ID` (``Activator.java``), and `artifactId` (``pom.xml``) must be the same string which should the base package of your plugin (i.e., the name of the package containing ``NewPluginName.java``).
    * ``NewPluginName.java``'s methods `getPluginName()` and `getPluginID()` should point to `Activator.PLUGIN_NAME` and `Activator.PLUGIN_ID`.
-  * The `plugin.xml` registers you new plugin as Ultimate plugin. It binds ``PluginName.java`` to the matching extension point (``IOutput``, ``IGenerator``, etc.). Ensure that the correct extension point references the correct class, e.g.: 
-  <code>
+  * The `plugin.xml` registers you new plugin as Ultimate plugin. It binds ``PluginName.java`` to the matching extension point (``IOutput``, ``IGenerator``, etc.). Ensure that the correct extension point references the correct class, e.g.:
+````
   <plugin>
    <extension point="de.uni_freiburg.informatik.ultimate.ep.generator">
       <impl class="de.uni_freiburg.informatik.ultimate.ltl2aut.LTL2aut"/>
    </extension>
   </plugin>
-  </code>
- * Make sure that the ``getPreferences()` method of ``NewPlugin.java`` returns an instance of the new ``PreferenceInitializer`` of your plugin. 
- * Make sure that your new plugin and all its dependencies are loaded in the run configuration (e.g., Debug-E4) of your Eclipse workbench.
+````
+  * Make sure that the ``getPreferences()`` method of ``NewPlugin.java`` returns an instance of the new ``PreferenceInitializer`` of your plugin. 
+  * Make sure that your new plugin and all its dependencies are loaded in the run configuration (e.g., Debug-E4) of your Eclipse workbench.
  
 ## Adding your plugin to the Maven build 
 You should add your plugin to the maven build if it is required by other plugins already contained in the build.
