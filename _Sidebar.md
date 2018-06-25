@@ -2,10 +2,12 @@
 * **Ultimate Development**
   * [[Download and installation|Installation]]
   * [[Troubleshooting]]
+  * [[Eclipse Settings|Eclipse-Settings]]
+  * [[How-to add new developers|AddDeveloper]]
+  * [[How-to add a new automata operation|AddAutomataOperation]]
+  * [[How-to add a new plugin|Creating-a-new-plugin]]
   * [[License|License]]
   * [[List of contributors|ListOfContributors]]
-  * [[How-to add new developers|AddDeveloper]]
-  * [[Eclipse Settings|Eclipse-Settings]]
 * **Ultimate Build System**
   * [[Overview|Build/Overview]]
   * [[Run JUnit tests from the command line with Maven|Build/RunMavenTests]]
