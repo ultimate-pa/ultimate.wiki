@@ -2,7 +2,7 @@
 This page explains how you setup a development environment for Ultimate. If you only want to produce a binary and use some of the tools, please have a look at [[Build and Usage|Usage]].
 
 ## Prerequisites 
- * [Eclipse for RCP/Plugin Developers](https://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/neonr) 
+ * [Eclipse for RCP/Plugin Developers](https://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/neonr)  
    **Note**: the default Eclipse version is not sufficient.  
    **Note**: we are currently using Eclipse Oxygen. Different versions might work, but we do not know.  
  * Java JDK (1.8)  
