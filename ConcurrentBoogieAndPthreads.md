@@ -41,7 +41,7 @@ Syntax: ` join Expr `
 
 ` join Expr := Expr `
 
-Semantics: Wait until thread with thread identifier ``Expr`` has been finished. 
+Semantics: Wait until thread with thread identifier `Expr` has been finished. 
 
 ## Tasks
 ### Boogie examples
