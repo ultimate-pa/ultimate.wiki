@@ -37,8 +37,8 @@ Syntax: `` fork Expr Id ( Expr* ) ``
 Semantics: Call procedure ``Id`` as a new thread. First argument: thread identifier, Second argument: name of called procedure, Other arguments: arguments of called procedure
 
 ### Join Statement
-Syntax: ``` join Expr
- join Expr := Expr ```
+Syntax: ` join Expr `
+ ` join Expr := Expr `
 
 Semantics: Wait until thread with thread identifier ``Expr`` has been finished. 
 
