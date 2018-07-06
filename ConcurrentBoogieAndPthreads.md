@@ -39,7 +39,7 @@ Semantics: Call procedure ``Id`` as a new thread. First argument: thread identif
 ### Join Statement
 Syntax: ` join Expr `
 
-` join Expr := Expr `
+` join Id^{,+}:= Expr `
 
 Semantics: Wait until thread with thread identifier `Expr` has been finished. 
 
