@@ -36,6 +36,8 @@ Syntax: `` fork Expr Id ( Expr* ) ``
 
 Semantics: Call procedure ``Id`` as a new thread. First argument: thread identifier, Second argument: name of called procedure, Other arguments: arguments of called procedure
 
+Note that analogously to the Boogie specification we use `Id^{,+}` to denote a non-empty comma-separated list of identifiers.
+
 ### Join Statement
 Syntax: ` join Expr `
 
