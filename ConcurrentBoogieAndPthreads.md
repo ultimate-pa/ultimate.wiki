@@ -50,7 +50,7 @@ Semantics: Wait until thread with thread identifier `Expr` has been finished.
 
 For each fork statement we add two global variables:
 1. `th_id_X` - stores the identifier for the Xth thread created. Where X is the number of created thread.
-2. `th_X_inUse` - stores the information if thread X is currently in use or already joined.
+2. `th_X_inUse` - stores the information if thread X is currently in use or not.
 
 and three edges to the CFG:
 1. One that points to the next location of the current procedure. It is labeled with `fork th_id_X`.
