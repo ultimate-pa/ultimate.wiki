@@ -45,6 +45,18 @@ Syntax: ` join Expr `
 
 Semantics: Wait until thread with thread identifier `Expr` has been finished. 
 
+## Boogie-to-CFG support
+### Fork Statement
+
+For each fork statement we add two global variables:
+1. `th_id_X` - stores the identifier for the Xth thread created. Where X is the number of created thread.
+2. `th_X_inUse` - stores the information if thread X is currently in use or already joined.
+
+and three edges to the CFG:
+1. One that points to the next location of the current procedure. It is labeled with `fork th_id_X`.
+2. Another that points to the entry location of the forked procedure. This edge is labeled with the actual fork statement (here `fork x foo(y, z)`). It also assigns the global variables `th_id_X` and `th_X_inUse`.
+3. and finally the edge pointing to an exception that is raised when the thread is already in use.
+
 ## Tasks
 ### Boogie examples
 
