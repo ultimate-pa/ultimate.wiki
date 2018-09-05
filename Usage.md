@@ -48,3 +48,46 @@ A run of Ultimate is defined by three "things".
    After selecting the source button the you get a dialog that asks you to compose your toolchain from existing plugins. We recommand that you do not compose a toolchain by yourself but press the "XML Toolchain" button and take one of the toolchains from the `trunk/examples/toolchains` folder.
 3. The preferences.
    In "Settings > Preferences" you can configure each plugin. Alternatively you can load a preference file by pressing the "Load settings" button and select a `.epf` file from the `trunk/examples/settings` folder.
+
+### DeltaDebugger CLI
+The DeltaDebugger interface for Ultimate allows you to reduce a C input file such that Ultimate exhibits the same behavior on the reduced file. This is useful for tracking down some errors in Ultimate and produce minimal examples. 
+
+0. We assume that you built Ultimate and use Linux as platform. 
+1. After executing ``./makeFresh.sh``, switch to the directory ``DeltaDebugger-linux``.
+2. **Hint**: We provide a small wrapper script, ``run-ultimate.sh``, to launch Ultimate without using ``Ultimate.ini`` and the ``Ultimate`` binary.
+   * ``cp ../adds/run-ultimate.sh .``
+   * You can modify this script to, e.g., change the memory usage. 
+3. Executing the DeltaDebugger is similar to the normal command line interface:  
+   ``./run-ultimate.sh -tc <toolchainfile> -s <settingsfile> -i <inputfile>``  
+   If you are interested in debugging C translation errors, consider using the ``CheckedCTranslation.xml`` toolchain (syntax checker, c translation, boogie preprocessor).  
+   You should also pipe the output to a file (``./run-ultimate.sh ...  > reduced.log``) s.t. you can extract the reduced program with this command:  
+   ``sed -n -e '/------------------------------------/,$p' reduced-log.log | awk '!x[$0]++'``
+
+Additionally, you may want to use one of the following command line switches: 
+* ``--deltadebugger.look.for.result.of.type <arg>``  
+      Specify the name of a type that represents an Ultimate result (i.e., some class implementing IResult
+      with this name). The delta debugger searchs for the presence of this result.  
+      Valid choices for ``<arg>`` are "ExceptionOrErrorResult", "SyntaxErrorResult",
+      "UnsupportedSyntaxResult", "TypeErrorResult", "CounterExampleResult", "AllSpecificationsHoldResult",
+      "SyntaxCheckerSyntaxErrorResult".  
+      The default value is "ExceptionOrErrorResult".
+* ``--deltadebugger.result.short.description.prefix <arg>``  
+      The provided string must be the prefix of the short description of one of the results that are
+      interesting. Use the empty string if all results of this type are interesting.  
+      The default value is "".
+* ``--deltadebugger.result.long.description.prefix <arg>``  
+      The provided string must be the prefix of the long description (normally written in the second line) of
+      one of the results that are interesting. Use the empty string if all results of this type are
+      interesting.  
+      The default value is "".
+* ``--deltadebugger.ignore.reduction.with.results.of.type <arg>``  
+      If a reduction produces a result of this type, the delta debugger assumes that this reduction is not
+      interesting.  
+      Valid choices for ``<arg>`` are "ExceptionOrErrorResult",
+      "SyntaxErrorResult", "UnsupportedSyntaxResult", "TypeErrorResult", "CounterExampleResult",
+      "AllSpecificationsHoldResult", "SyntaxCheckerSyntaxErrorResult".  
+      The default value is "".
+* ``--core.toolchain.timeout.in.seconds <arg>``  
+      Specify the time in seconds after which Ultimate will terminate due to a timeout. The value has to be
+      larger or equal to 0. A value of 0 disables the timeout.  
+      The default value is 0.
