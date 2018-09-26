@@ -67,7 +67,7 @@ and three edges to the CFG:
 
 Let P be the name of the forked procedure.<br />
 For each join statement we add one edge from each exit location of a potential forked procedure.<br />
-A potential procedure has the same number and types of expressions in the thidvar_P variable as the given arguments in the join statement.<br />
+A potential procedure has the same number and types of expressions in the ``thidvar_P`` variable as the given arguments in the join statement.<br />
 
 ### Example:
 
