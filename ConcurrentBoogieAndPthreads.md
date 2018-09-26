@@ -32,30 +32,46 @@ Example programs that we would like to handle are in the pthreads* subfolders of
 ## First Idea for a Boogie Extension
 Add two new statements
 ### Fork Statement
-Syntax: `` fork Expr Id ( Expr* ) ``
+Syntax: `` fork Expr^{,+} Id ( Expr* ) ``
 
-Semantics: Call procedure ``Id`` as a new thread. First argument: thread identifier, Second argument: name of called procedure, Other arguments: arguments of called procedure
+Semantics: Call procedure ``Id`` as a new thread. First argument: list of thread identifier (must contain at least one item), Second argument: name of called procedure, Other arguments: arguments of called procedure
 
 Note that analogously to the Boogie specification we use `Id^{,+}` to denote a comma-separated list of identifiers.
 
 ### Join Statement
-Syntax: ` join Expr `
+Syntax: ` join Expr^{,+} `
 
-` join Id^{,+} := Expr `
+` join Id^{,+} assign Expr^{,+} `
 
-Semantics: Wait until thread with thread identifier `Expr` has been finished. 
+Semantics: Wait until thread with thread identifier `Expr^{,+}` has been finished. 
 
 ## Boogie-to-CFG support
 ### Fork Statement
 
-For each fork statement we add two global variables:
-1. `th_id_X` - stores the identifier for the Xth thread created. Where X is the number of created thread.
-2. `th_X_inUse` - stores the information if thread X is currently in use or not.
+Let P be the name of the forked procedure.<br />
+For each forked procedure we add two global variables:
+1. `thidvar_P` - stores the identifier or list of identifiers for the created thread
+2. `th_P_inUse` - stores the information if procedure P is currently forked or not
 
 and three edges to the CFG:
-1. One that points to the next location of the current procedure. It is labeled with `fork th_id_X`.
-2. Another that points to the entry location of the forked procedure. This edge is labeled with the actual fork statement (here `fork x foo(y, z)`). It also assigns the global variables `th_id_X` and `th_X_inUse`.
-3. and finally the edge pointing to an exception that is raised when the thread is already in use.
+1. One that points to the next location of the current procedure. It is labeled with `fork thidvar_P`.
+2. Another that points to the entry location of the forked procedure. This edge is labeled with the actual fork statement (here `fork x foo(y, z)`). It also assigns the global variables `thidvar_P` and `th_P_inUse`.
+3. and finally the edge pointing to an exception that is raised when the procedure P is already forked.
+
+### Example:
+
+[[img/concurrency/fork_description.png]]
+
+
+### Join Statement
+
+Let P be the name of the forked procedure.<br />
+For each join statement we add one edge from each exit location of a potential forked procedure.<br />
+A potential procedure has the same number and types of expressions in the thidvar_P variable as the given arguments in the join statement.<br />
+
+### Example:
+
+[[img/concurrency/join_description.png]]
 
 ## Tasks
 ### Boogie examples
