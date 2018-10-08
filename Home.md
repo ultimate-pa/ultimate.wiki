@@ -8,6 +8,7 @@ This section contains instructions for Ultimate developers.
  * [[How-to add new developers|AddDeveloper]]
  * [[How-to add a new automata operation|AddAutomataOperation]]
  * [[How-to add a new plugin|Creating-a-new-plugin]]
+ * [[How-to quickly test the web interface|TestWebInterface]]
 
 ### Ultimate Build System
  * [[Overview|Build/Overview]]
