@@ -9,7 +9,7 @@ Find the two necessary files
 in the folder `trunk/source/BA_Website/target`.
 
 ### Get Tomcat
-Visit (https://tomcat.apache.org/)[https://tomcat.apache.org/], download a binary, extract so some folder.
+Visit [https://tomcat.apache.org/](https://tomcat.apache.org/), download a binary, extract so some folder.
 
 ### Remove old version
 `rm -Rf webapps/Website* work/Catalina/localhost/`
