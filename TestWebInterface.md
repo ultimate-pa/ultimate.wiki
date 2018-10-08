@@ -15,9 +15,11 @@ Visit [https://tomcat.apache.org/](https://tomcat.apache.org/), download a binar
 `rm -Rf webapps/Website* work/Catalina/localhost/`
 
 ### Start new version
-`cp ULTIMATE/trunk/source/BA_Website/target/Website*.war webapps/`
+run `cp ULTIMATE/trunk/source/BA_Website/target/Website*.war webapps/`
 
-`./bin/catalina.sh run`
+run `./bin/catalina.sh run`
+
+Visit [http://localhost:8080/Website/](http://localhost:8080/Website/)
 
 
 
