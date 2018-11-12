@@ -15,14 +15,6 @@ Contact: [Daniel](https://github.com/danieldietsch) and [Matthias](https://githu
 We already have a preliminary version of an [Eclipse CDT](https://eclipse.org/cdt/) interface that works with old versions of Eclipse. Adapt our interface to recent version of Eclipse and improve it.
 
 
-## Implementation of Tree Automata Operations
-Contact: [Alexander](http://swt.informatik.uni-freiburg.de/staff/nutz/)
-
-In a previous project we have laid the grounds for tree automata in our automata library.
-In this project we want to review standard algorithms such as intersection, difference, determinization, etc. for tree automata from the literature and implement them.
-In particular, for efficiency reasons, we want to develop new on-the-fly algorithms which do not construct the whole automaton at once but only on demand.
-
-
 ## Use Modulo Arithmetic to Represent Machine Integer Operations
 Contact:  [Matthias](https://github.com/Heizmann)
 
