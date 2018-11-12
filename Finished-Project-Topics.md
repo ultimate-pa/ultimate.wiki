@@ -1,3 +1,12 @@
+
+## Implementation of Tree Automata Operations
+Contact: [Alexander](http://swt.informatik.uni-freiburg.de/staff/nutz/)
+
+In a previous project we have laid the grounds for tree automata in our automata library.
+In this project we want to review standard algorithms such as intersection, difference, determinization, etc. for tree automata from the literature and implement them.
+In particular, for efficiency reasons, we want to develop new on-the-fly algorithms which do not construct the whole automaton at once but only on demand.
+
+
 ## Loop Acceleration
 Contact: [Daniel](https://github.com/danieldietsch) or [Matthias](https://github.com/Heizmann)
 
