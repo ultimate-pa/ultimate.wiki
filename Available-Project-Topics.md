@@ -2,6 +2,14 @@ This is not a list of elaborated project/thesis proposals. It is rather a list o
 
 For students of the University of Freiburg: Most of these topics can also result in a Bachelor Project, a Bachelor Thesis, a Master Laboratory, a Master Project, as well as a Master Thesis. If you are interested please contact us and we will discuss together how to adapt the topic accordingly.
 
+## Petri nets as language acceptors
+In Ultimate we use [bounded Petri nets a acceptors of regular languages](https://ultimate.informatik.uni-freiburg.de/Website/?ui=int&tool=automata_library&task=automataScript&sample=151597609).
+These kind of automata are very efficient on languages that occur while verifying concurrent programs.
+There are several topics available. The following list could (in principle) be extended by every Petri net operation that is not yet supported.
+* Petri net minimization
+* Fold the finite prefix of an branching process back to a Petri net.
+* On-demand construction of a difference.
+* Petri net with Büchi acceptance condition.
 
 ## Automata Based Regression Verification
 Contact: [Matthias](https://github.com/Heizmann)
