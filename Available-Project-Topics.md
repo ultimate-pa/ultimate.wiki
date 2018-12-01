@@ -4,7 +4,7 @@ For students of the University of Freiburg: Most of these topics can also result
 
 ## Petri nets as language acceptors
 In Ultimate we use [bounded Petri nets a acceptors of regular languages](https://ultimate.informatik.uni-freiburg.de/?ui=int&tool=automata_library&task=automataScript&sample=151597609).
-These kind of automata are very efficient on languages that occur while verifying concurrent programs.
+These kind of automata are very efficient on languages that occur while [verifying concurrent programs](https://ultimate.informatik.uni-freiburg.de/?ui=int&tool=petri_automizer&task=boogieConcurrentTraceAbstr&sample=883297188).
 There are several topics available. The following list could (in principle) be extended by every Petri net operation that is not yet supported.
 * Petri net minimization
 * Fold the finite prefix of an branching process back to a Petri net.
