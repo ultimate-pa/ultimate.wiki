@@ -4,6 +4,11 @@ We deviate from the [original Boogie specification](http://research.microsoft.co
 * We extended Boogie by reals (according to the extension [proposed by Rustan](http://boogie.codeplex.com/discussions/397357))
 * According to the Boogie specification the operators for division `/` and modulo `%` do not have a meaning. We use a fixed semantics, namely the euclidean division (as used in SMT-LIB2)
 * If the program has a procedure with the identifier `ULTIMATE.start`, Ultimate Automizer will consider only program executions that start in this procedure.
+* We extended Boogie by an `atomic` statement. This extension is yet (2018-12-03) tentative. <br />
+_Motivation_: We want to allow a programmer to specify that several statements are executed in one step. This is relevant for the following applications. 1. Concurrent programs: the active thread must not change while an atomic statement is executed. 2. Temporal logic: atomic propositions must not be evaluated while an atomic block is executed. 3. Fault localization: if the Boogie program was obtained from a C program we do not want to analyze if a single Boogie statement is responsible for a bug, instead we want to do this analysis for a sequence of Boogie statements that stem from the same C statement. <br />
+_Syntax_: `atomic { <stmt> }` where `<stmt>` is a statement (which can be a composition of statements) <br />
+_Semantics_: (yet to be defined in the terminology of Boogie) The atomic statement may only contain code that does not allow infinite executions (no loops) The code inside an atomic statement is executed in one step. <br />
+_Limitations of our implementation_: The code that occurs inside an atomic statement must not contain branches. Currently, only the following is allowed: Assume statements, Assignment statements, Havoc statements, Gotos whose target is a single label and this label is the successor of the Goto, and Calls to procedures that neither have an implementation nor a non-free requires clause.
 
 ## Directives
 * If a function `func` has the attribute `{:inline true}` the BoogiePreprocessor will inline this function (in case the function has a body).
