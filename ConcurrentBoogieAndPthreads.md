@@ -34,7 +34,10 @@ Add two new statements
 ### Fork Statement
 Syntax: `` fork Expr^{,+} Id ( Expr* ) ``
 
-Semantics: Call procedure ``Id`` as a new thread. First argument: list of thread identifier (must contain at least one item), Second argument: name of called procedure, Other arguments: arguments of called procedure
+Semantics: Call procedure ``Id`` as a new thread. 
+First argument: list of thread identifier (must contain at least one item),
+Second argument: name of called procedure, 
+Other arguments: arguments of called procedure
 
 Note that analogously to the Boogie specification we use `Id^{,+}` to denote a comma-separated list of identifiers.
 
