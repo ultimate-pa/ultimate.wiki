@@ -32,21 +32,43 @@ Example programs that we would like to handle are in the pthreads* subfolders of
 ## First Idea for a Boogie Extension
 Add two new statements
 ### Fork Statement
-Syntax: `` fork Expr^{,+} Id ( Expr* ) ``
+Syntax: `fork Expr^{,+} Id ( Expr* );`
 
-Semantics: Call procedure ``Id`` as a new thread. 
-First argument: list of thread identifier (must contain at least one item),
-Second argument: name of called procedure, 
-Other arguments: arguments of called procedure
+Semantics: Creates a new thread that invokes the ``Id`` procedure. <br />
+First argument: non-empty list of thread identifier, <br />
+Second argument: name of the called procedure, <br />
+Other arguments: arguments of the called procedure.
 
 Note that analogously to the Boogie specification we use `Id^{,+}` to denote a comma-separated list of identifiers.
 
 ### Join Statement
-Syntax: ` join Expr^{,+} `
+Syntax: ` join Expr^{,+} assign Expr^{,+};`
 
-` join Id^{,+} assign Expr^{,+} `
+Semantics: Waits for the thread with the identifier `Expr^{,+}` to terminate. If the thread has already terminated, then it returns immediately.<br />
+If the thread returns no value, the `assign Expr^{,+}` part can be omitted. Otherwise the return value will be written to the `Expr^{,+}`. Note that the number of return values must fit the numbers of expression given.<br />
+First argument: non-empty list of thread identifier, <br />
+Second argument: non-empty list of expressions.
 
-Semantics: Wait until thread with thread identifier `Expr^{,+}` has been finished. 
+## C-to-Boogie support
+### pthread_create to fork
+
+C-Syntax: `pthread_create(pthread_t *tid, const pthread_attr_t *attr, void *(*foo) (void *), void *x);`
+
+We translate the given `pthread_create` statement from C into the following boogie statement:
+
+`fork tid foo(x);`
+
+Semantics: Here, `tid` becomes an integer variable to identify the created thread and `x` points to a location in the memory. Currently we ignore the second argument `*attr` of `pthread_create`.
+
+### pthread_join to join
+
+C-Syntax: `pthread_join(pthread_t tid, void **retval);`
+
+We translate the given `pthread_join` statement from C into the following boogie statement:
+
+`join tid assign retval;`
+
+Semantics: Here, `tid` becomes an integer variable and `retval` is a pointer. If the second argument of `pthread_join` is NULL or 0, we translate the statement just into `join tid;`
 
 ## Boogie-to-CFG support
 ### Fork Statement
