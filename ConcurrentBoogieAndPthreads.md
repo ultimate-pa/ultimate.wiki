@@ -36,7 +36,7 @@ Note that analogously to the Boogie specification we use `Id^{,+}` to denote a c
 
 Syntax: `fork Expr^{,+} Id ( Expr* );`
 
-Semantics: Creates a new thread that invokes the ``Id`` procedure. <br />
+Semantics: Creates a new thread that runs the ``Id`` procedure. <br />
 First argument: non-empty list of thread identifier, <br />
 Second argument: name of the called procedure, <br />
 Other arguments: arguments of the called procedure.
@@ -45,7 +45,15 @@ Other arguments: arguments of the called procedure.
 ### Join Statement
 Syntax: ` join Expr^{,+} assign Expr^{,+};`
 
-Semantics: Waits for the thread with the identifier `Expr^{,+}` to terminate. If the thread has already terminated, then it returns immediately.<br />
+We call the first list of expressions the _thread identifiers argument_ and we call the second list of expressions the  _assigned variables argument_.
+
+Semantics: Joins the control-flow of the current thread and another thread.
+We try to join a thread whose thread identifiers coincide with the values of the thread identifiers argument.
+...matching return values...
+The Join statement waits until such a thread has terminated.
+If a thread has been joined the control-flow of the current thread continues.
+...
+Waits for the thread with the identifier `Expr^{,+}` to terminate. If the thread has already terminated, then it returns immediately.<br />
 If the thread returns no value, the `assign Expr^{,+}` part can be omitted. Otherwise the return value will be written to the `Expr^{,+}`. Note that the number of return values must fit the numbers of expression given.<br />
 First argument: non-empty list of thread identifier, <br />
 Second argument: non-empty list of expressions.
