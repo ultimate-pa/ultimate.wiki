@@ -32,6 +32,8 @@ Example programs that we would like to handle are in the pthreads* subfolders of
 ## First Idea for a Boogie Extension
 Add two new statements
 ### Fork Statement
+Note that analogously to the Boogie specification we use `Id^{,+}` to denote a comma-separated list of identifiers.
+
 Syntax: `fork Expr^{,+} Id ( Expr* );`
 
 Semantics: Creates a new thread that invokes the ``Id`` procedure. <br />
@@ -39,7 +41,6 @@ First argument: non-empty list of thread identifier, <br />
 Second argument: name of the called procedure, <br />
 Other arguments: arguments of the called procedure.
 
-Note that analogously to the Boogie specification we use `Id^{,+}` to denote a comma-separated list of identifiers.
 
 ### Join Statement
 Syntax: ` join Expr^{,+} assign Expr^{,+};`
