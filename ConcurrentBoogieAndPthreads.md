@@ -84,7 +84,7 @@ Semantics: Here, `tid` becomes an integer variable and `retval` is a pointer. If
 
 Let P be the name of the forked procedure.<br />
 For each forked procedure we add two global variables:
-1. `thidvar_P` - stores the identifier or list of identifiers for the created thread
+1. `thidvar_P` - stores the thread identifier or list of thread identifiers for the created thread
 2. `th_P_inUse` - stores the information if procedure P is currently forked or not
 
 and three edges to the CFG:
@@ -101,7 +101,7 @@ and three edges to the CFG:
 
 Let P be the name of the forked procedure.<br />
 For each join statement we add one edge from each exit location of a potential forked procedure.<br />
-A potential procedure has the same number and types of expressions in the ``thidvar_P`` variable as the given arguments in the join statement.<br />
+A potential procedure has the same number and types of expressions in the ``thidvar_P`` variable as the given _assigned variables argument_ in the join statement.<br />
 
 ### Example:
 
