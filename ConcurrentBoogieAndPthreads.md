@@ -29,11 +29,15 @@ Example programs that we would like to handle are in the pthreads* subfolders of
 - Erweitere unsere C-zu-Boogie Übersetzung um Support für pthread.
 - Create a document or wikipage that documents our extension
 
-## First Idea for a Boogie Extension
-Add two new statements
-### Fork Statement
+## Introduction
+This page should give you a short overview on the way we handle concurrency. It was our goal to translate a C program, using pthreads, into the Boogie language. To do so we extended the Boogie language by two new statements, the Fork and Join statement. To verify such a program, we also implemented a translation into our CFG.
+
+### Terminology
+_Thread Identifier_: We need thread identifiers to differentiate multiple thread instances of the same type. For example if you create two seperate threads that run the same function and you want to join one of them, you must be able to identify which one you want to join. In Boogie a thread identifier can be a single expression or a list of expressions. For pthreads you need to use the pthread_t structure that comes with pthread.
+
 Note that analogously to the Boogie specification we use `Id^{,+}` to denote a comma-separated list of identifiers.
 
+### Fork Statement
 Syntax: `fork Expr^{,+} Id ( Expr* );`
 
 Semantics: Creates a new thread that runs the ``Id`` procedure. <br />
@@ -48,14 +52,10 @@ Syntax: ` join Expr^{,+} assign Expr^{,+};`
 We call the first list of expressions the _thread identifiers argument_ and we call the second list of expressions the  _assigned variables argument_.
 
 Semantics: Joins the control-flow of the current thread and another thread.
-We try to join a thread whose thread identifiers coincide with the values of the thread identifiers argument.
-...matching return values...
-The Join statement waits until such a thread has terminated.
-If a thread has been joined the control-flow of the current thread continues.
-...
-Waits for the thread with the identifier `Expr^{,+}` to terminate. If the thread has already terminated, then it returns immediately.<br />
-If the thread returns no value, the `assign Expr^{,+}` part can be omitted. Otherwise the return value will be written to the `Expr^{,+}`. Note that the number of return values must fit the numbers of expression given.<br />
-First argument: non-empty list of thread identifier, <br />
+We try to join a thread whose thread identifiers coincide with the values of the _thread identifiers argument_, and where the number and types of the return values of the thread must fit the given _assigned variables argument_.
+The Join statement waits until such a thread has terminated and joins it then. The joining process includes writing the returned values in the _assigned variables argument_. If a thread has successfully been joined the control-flow of the current thread continues.<br />
+If we want to join a thread that has no return values we can omit the `assign Expr^{,+}` of the statement.<br />
+First argument: non-empty list of thread identifiers, <br />
 Second argument: non-empty list of expressions.
 
 ## C-to-Boogie support
