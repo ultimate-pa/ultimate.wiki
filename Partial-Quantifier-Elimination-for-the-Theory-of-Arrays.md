@@ -1,6 +1,6 @@
 # Introduction to the Topic
 
-## Getting familiar with SMT-LIB
+## 1. Getting familiar with SMT-LIB
 
 Ex 1.1: Download and run an SMT solver, e.g., Z3
 https://github.com/Z3Prover/z3
@@ -17,7 +17,7 @@ Note that you will not get a response if your formulas become difficult.
 Formulas with quantifiers are typically difficult.
 
 
-## Getting familiar with the theory of arrays
+## 2. Getting familiar with the theory of arrays
 
 Ex 2.1 Write a bunch of SMT scripts that use the theory of arrays. This means 
 the scripts should contain "select" or "store" function symbols.
@@ -33,3 +33,21 @@ Use a quantifier to define an array that represents the function a_1(x)=x+1.
 Use a quantifier to define an array that represents the function a_2(x)=2*x.
 Define constant c and assert the formula a_1(c)=a_2(c). Is the SMT solver able 
 to find a satisfying assignment for c?
+
+## 3. Quantifier Elimination
+Quantifier elimination is the task of finding a quantifier-free formula that is logically equivalent to a given formula.
+
+Ex 3.1 Find quantifier-free formulas that are equivalent to the following formulas.
+For simplicity let us interpret them over the [theory of reals](http://smtlib.cs.uiowa.edu/theories-Reals.shtml).
+1. `∃x. y = x /\ x = 7`
+2. `∀x. y != x \/ x != 7`
+3. `∃x. y <= x /\ x <= 42 /\ 3 <= x /\ x <= z`
+4. `∀x. y > x \/ x > 42 \/ 3 > x \/ x > z`
+5. `∃x. y >= x /\ x >= 42`
+6. `∀x. y > x /\ x > 42`
+
+Ex 3.2 Use an SMT solver to check if your results from the preceding exercise are correct.
+Let f be the input from the preceding exercise and let f_r be your result.
+State a formula that is unsatisfiable iff your result f_r is equivalent to f.
+Try to check the results using the SMT solver. Note that the SMT solver may sometimes return _unknown_ because the formulas are too difficult.
+
