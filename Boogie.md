@@ -1,9 +1,9 @@
 ## Deviations 
 We deviate from the [original Boogie specification](http://research.microsoft.com/en-us/um/people/leino/papers/krml178.pdf) as follows.
-* We extended Boogie by structs (see Markus Lindemann master thesis, or an [example that illustrates the extension](https://github.com/ultimate-pa/ultimate/blob/dev/trunk/examples/programs/regression/bpl/Struct01.bpl)).
+* We extended Boogie by structs (see Markus Lindemann master thesis, or an [example that illustrates the extension](https://github.com/ultimate-pa/ultimate/blob/dev/trunk/examples/programs/regression/bpl/interprocedural/Struct01.bpl)).
 * We extended Boogie by reals (according to the extension [proposed by Rustan](http://boogie.codeplex.com/discussions/397357))
 * According to the Boogie specification the operators for division `/` and modulo `%` do not have a meaning. We use a fixed semantics, namely the euclidean division (as used in SMT-LIB2)
-* If the program has a procedure with the identifier `ULTIMATE.start`, Ultimate Automizer will consider only program executions that start in this procedure.
+* If the program has a procedure with the identifier `ULTIMATE.start`, Ultimate will only consider program executions that start in this procedure.
 * We extended Boogie by an `atomic` statement. This extension is yet (2018-12-03) tentative. <br />
 _Motivation_: We want to allow a programmer to specify that several statements are executed in one step. This is relevant for the following applications. 1. Concurrent programs: the active thread must not change while an atomic statement is executed. 2. Temporal logic: atomic propositions must not be evaluated while an atomic block is executed. 3. Fault localization: if the Boogie program was obtained from a C program we do not want to analyze if a single Boogie statement is responsible for a bug, instead we want to do this analysis for a sequence of Boogie statements that stem from the same C statement. <br />
 _Syntax_: `atomic { <stmt> }` where `<stmt>` is a statement (which can be a composition of statements) <br />
@@ -18,3 +18,5 @@ _Example_: See [atomic.bpl](https://github.com/ultimate-pa/ultimate/blob/dev/tru
   * translate the function `func` to an SMT function with the name `foo`.
 * If a function `func` has the attribute `{:overapproximation "bar"}` our model checkers will never output a counterexample that contains `func`. Instead our model checkers might say unknown and that an overapproximation of `bar` is the reason for saying unknown.
 * If a function `func` has the attribute `{:indices k_1 k_2 ... k_n}` where each `k_i` is an `IntegerLiteral` the RCFGBuilder will translate `func` to an SMT function that has the indices `k_1 k_2 ... k_n`.
+* If a function `func` has the attribute `{:smtdefined "<SMT term>"}`, the RCFGBuilder will replace all calls to that function with an inlining of `<SMT term>`. The user has to take care that the parameter and return types and the parameter names of the Boogie function definition match the sort of the term and the free variables of the term. If one of the types is a ``struct`` type, one can use the `:expand_struct` attribute. For an example, see [StructFunctionAttributesTest.bpl](https://github.com/ultimate-pa/ultimate/blob/dev/trunk/examples/BoogiePL/structexpander/StructFunctionAttributesTest.bpl).
+* 
