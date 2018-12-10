@@ -1,4 +1,6 @@
-Section 1: Getting familiar with SMT-LIB
+# Introduction to the Topic
+
+## Getting familiar with SMT-LIB
 
 Ex 1.1: Download and run an SMT solver, e.g., Z3
 https://github.com/Z3Prover/z3
@@ -15,7 +17,7 @@ Note that you will not get a response if your formulas become difficult.
 Formulas with quantifiers are typically difficult.
 
 
-Section 2: Getting familiar with the theory of arrays
+## Getting familiar with the theory of arrays
 
 Ex 2.1 Write a bunch of SMT scripts that use the theory of arrays. This means 
 the scripts should contain "select" or "store" function symbols.
