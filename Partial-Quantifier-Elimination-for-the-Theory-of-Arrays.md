@@ -51,3 +51,4 @@ Let f be the input from the preceding exercise and let f_r be your result.
 State a formula that is unsatisfiable iff your result f_r is equivalent to f.
 Try to check the results using the SMT solver. Note that the SMT solver may sometimes return _unknown_ because the formulas are too difficult.
 
+## Predicate Transformers
