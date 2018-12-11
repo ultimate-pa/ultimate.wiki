@@ -60,3 +60,7 @@ Literature
 * [Wikipedia:Predicate transformer semantics](https://en.wikipedia.org/wiki/Predicate_transformer_semantics)
 * [2017FSE - Dietsch,Heizmann,Musa,Nutz,Podelski - Craig vs. Newton in Software Model Checking](https://dl.acm.org/citation.cfm?id=3106307) sp is defined on p. 489 left, wp is defined on p. 490 right, in the figures you can find some examples
 * [Cheat sheet of program semantics](http://www.informatik.uni-freiburg.de/~heizmann/TODO) TODO
+
+Ex 4.1 Apply sp and wp iteratively to the following sequence of statements.
+For sp: start with the predicate `true` and apply sp from the beginning of the sequence to the end. For wp: start with the predicate `false` and apply wp from the end of the sequence to the beginning of the sequence.
+Try to elimination quantifiers in predicates.
