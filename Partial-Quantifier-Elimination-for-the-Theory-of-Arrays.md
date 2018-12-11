@@ -51,4 +51,12 @@ Let f be the input from the preceding exercise and let f_r be your result.
 State a formula that is unsatisfiable iff your result f_r is equivalent to f.
 Try to check the results using the SMT solver. Note that the SMT solver may sometimes return _unknown_ because the formulas are too difficult.
 
-## Predicate Transformers
+## 4. Predicate Transformers
+In this section we consider the main applications of quantifier elimination in Ultimate: the strongest post predicate transformer _sp_ (or sometimes written _post_) and the weakest precondition predicate transformer _wp_
+
+Ex 4.0 Get familiar with these predicate transformers.
+
+Literature
+* [Wikipedia:Predicate transformer semantics](https://en.wikipedia.org/wiki/Predicate_transformer_semantics)
+* [2017FSE - Dietsch,Heizmann,Musa,Nutz,Podelski - Craig vs. Newton in Software Model Checking](https://dl.acm.org/citation.cfm?id=3106307) sp is defined on p. 489 left, wp is defined on p. 490 right, in the figures you can find some examples
+* [Cheat sheet of program semantics](http://www.informatik.uni-freiburg.de/~heizmann/TODO) TODO
