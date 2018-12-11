@@ -1,7 +1,7 @@
 ## Partial Quantifier Elimination for the Theory of Arrays
 Contact: [Matthias](https://github.com/Heizmann)
 
-[[Link to project page|ArrayPqe]]
+[[Link to project page|Partial-Quantifier-Elimination-for-the-Theory-of-Arrays]]
 
 ## PredicateTrie-based Predicate Unifier 
 Contact: [Daniel](https://github.com/danieldietsch)
