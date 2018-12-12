@@ -69,6 +69,8 @@ Sequence 4.1A ` z:= 1; assume x>=7; x := x+1; assume y >= x; havoc x; assume (y 
 
 Sequence 4.1B ` a[z]:= 1; assume a[x]>=7; a[x] := a[x] + 1; assume a[y] >= a[x]; assume (a[y] < 8 || a[z] >= 5);`
 
+(`x`, `y`, `z` are integers, `a` is an array)
+
 ## 5. Formulas that define relations
 Internally Ultimate does not use program statements (like assignment, assume, havoc..) instead we translate all statements into relations that are represented by SMT formulas over primed and unprimed variables.
 
