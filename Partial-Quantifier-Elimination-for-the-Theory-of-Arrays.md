@@ -65,4 +65,4 @@ Ex 4.1 Apply sp and wp iteratively to the following sequence of statements.
 For sp: start with the predicate `true` and apply sp from the beginning of the sequence to the end. For wp: start with the predicate `false` and apply wp from the end of the sequence to the beginning of the sequence.
 Try to elimination quantifiers in predicates.
 
-TODO: add the sequence of statements
+` z:= 1; assume x>=7; x := x+1; assume y >= x; havoc x; assume (y < 8 || z >= 5);`
