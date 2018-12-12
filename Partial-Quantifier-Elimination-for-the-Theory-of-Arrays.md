@@ -86,4 +86,4 @@ Ex 5.2 Find a formula over primed and unprimed variables that does not represent
 
 Ex 5.3 Define _sp_ and _wp_ for relations/formulas. Note that there is one single definition for each predicate transformer, we do not have to distinguish between different kinds of statements.
 
-Ex 5.1 Translate some of the statements from Sequence 4.1B to formulas.
+Ex 5.4 Translate some of the statements from Sequence 4.1B to formulas.
