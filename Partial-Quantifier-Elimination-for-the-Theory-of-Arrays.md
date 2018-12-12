@@ -76,7 +76,7 @@ Internally Ultimate does not use program statements (like assignment, assume, ha
 
 Example: Assume a program has variables x, y, z, then `x := x + 1` would be translated into the formula `x'=x+1 /\ y'=y /\ z'=z`
 
-Ex 5.1 Translate some of the above statements to formulas.
+Ex 5.1 Translate some of the statements from Sequence 4.1A to formulas.
 
 Ex 5.2 We can use relations/formulas to represent sequences of statements. Let us assume that formula `φ1(x,x')` represents statement st1 and that formula `φ2(x,x')` represents statement st2.
 How can we combine both formulas in order to obtain a formula that represents the sequence st1;st2.
@@ -86,4 +86,4 @@ Ex 5.2 Find a formula over primed and unprimed variables that does not represent
 
 Ex 5.3 Define _sp_ and _wp_ for relations/formulas. Note that there is one single definition, we do not have to distinguish between different kinds of statements.
 
-Ex 5.4 
+Ex 5.1 Translate some of the statements from Sequence 4.1B to formulas.
