@@ -93,5 +93,5 @@ Ex 5.3 Define _sp_ and _wp_ for relations/formulas. Note that there is one singl
 Ex 5.4 Translate some of the statements from Sequence 4.1B to formulas.
 
 
-## Quantifier elimination for arrays
+## 6. Quantifier elimination for arrays
 How did you eliminate the quantifiers above if the quantified variable had an array type? Try to find some rule for elimination.
