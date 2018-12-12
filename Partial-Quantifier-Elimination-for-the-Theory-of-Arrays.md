@@ -61,13 +61,29 @@ Literature
 * [2017FSE - Dietsch,Heizmann,Musa,Nutz,Podelski - Craig vs. Newton in Software Model Checking](https://dl.acm.org/citation.cfm?id=3106307) sp is defined on p. 489 left, wp is defined on p. 490 right, in the figures you can find some examples
 * [Cheat sheet of program semantics](http://www.informatik.uni-freiburg.de/~heizmann/TODO) TODO
 
-Ex 4.1 Apply sp and wp iteratively to the following sequence of statements.
+Ex 4.1 Apply sp and wp iteratively to the each of the following sequences of statements.
 For sp: start with the predicate `true` and apply sp from the beginning of the sequence to the end. For wp: start with the predicate `false` and apply wp from the end of the sequence to the beginning of the sequence.
 Try to elimination quantifiers in predicates.
 
-` z:= 1; assume x>=7; x := x+1; assume y >= x; havoc x; assume (y < 8 || z >= 5);`
+Sequence 4.1A ` z:= 1; assume x>=7; x := x+1; assume y >= x; havoc x; assume (y < 8 || z >= 5);`
+
+Sequence 4.1B ` a[z]:= 1; assume a[x]>=7; a[x] := a[x] + 1; assume a[y] >= a[x]; assume (a[y] < 8 || a[z] >= 5);`
 
 ## 5. Formulas that define relations
-Internally Ultimate does not use program statements (like assignment, assume, havoc..) instead we translate all statements into relations that are represented by SMT formulas over primed and unprimed variables (TODO find literature - maybe could be understood without)
+Internally Ultimate does not use program statements (like assignment, assume, havoc..) instead we translate all statements into relations that are represented by SMT formulas over primed and unprimed variables.
+
+(TODO find literature - maybe could be understood without)
+
 Example: Assume a program has variables x, y, z, then `x := x + 1` would be translated into the formula `x'=x+1 /\ y'=y /\ z'=z`
-E.g., if a 
+
+Ex 5.1 Translate some of the above statements to formulas.
+
+Ex 5.2 We can use relations/formulas to represent sequences of statements. Let us assume that formula `φ1(x,x')` represents statement st1 and that formula `φ2(x,x')` represents statement st2.
+How can we combine both formulas in order to obtain a formula that represents the sequence st1;st2.
+(Hint: quantifier and substitution)
+
+Ex 5.2 Find a formula over primed and unprimed variables that does not represent any single statement but only a sequence of statements.
+
+Ex 5.3 Define _sp_ and _wp_ for relations/formulas. Note that there is one single definition, we do not have to distinguish between different kinds of statements.
+
+Ex 5.4 
