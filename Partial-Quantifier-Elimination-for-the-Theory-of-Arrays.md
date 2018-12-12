@@ -51,6 +51,8 @@ Let f be the input from the preceding exercise and let f_r be your result.
 State a formula that is unsatisfiable iff your result f_r is equivalent to f.
 Try to check the results using the SMT solver. Note that the SMT solver may sometimes return _unknown_ because the formulas are too difficult.
 
+Ex 3.3 How did you eliminate the quantifiers? Try to find some rule for elimination.
+
 ## 4. Predicate transformers
 In this section we consider the main applications of quantifier elimination in Ultimate: the strongest post predicate transformer _sp_ (or sometimes written _post_) and the weakest precondition predicate transformer _wp_
 
@@ -89,3 +91,7 @@ Ex 5.2 Find a formula over primed and unprimed variables that does not represent
 Ex 5.3 Define _sp_ and _wp_ for relations/formulas. Note that there is one single definition for each predicate transformer, we do not have to distinguish between different kinds of statements.
 
 Ex 5.4 Translate some of the statements from Sequence 4.1B to formulas.
+
+
+## Quantifier elimination for arrays
+How did you eliminate the quantifiers above if the quantified variable had an array type? Try to find some rule for elimination.
