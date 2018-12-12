@@ -34,7 +34,7 @@ Use a quantifier to define an array that represents the function a_2(x)=2*x.
 Define constant c and assert the formula a_1(c)=a_2(c). Is the SMT solver able 
 to find a satisfying assignment for c?
 
-## 3. Quantifier Elimination
+## 3. Quantifier elimination
 Quantifier elimination is the task of finding a quantifier-free formula that is logically equivalent to a given formula.
 
 Ex 3.1 Find quantifier-free formulas that are equivalent to the following formulas.
@@ -51,7 +51,7 @@ Let f be the input from the preceding exercise and let f_r be your result.
 State a formula that is unsatisfiable iff your result f_r is equivalent to f.
 Try to check the results using the SMT solver. Note that the SMT solver may sometimes return _unknown_ because the formulas are too difficult.
 
-## 4. Predicate Transformers
+## 4. Predicate transformers
 In this section we consider the main applications of quantifier elimination in Ultimate: the strongest post predicate transformer _sp_ (or sometimes written _post_) and the weakest precondition predicate transformer _wp_
 
 Ex 4.0 Get familiar with these predicate transformers.
