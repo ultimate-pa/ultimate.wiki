@@ -44,7 +44,7 @@ For simplicity let us interpret them over the [theory of reals](http://smtlib.cs
 3. `∃x. y <= x /\ x <= 42 /\ 3 <= x /\ x <= z`
 4. `∀x. y > x \/ x > 42 \/ 3 > x \/ x > z`
 5. `∃x. x >= y /\ x >= 42`
-6. `∀x. x > y /\ x > 42`
+6. `∀x. x < y /\ x < 42`
 
 Ex 3.2 Use an SMT solver to check if your results from the preceding exercise are correct.
 Let f be the input from the preceding exercise and let f_r be your result.
