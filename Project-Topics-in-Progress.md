@@ -1,3 +1,8 @@
+## From Pthreads to Petri Nets
+Contact: [Matthias](https://github.com/Heizmann)
+
+[[Link to project page|From-Pthreads-to-Petri-Nets]]
+
 ## Partial Quantifier Elimination for the Theory of Arrays
 Contact: [Matthias](https://github.com/Heizmann)
 
