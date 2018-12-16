@@ -94,4 +94,13 @@ Ex 5.4 Translate some of the statements from Sequence 4.1B to formulas.
 
 
 ## 6. Quantifier elimination for arrays
-How did you eliminate the quantifiers above if the quantified variable had an array type? Try to find some rule for elimination.
+Ex 6.1 How did you eliminate the quantifiers above if the quantified variable had an array type? Try to find some rule for elimination. (very difficult)
+
+Ex 6.2 Assume we have a formula of the form `∃a. φ(a)`, where `a` is an array.
+Let us assume furthermore that `a` occurs in `φ` only two times. On occurrence is in a subformula `(select a k1)` the other occurrence is in a subformula `(select a k2)`. Find a rule for eliminating the quantifier in this special case.
+(This will become our main elimination rule. All other rules will only be extensions of this rule.)
+
+## 7. Elimination of store terms
+Consider the formula `(= a1 (store a2 i v))`. Find a logically equivalent formula in which no store term occurs.
+Hint: use quantifiers and introduce a new variable.
+
