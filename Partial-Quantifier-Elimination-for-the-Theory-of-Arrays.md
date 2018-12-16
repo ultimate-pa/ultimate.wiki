@@ -127,7 +127,24 @@ Hint: not directly related to quantifirs
 Ex 7.4 Consider the formula `(= a1 (store a2 i v))`. Find a logically equivalent formula in which no store term occurs.
 Hint: use quantifiers and introduce a new variable.
 
-Ex 7.5 Consider the formula `φ(t)` where `t` is `(store a i v)`. Let us assume that `φ` does contain neither equalities of arrays nor store terms other than `t`. Find a formula that is equivalent to `φ` but does not contain store terms or array equalities.
+Ex 7.5 Consider the formula `φ(t)` where `t` is `(store a i v)`. Let us assume that `φ` does contain neither equalities of arrays nor store terms other than `t`. Find a formula that is equivalent to `φ` but neither contains store terms nor array equalities.
 
+## 8. Distributivity
+So far, we eliminated existential quantifiers only from conjunctions of atoms and we eliminated universal quantifiers only from disjunctions of atoms. In practice we will have to apply the elimination to arbitrary formulas.
+
+### Distributivity of ∃ and ∀ over `∧` and `∨`
+Ex 8.1 Which of the following equivalences are correct?
+1. `∃x. (φ1(x) ∨ φ2(x))  =  `(∃x. φ1(x)) ∨ (∃x. φ2(x))`
+2. `∃x. (φ1(x) ∧ φ2(x))  =  `(∃x. φ1(x)) ∧ (∃x. φ2(x))`
+3. `∀x. (φ1(x) ∨ φ2(x))  =  `(∀x. φ1(x)) ∨ (∀x. φ2(x))`
+4. `∀x. (φ1(x) ∧ φ2(x))  =  `(∀x. φ1(x)) ∧ (∀x. φ2(x))`
+
+Give a counterexample for each equivalence that is not correct.
+For each equivalence that is correct: state an example of a quantified formula where could only apply DER after using this equivalence.
+
+### De Morgan's Laws
+
+Ex 8.2 We cannot directly apply the DER elimination rule to the following formula. `∃x. (φ(x) ∧ (x=1 ∨ x=2))`
+Use De Morgan's Laws and apply DER afterwards.
 
 
