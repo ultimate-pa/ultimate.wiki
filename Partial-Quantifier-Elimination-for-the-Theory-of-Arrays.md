@@ -98,7 +98,8 @@ Ex 6.1 How did you eliminate the quantifiers above if the quantified variable ha
 
 Ex 6.2 Assume we have a formula of the form `∃a. φ(a)`, where `a` is an array.
 Let us assume furthermore that `a` occurs in `φ` only two times. On occurrence is in a subformula `(select a k1)` the other occurrence is in a subformula `(select a k2)`. Find a rule for eliminating the quantifier in this special case.
-(This will become our main elimination rule. All other rules will only be extensions of this rule.)
+
+(This will become our main elimination rule. All other rules will only be extensions of this rule and/or combinations with the preprocessing steps discussed in the following section.)
 
 ## 7. Elimination of array operations
 
