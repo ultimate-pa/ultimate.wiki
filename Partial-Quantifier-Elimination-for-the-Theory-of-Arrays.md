@@ -100,7 +100,33 @@ Ex 6.2 Assume we have a formula of the form `∃a. φ(a)`, where `a` is an array
 Let us assume furthermore that `a` occurs in `φ` only two times. On occurrence is in a subformula `(select a k1)` the other occurrence is in a subformula `(select a k2)`. Find a rule for eliminating the quantifier in this special case.
 (This will become our main elimination rule. All other rules will only be extensions of this rule.)
 
-## 7. Elimination of store terms
-Consider the formula `(= a1 (store a2 i v))`. Find a logically equivalent formula in which no store term occurs.
+## 7. Elimination of array operations
+
+### Elimination of array equalities and array disequalities.
+
+Ex 7.1 Consider the formula `(= a1 a2)`, where `a1` and `a2` are arrays whose indices are integers. Find a logically equivalent formula in which no equality of arrays occurs.
+
 Hint: use quantifiers and introduce a new variable.
+
+Ex 7.2 Consider the formula `(not (= a1 a2))`, where `a1` and `a2` are arrays whose indices are integers. Find a logically equivalent formula in which no equality of arrays occurs.
+
+### Elimination of select-over-store
+Ex 7.3 Consider the formula `φ(t)` where `t` is `(select (store a i1 v) i2)`. Find a formula that is equivalent to `φ(t)` but does not contain `t`.
+
+Hint: not directly related to quantifirs
+
+### Elimination of store-over-store
+Ex 7.3 Consider the formula `φ(t)` where `t` is `(store (store a i1 v1) i2 v2)`. Find a formula that is equivalent to `φ(t)` but does not contain `t`.
+
+Hint: not directly related to quantifirs
+
+
+### Elimination of store subformulas
+
+Ex 7.4 Consider the formula `(= a1 (store a2 i v))`. Find a logically equivalent formula in which no store term occurs.
+Hint: use quantifiers and introduce a new variable.
+
+Ex 7.5 Consider the formula `φ(t)` where `t` is `(store a i v)`. Let us assume that `φ` does contain neither equalities of arrays nor store terms other than `t`. Find a formula that is equivalent to `φ` but does not contain store terms or array equalities.
+
+
 
