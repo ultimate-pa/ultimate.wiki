@@ -16,9 +16,7 @@ Should list the content of the Bachelor-Thesis and how I'm going to write it.
 7. Boogie extension - fork, join Statement
 8. Petri Nets - Why we use petri nets. How we represent a program with petri nets.
 9. CFG - Translation from boogie to cfg. Describe how we use CFG's and how we define them. Shows the overapproximation of join edges. Explain why we need that overapproximation.
-Conclusions
-What's next?
-List of tables ?
-List of figures ?
-List of definitions ?
-References
+10. Conclusions
+11. Future work
+(12. List of tables/figures/definitions)
+13. References
