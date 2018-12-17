@@ -18,5 +18,5 @@ Should list the content of the Bachelor-Thesis and how I'm going to write it.
 9. CFG - Translation from boogie to cfg. Describe how we use CFG's and how we define them. Shows the overapproximation of join edges. Explain why we need that overapproximation.
 10. Conclusions
 11. Future work
-(12. List of tables/figures/definitions)
+12. (List of tables/figures/definitions - Optional)
 13. References
