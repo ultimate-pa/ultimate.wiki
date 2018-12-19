@@ -40,3 +40,19 @@ Exercises
 1. Write an SMT script that demonstrates that the formula `x * x <= 5 /\ x > 1` is satisfiable. The Sort of the variable `x` should be `Int`.
 2. What is a satisfiable assignment for `x`.
 3. Add another conjunct such that the formula becomes unsatisfiable.
+
+
+### Task ???: Formulas that define relations
+Internally Ultimate does not use program statements (like assignment, assume, havoc..) instead we translate all statements into relations that are represented by SMT formulas over primed and unprimed variables.
+
+(TODO find literature - maybe could be understood without)
+
+Example: Assume a program has variables x, y, z, then `x := x + 1` would be translated into the formula `x'=x+1 /\ y'=y /\ z'=z`
+
+* Translate some of the statements from Sequence below to formulas.
+* We can use relations/formulas to represent sequences of statements. Let us assume that formula `φ1(x,x')` represents statement st1 and that formula `φ2(x,x')` represents statement st2.
+How can we combine both formulas in order to obtain a formula that represents the sequence st1;st2.
+(Hint: quantifier and substitution)
+* Find a formula over primed and unprimed variables that does not represent any single statement but only a sequence of statements.
+
+` z:= 1; assume x>=7; x := x+1; assume y >= x; havoc x; assume (y < 8 || z >= 5);`
