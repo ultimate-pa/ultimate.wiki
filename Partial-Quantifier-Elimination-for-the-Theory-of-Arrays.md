@@ -142,9 +142,9 @@ Ex 8.1 Which of the following equivalences are correct?
 Give a counterexample for each equivalence that is not correct.
 For each equivalence that is correct: state an example of a quantified formula where could only apply DER after using this equivalence.
 
-### De Morgan's Laws
+### Distributivity of `∧` and `∨`
 
 Ex 8.2 We cannot directly apply the DER elimination rule to the following formula. `∃x. (φ(x) ∧ (x=1 ∨ x=2))`
-Use De Morgan's Laws and apply DER afterwards.
+Use distributivity of `∧` and `∨` and apply DER afterwards.
 
 
