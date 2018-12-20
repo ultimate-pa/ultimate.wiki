@@ -117,17 +117,17 @@ Ex 7.3 Consider the formula `φ(t)` where `t` is `(select (store a i1 v) i2)`. F
 Hint: not directly related to quantifirs
 
 ### Elimination of store-over-store
-Ex 7.3 Consider the formula `φ(t)` where `t` is `(store (store a i1 v1) i2 v2)`. Find a formula that is equivalent to `φ(t)` but does not contain `t`.
+Ex 7.4 Consider the formula `φ(t)` where `t` is `(store (store a i1 v1) i2 v2)`. Find a formula that is equivalent to `φ(t)` but does not contain `t`.
 
 Hint: not directly related to quantifirs
 
 
 ### Elimination of store subformulas
 
-Ex 7.4 Consider the formula `(= a1 (store a2 i v))`. Find a logically equivalent formula in which no store term occurs.
+Ex 7.5 Consider the formula `(= a1 (store a2 i v))`. Find a logically equivalent formula in which no store term occurs.
 Hint: use quantifiers and introduce a new variable.
 
-Ex 7.5 Consider the formula `φ(t)` where `t` is `(store a i v)`. Let us assume that `φ` does contain neither equalities of arrays nor store terms other than `t`. Find a formula that is equivalent to `φ` but neither contains store terms nor array equalities.
+Ex 7.6 Consider the formula `φ(t)` where `t` is `(store a i v)`. Let us assume that `φ` does contain neither equalities of arrays nor store terms other than `t`. Find a formula that is equivalent to `φ` but neither contains store terms nor array equalities.
 
 ## 8. Distributivity
 So far, we eliminated existential quantifiers only from conjunctions of atoms and we eliminated universal quantifiers only from disjunctions of atoms. In practice we will have to apply the elimination to arbitrary formulas.
