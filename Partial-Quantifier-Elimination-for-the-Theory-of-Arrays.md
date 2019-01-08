@@ -151,8 +151,10 @@ Use distributivity of `∧` and `∨` and apply DER afterwards.
 ## 99. Examples
 ### Argentina
 `∃a0. a0[7]=42 ∧ a0[k]=23 ∧ a=store(a0,2,1337)`
+
 where `a` and `a0` have sort `(Array Int Int)` and `k` has sort `Int`
 
 ### Finland
 `∃a0. a0[k]=42 ∧ a0[i]=23`
+
 where `k` and `i` have sort `Int` and `a0` has sort `(Array Int Int)`
