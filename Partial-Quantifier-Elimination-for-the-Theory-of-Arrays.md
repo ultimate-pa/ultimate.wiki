@@ -148,9 +148,9 @@ Ex 8.2 We cannot directly apply the DER elimination rule to the following formul
 Use distributivity of `∧` and `∨` and apply DER afterwards.
 
 
-### 99. Examples
-# Argentina
+## 99. Examples
+### Argentina
 `∃a0. a0[7]=42 ∧ a0[k]=23 ∧ a=store(a0,2,1337)`
 
-# Finland
+### Finland
 `∃a0. a0[k]=42 ∧ a0[i]=23`
