@@ -119,7 +119,7 @@ Hint: not directly related to quantifirs
 ### Elimination of store-over-store
 Ex 7.4 Consider the formula `φ(t)` where `t` is `(store (store a i1 v1) i2 v2)`. Find a formula that is equivalent to `φ(t)` but does not contain `t`.
 
-Hint: not directly related to quantifirs
+Hint: not directly related to quantifiers
 
 
 ### Elimination of store subformulas
@@ -127,7 +127,7 @@ Hint: not directly related to quantifirs
 Ex 7.5 Consider the formula `(= a1 (store a2 i v))`. Find a logically equivalent formula in which no store term occurs.
 Hint: use quantifiers and introduce a new variable.
 
-Sol 7.5 `∀ x. (x!=i ==>  a1[x]=a2[x]) /\ a1[i]=v)`
+Sol 7.5 `∀ x. (x≠i ⇒  a1[x]=a2[x]) ∧ a1[i]=v)`
 
 Ex 7.6 Consider the formula `φ(t)` where `t` is `(store a i v)`. Let us assume that `φ` does contain neither equalities of arrays nor store terms other than `t`. Find a formula that is equivalent to `φ` but neither contains store terms nor array equalities.
 
