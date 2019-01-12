@@ -127,7 +127,11 @@ Hint: not directly related to quantifiers
 Ex 7.5 Consider the formula `(= a1 (store a2 i v))`. Find a logically equivalent formula in which no store term occurs.
 Hint: use quantifiers and introduce a new variable.
 
-Sol 7.5 `∀ x. (x≠i ⇒  a1[x]=a2[x]) ∧ a1[i]=v)`
+Sol 7.5 `∀x. (x≠i ⇒  a1[x]=a2[x]) ∧ a1[i]=v)`
+Note that this transformation is simple but this transformation also introduces major problems.
+The variable x is universally quantified, but the resulting formula does not allow us to apply DER.
+In one of the next steps, we will eliminate the select terms and hence introduce a ∀∃ quantifier alternation.
+The quantified index itself is typically not amenable to the "index equality optimization" and the quantifier alternation will increase the costs for index comparisons. If we fail to eliminate the inner quantifier we will most likely also fail to eliminate the outer quantifier. If the inner formula contains more array variables that have to be eliminated, we will probably introduce more quantifier eliminations in further steps.
 
 Ex 7.6 Consider the formula `φ(t)` where `t` is `(store a i v)`. Let us assume that `φ` does contain neither equalities of arrays nor store terms other than `t`. Find a formula that is equivalent to `φ` but neither contains store terms nor array equalities.
 
