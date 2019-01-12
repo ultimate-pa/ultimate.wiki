@@ -127,6 +127,8 @@ Hint: not directly related to quantifirs
 Ex 7.5 Consider the formula `(= a1 (store a2 i v))`. Find a logically equivalent formula in which no store term occurs.
 Hint: use quantifiers and introduce a new variable.
 
+Sol 7.5 `∀ x. (x!=i ==>  a1[x]=a2[x]) /\ a1[i]=v)
+
 Ex 7.6 Consider the formula `φ(t)` where `t` is `(store a i v)`. Let us assume that `φ` does contain neither equalities of arrays nor store terms other than `t`. Find a formula that is equivalent to `φ` but neither contains store terms nor array equalities.
 
 ## 8. Distributivity
