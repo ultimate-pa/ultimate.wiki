@@ -164,3 +164,6 @@ where `a` and `a0` have sort `(Array Int Int)` and `k` has sort `Int`
 `∃a0. a0[k]=42 ∧ a0[i]=23`
 
 where `k` and `i` have sort `Int` and `a0` has sort `(Array Int Int)`
+
+### Yemen
+`∃â. a1=store(â,k,v) ∧ a2=store(â,k,v) ∧ a1≠a2`
