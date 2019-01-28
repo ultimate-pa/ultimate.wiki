@@ -169,4 +169,4 @@ where `k` and `i` have sort `Int` and `a0` has sort `(Array Int Int)`
 `∃â. a1=store(â,k,v) ∧ a2=store(â,k,v) ∧ a1≠a2`
 
 ### Saudi Arabia
-`∃â. a1=store(â,k,v) ∧ a2=store(â,i,v) ∧ i=k ∧ a1≠a2`
+`∃â. a1=store(â,k,v) ∧ a2=store(â,i,v) ∧ a1≠a2`
