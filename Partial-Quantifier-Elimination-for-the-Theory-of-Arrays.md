@@ -153,6 +153,8 @@ For each equivalence that is correct: state an example of a quantified formula w
 Ex 8.2 We cannot directly apply the DER elimination rule to the following formula. `∃x. (φ(x) ∧ (x=1 ∨ x=2))`
 Use distributivity of `∧` and `∨` and apply DER afterwards.
 
+## 98. Literature
+[2015 - Komuravelli,Bjorner,Gurfinkel,McMillan - Compositional Verification of Procedural Programs using Horn Clauses over Integers and Arrays](https://arxiv.org/abs/1508.01288)
 
 ## 99. Examples
 ### Argentina
