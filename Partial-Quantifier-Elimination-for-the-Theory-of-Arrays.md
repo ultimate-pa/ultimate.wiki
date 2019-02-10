@@ -186,8 +186,12 @@ where `k` and `i` have sort `Int` and `a0` has sort `(Array Int Int)`
 ### Yemen
 `∃â. a1=store(â,k,v) ∧ a2=store(â,k,v) ∧ a1≠a2`
 
+where `a1` and `a2` have sort `(Array Int Int)` and `k` has sort `Int`
+
 ### Saudi Arabia
 `∃â. a1=store(â,k,v) ∧ a2=store(â,i,v) ∧ a1≠a2`
 
 ### Congo
 `∃â. (and (= (select (select â 5) 7) 10) (= a (store â 7 (store (select â 7) 8 23))))`
+
+where `a` and the existentially quantified `â` both have sort `(Array Int (Array Int Int))`
