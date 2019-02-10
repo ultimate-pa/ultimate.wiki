@@ -153,6 +153,22 @@ For each equivalence that is correct: state an example of a quantified formula w
 Ex 8.2 We cannot directly apply the DER elimination rule to the following formula. `∃x. (φ(x) ∧ (x=1 ∨ x=2))`
 Use distributivity of `∧` and `∨` and apply DER afterwards.
 
+## 9. Multi-dimensional Arrays
+In Ultimate, we often have to deal with multi-dimensional arrays because we model the memory that can be accessed by a computer program as a 2-dimensional array.
+
+SMT-LIB does not support multi-dimensional arrays directly, however multi-dimensional arrays can be represented by nested arrays via [currying](https://en.wikipedia.org/wiki/Currying).
+E.g., an 2-dimensional array whose indices both have type int are represented by an array whose sort is `(Array Int (Array Int Int))`.
+
+An example of a read operation from a 2-dimensional array is: `(select (select a) 7) 10)`
+
+An example of a write operation to a 2-dimensional array is: `(store a (store (select a) 8 23)))`
+
+Difficulties for quantifier elimination:
+While applying the rule for eliminating all select terms, we introduce quantified variables whose sort is the same sort as the range sort of the array. Hence, while eliminating one array that has dimension _n+1_ we typically introduce many quantified arrays of dimension _n_ that also have to be eliminated.
+
+Ex 9.1 Eliminate
+
+
 ## 98. Literature
 [2015 - Komuravelli,Bjorner,Gurfinkel,McMillan - Compositional Verification of Procedural Programs using Horn Clauses over Integers and Arrays](https://arxiv.org/abs/1508.01288)
 
@@ -172,3 +188,6 @@ where `k` and `i` have sort `Int` and `a0` has sort `(Array Int Int)`
 
 ### Saudi Arabia
 `∃â. a1=store(â,k,v) ∧ a2=store(â,i,v) ∧ a1≠a2`
+
+### Congo
+`∃â. (and (= (select (select â 5) 7) 10) (= a (store â 7 (store (select â 7) 8 23))))`
