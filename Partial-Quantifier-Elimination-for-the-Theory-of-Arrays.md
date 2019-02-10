@@ -166,7 +166,7 @@ An example of a write operation to a 2-dimensional array is: `(store a (store (s
 Difficulties for quantifier elimination:
 While applying the rule for eliminating all select terms, we introduce quantified variables whose sort is the same sort as the range sort of the array. Hence, while eliminating one array that has dimension _n+1_ we typically introduce many quantified arrays of dimension _n_ that also have to be eliminated.
 
-Ex 9.1 Apply your elimination procedure to the example Congo below.
+Ex 9.1 Apply your elimination procedure to the example Congo which is listed below.
 
 
 ## 98. Literature
