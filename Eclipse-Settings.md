@@ -18,7 +18,7 @@ Below are our configuration suggestions.
 
 ## SonarLint
 ### Server configuration
-* Go to `Window` -> `Show View` -> _Other..._, type _SonarLint Bindings_, and select it.
+* Go to `Window` -> `Show View` -> `Other...`, type `SonarLint Bindings`, and select it.
 * Find the new _SonarLint Bindings_ view in your workspace and select _Connect to a SonarQube server..._ (only displayed when you did not already connect to some server).
 * Select _SonarQube_.
 * Use the following URL: `https://monteverdi.informatik.uni-freiburg.de/sonar`.
