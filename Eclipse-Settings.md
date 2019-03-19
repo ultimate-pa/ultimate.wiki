@@ -17,6 +17,8 @@ In most cases, the reports should still be valid.
 Below are our configuration suggestions.
 
 ## SonarLint
+Instructions for SonarLint for Eclipse 4.1, March 2019. 
+
 ### Server configuration
 * Go to `Window` -> `Show View` -> `Other...`, type `SonarLint Bindings`, and select it.
 * Find the new _SonarLint Bindings_ view in your workspace and select `Connect to a SonarQube server...` (only displayed when you did not already connect to some server. Alternatively you can right click inside the _SonarLint Bindings_ view and select `New Server connection...`).
@@ -40,13 +42,17 @@ Old configuration:
 -->
 
 ### Project binding configuration
-* Mark the projects you want to work with.
+* In the Project Explorer view or Package Explorer view, mark the projects you want to work with.
   If you want to work with all projects, mark them as follows.
   * Mark all projects in your Ultimate workspace.
   * Unmark all projects that already have Sonar bindings.
   * Unmark non-Java projects like Servers, `BA_*`, `Web*`.
   * Unmark all test projects (end in `Test`).
-* Right-click on the marked projects and select `SonarLint` -> _Bind to a SonarQube project..._.
+* Right-click on the marked projects and select `SonarLint` -> `Bind to SonarQube or SonarCloud...`.
+  * Keep the pre-selected server `monteverdi.informatik.uni-freiburg.de` and click `Next >`
+  * Enter `de.uni_freiburg.informatik.ultimate:mavenparent` and click `Finish`.
+
+<!-- INSTRUCTIONS FOR OLD PLUG-IN:
   * The following dialog presents you with the local name of your projects in the left-hand column, and the remote name in the right-hand column.
   * First, click _Refresh project list_ in the dialog.
   * Check for each project that the right-hand column contains the correct identifier. 
@@ -55,6 +61,7 @@ Old configuration:
   * After you are finished, click _Finish_.
 
 _2018-05-22: There might be problems see [#347](https://github.com/ultimate-pa/ultimate/issues/347) for a workaround._
+-->
 
 ### Other settings
 You may want to deactivate sending anonymous data: `Window` -> `Preferences` -> `SonarLint` -> `Miscellaneous` -> _Share anonymous SonarLint statistics_
