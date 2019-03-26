@@ -8,7 +8,7 @@ Note that for Libaries, there is usually no ``plugin.xml``, no  ``*PluginName.ja
  * Rename ``*PreferenceInitializer.java`` and ``*Plugin.java`` s.t. they match the new plugin name.
  * Rename the package name s.t. it matches your new plugin name.
  * Rename every string reference to the old plugin in the remaining files:
-   * `BundleName` (``MANIFEST.MF``), `Activator.PLUGIN_NAME` (``Activator.java``), and `groupId` (``pom.xml``) must be the same string and represent a human-readable name of your plugin. 
+   * `BundleName` (``MANIFEST.MF``) and `Activator.PLUGIN_NAME` (``Activator.java``) must be the same string and represent a human-readable name of your plugin. 
    * `Bundle-SymbolicName` (``MANIFEST.MF``), `Activator.PLUGIN_ID` (``Activator.java``), and `artifactId` (``pom.xml``) must be the same string which should the base package of your plugin (i.e., the name of the package containing ``NewPluginName.java``).
    * ``NewPluginName.java``'s methods `getPluginName()` and `getPluginID()` should point to `Activator.PLUGIN_NAME` and `Activator.PLUGIN_ID`.
   * The `plugin.xml` registers you new plugin as Ultimate plugin. It binds ``PluginName.java`` to the matching extension point (``IOutput``, ``IGenerator``, etc.). Ensure that the correct extension point references the correct class, e.g.:
