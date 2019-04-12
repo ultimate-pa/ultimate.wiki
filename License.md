@@ -7,7 +7,7 @@ We use several libraries that are compatible with LGPLv3 and list them in the fo
 | --- | --- | --- | --- |
 | Eclipse / OSGI | EPL | [**Not** compatible with GPL](https://www.gnu.org/licenses/license-list.html#EPL), but we only link and can add an exception clause. | Used |
 | [log4j](http://logging.apache.org/log4j/) | Apache 2.0 (included in jar-file) | [Compatible to LGPLv3](https://www.gnu.org/licenses/license-list.html#apache2) | Used | 
-| [Modified JavaCup](https://github.com/ultimate-pa/javacup) | ? [(Original)](http://www.cs.princeton.edu/~appel/modern/java/CUP/#LICENSE) | ? | Used |
+| [Modified JavaCup](https://github.com/ultimate-pa/javacup) | Standard ML of New Jersey [(Original)](http://www2.cs.tum.edu/projects/cup/licence.php) | Compatible to GPL | Used |
 | [JUNG](http://jung.sourceforge.net) | [Modified BSD License](http://jung.sourceforge.net/faq.html#license) | [Compatible to LGPLv3](https://www.gnu.org/licenses/license-list.html#ModifiedBSD) | Used |
 | [Apache Batik](http://xmlgraphics.apache.org/batik/) | Apache 2.0 (included in all jar-files) | [Compatible to LGPLv3](https://www.gnu.org/licenses/license-list.html#apache2) | Used | 
 | [Apache Commons Collections](http://commons.apache.org/collections/) | Apache 2.0 (included in all jar-files) | [Compatible to LGPLv3](https://www.gnu.org/licenses/license-list.html#apache2) | Used | 
