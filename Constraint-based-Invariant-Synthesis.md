@@ -1,6 +1,6 @@
 # Introduction to the Topic
 
-## 1. Getting familiar with SMT-LIB
+## 1. Get familiar with SMT-LIB
 [SMT-LIB](http://smtlib.org/) is a standard that defines how to work with [SMT formulas](https://en.wikipedia.org/wiki/Satisfiability_modulo_theories) on a computer.
 
 Ex 1.1: Download and run an SMT solver, e.g., Z3
@@ -16,3 +16,20 @@ Use some formulas from you logics lecture. Use the get-model or the get-value
 command to get a satisfying assignment.
 Note that you will not get a response if your formulas become difficult. 
 Formulas with quantifiers are typically difficult.
+
+### Get familiar with Boogie
+Boogie is a language that is like programming languages suitable for writing down algorithms in a machine readable from. However, Boogie is typically not used by programmers to write code. It is typically used to model computer programs written in other programming languages.
+
+* Boogie specification [This is Boogie 2](http://research.microsoft.com/en-us/um/people/leino/papers/krml178.pdf)
+* Microsoft's tool for Boogie verification[Boogie @ rise4fun](http://rise4fun.com/Boogie)
+* A Boogie interpreter [Boogaloo](http://comcom.csail.mit.edu/comcom/#Boogaloo)
+* [Verification of safety properties in Ultimate](https://ultimate.informatik.uni-freiburg.de/automizer/)
+* [Termination analysis in Ultimate](https://ultimate.informatik.uni-freiburg.de/büchi_automizer/) (link currently not working, problem with umlauts)
+* [Synthesis of ranking functions and nontermination arguments in Ultimate](https://ultimate.informatik.uni-freiburg.de/lasso_ranker/)
+
+
+Ex 1. Write some (small) Boogie program that is correct.
+Ex 2. Write some (small) Boogie program that not correct.
+Ex 3. Write some (small) Boogie program where Ultimate is unable to decide correctness.
+Ex 4. Write some (small) Boogie program that is nonterminating.
+Ex 5. Write some (small) Boogie program that is terminating.
