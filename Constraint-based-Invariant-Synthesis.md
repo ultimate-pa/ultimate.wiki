@@ -1,6 +1,6 @@
 # Introduction to the Topic
 
-## 1. Get familiar with SMT-LIB
+## 1. SMT-LIB
 [SMT-LIB](http://smtlib.org/) is a standard that defines how to work with [SMT formulas](https://en.wikipedia.org/wiki/Satisfiability_modulo_theories) on a computer.
 
 Ex 1.1: Download and run an SMT solver, e.g., Z3
@@ -17,7 +17,7 @@ command to get a satisfying assignment.
 Note that you will not get a response if your formulas become difficult. 
 Formulas with quantifiers are typically difficult.
 
-### Get familiar with Boogie
+## 2. Boogie
 Boogie is a language that is like programming languages suitable for writing down algorithms in a machine readable from. However, Boogie is typically not used by programmers to write code. It is typically used to model computer programs written in other programming languages.
 
 * Boogie specification [This is Boogie 2](http://research.microsoft.com/en-us/um/people/leino/papers/krml178.pdf)
