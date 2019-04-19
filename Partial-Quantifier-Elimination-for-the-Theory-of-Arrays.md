@@ -5,7 +5,7 @@
 Ex 1.1: Download and run an SMT solver, e.g., Z3
 https://github.com/Z3Prover/z3
 
-In principle you could also use the web interface of Z3, but I presume it is 
+In principle you could also use the [Webinterface of the Z3 SMT solver](https://rise4fun.com/Z3), but I presume it is 
 more convenient to have something that runs on your machine.
 
 Ex 1.2 Write a bunch of SMT scripts that contain the check-sat command.
