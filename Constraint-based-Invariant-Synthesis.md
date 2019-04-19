@@ -27,7 +27,7 @@ Boogie is a language that is like programming languages suitable for writing dow
 * [Termination analysis in Ultimate](https://ultimate.informatik.uni-freiburg.de/büchi_automizer/) (link currently not working, problem with umlauts)
 * [Synthesis of ranking functions and nontermination arguments in Ultimate](https://ultimate.informatik.uni-freiburg.de/lasso_ranker/)
 
-
+Exercises
 * Ex 2.1 Write some (small) Boogie program that is correct.
 * Ex 2.2 Write some (small) Boogie program that not correct.
 * Ex 2.3 Write some (small) Boogie program where Ultimate is unable to decide correctness.
