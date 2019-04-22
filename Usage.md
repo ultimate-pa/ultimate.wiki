@@ -16,6 +16,7 @@ Note that for most purposes, you also need binaries of CVC4, Mathsat and Z3 in y
  * Java JDK (1.8) - note: Java JRE is not sufficient
  * [Maven (>3.0)](http://maven.apache.org/download.cgi)
  * A bash shell (Windows 10 provides one with WSL/LXSS, but you can also use Cygwin)
+ * zip (for creation of zip archives to work, not necessary for build itself)
 
 ### Build
 * Checkout Ultimate to ``ultimate/``
