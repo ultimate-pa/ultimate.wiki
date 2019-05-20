@@ -1,0 +1,3 @@
+SMTInterpol and Ultimate are tightly integrated, but the repositories are kept separate. Ultimate periodically merges SMTInterpol's master branch into the Ultimate repository together with the local changes we maintain. 
+
+This process is described in a [[README|https://github.com/ultimate-pa/ultimate/blob/dev/trunk/source/SMTInterpol/README.txt]] file and incorporated in a [[small script|https://github.com/ultimate-pa/ultimate/blob/dev/releaseScripts/default/update-smtinterpol.sh]]. The script is currently rather specific to some machine, you may have to edit various variables. 
