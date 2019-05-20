@@ -5,10 +5,12 @@ This section contains instructions for Ultimate developers.
  * [[Eclipse-Settings|Eclipse Settings]]
  * [[License]]
  * [[List of contributors|ListOfContributors]]
+### How-To
  * [[How-to add new developers|AddDeveloper]]
  * [[How-to add a new automata operation|AddAutomataOperation]]
  * [[How-to add a new plugin|Creating-a-new-plugin]]
  * [[How-to quickly test the web interface|TestWebInterface]]
+ * [[How-to update SMTInterpol|UpdateSmtInterpol]]
 
 ### Ultimate Build System
  * [[Overview|Build/Overview]]
