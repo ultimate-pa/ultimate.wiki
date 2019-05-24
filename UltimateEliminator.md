@@ -54,7 +54,7 @@ F and F' are not equivalent, therefor if check-sat returns "sat" we have to retu
 # Improvements for linear integer arithmetic (LIA)
 * Throughout this section a,b,c are non-zero constants, d is some constant and x,y,z are variables.
 * The term `a*x=b*y+c*z+d` can be represented by the AffineRelation class.
-* For simplicity we will use `/` for integer division and `%` for integer modulo, although the SMT-LIB notation is `div` and `mod` and in SMT-LIB `/` is the division for reals.
+* In order to simplify our notation we will sometimes use `/` for integer division and `%` for integer modulo, although the SMT-LIB notation is `div` and `mod` and in SMT-LIB `/` is the division for reals.
 
 ## Ideas that are already implemented
 
