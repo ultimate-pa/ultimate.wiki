@@ -49,3 +49,29 @@ F and F' are not equivalent, therefor if check-sat returns "sat" we have to retu
 ## Optimizations:
 * Try SMT-Solver before quantifier elimination.
 * assert all quantifier free formulas first.
+
+
+# Improvements for linear integer arithmetic (LIA)
+* Throughout this section a,b,c are non-zero constants, d is some constant and x,y,z are variables.
+* The term `a*x=b*y+c*z+d` can be represented by the AffineRelation class.
+* For simplicity we will use `/` for integer division and `%` for integer modulo, although the SMT-LIB notation is `div` and `mod` and in SMT-LIB `/` is the division for reals.
+
+## Ideas that are already implemented
+
+* If our terms have sort Real then `a*x=b*y+c*z+d` is equivalent to `x=(b/a)*y+(c/a)*z+(d/a)`.
+
+* If our terms have sort Int then `a*x=b*y+c*z+d` is in gerneral not equivalent to `x=(b/a)*y+(c/a)*z+(d/a)`.
+(make yourself an example?)
+
+* If our terms have sort Int then `a*x=b*y+c*z+d` is equivalent to `x=(b/a)*y+(c/a)*z+(d/a)` if b,c,d are divisible by  a (i.e., `b mod a = 0`, `c mod a = 0` and `d mod a = 0`.
+
+* For terms t1,t2, the formula `∃x. t1<=x /\ x<=t2` is equivalent to t1<=t2. A general version of this is called transitive inequality resolution TIR and implemented in the class XnfTir.
+(The general version supports several conjuncts, strict inequalities, disequalities and there is a dual version for universal quantification.)
+
+## Ideas that are not yet implemented
+
+* If our terms have sort Int then `a*x=b*y+c*z+d` is equivalent to `x=(b/a)*y+(c/a)*z+(d/a) /\ (b*y+c*z+d) mod a = 0`.
+
+
+
+
