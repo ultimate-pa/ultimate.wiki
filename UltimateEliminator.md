@@ -60,6 +60,8 @@ F and F' are not equivalent, therefor if check-sat returns "sat" we have to retu
 
 * If our terms have sort Real then `a*x=b*y+c*z+d` is equivalent to `x=(b/a)*y+(c/a)*z+(d/a)`.
 
+* The same holds for versions of this relation where the relation symbol is not `=` but `<`, `<=`, `>`, `=>`, or `!=`.
+
 * If our terms have sort Int then `a*x=b*y+c*z+d` is in gerneral not equivalent to `x=(b/a)*y+(c/a)*z+(d/a)`.
 (make yourself an example?)
 
@@ -70,7 +72,10 @@ F and F' are not equivalent, therefor if check-sat returns "sat" we have to retu
 
 ## Ideas that are not yet implemented
 
-* If our terms have sort Int then `a*x=b*y+c*z+d` is equivalent to `x=(b/a)*y+(c/a)*z+(d/a) /\ (b*y+c*z+d) mod a = 0`.
+* If our terms have sort Int then `a*x=b*y+c*z+d` is equivalent to `x=(b*y+c*z+d) div a /\ (b*y+c*z+d) mod a = 0`.
+* If our terms have sort Int then `a*x>=b*y+c*z+d` is equivalent to `x>=(b*y+c*z+d) div a` (without any additional modulo constraint!).
+* The same holds the strict equality relation `>`.
+* If our terms have sort Int then `a*x<=b*y+c*z+d` is equivalent to `x<=(b*y+c*z+d) div a /\ (b*y+c*z+d) mod a = 0   /\  x<=((b*y+c*z+d) div a) - 1`
 
 
 
