@@ -74,9 +74,9 @@ F and F' are not equivalent, therefor if check-sat returns "sat" we have to retu
 
 * If our terms have sort Int then `a*x=b*y+c*z+d` is equivalent to `x=(b*y+c*z+d) div a /\ (b*y+c*z+d) mod a = 0`.
 * If our terms have sort Int then `a*x<=b*y+c*z+d` is equivalent to `x>=(b*y+c*z+d) div a` (without any additional modulo constraint!).
-* The same holds the strict equality relation `<`.
+* The same holds the strict inequality relation `<`.
 * If our terms have sort Int then `a*x<=b*y+c*z+d` is equivalent to `x>=(b*y+c*z+d) div a /\ (b*y+c*z+d) mod a = 0   \/  x>=((b*y+c*z+d) div a) + 1`
-
+* The same holds the strict inequality relation `>`.
 
 
 
