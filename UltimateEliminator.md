@@ -56,27 +56,27 @@ F and F' are not equivalent, therefor if check-sat returns "sat" we have to retu
 * The term `a*x=b*y+c*z+d` can be represented by the AffineRelation class.
 * In order to simplify our notation we will sometimes use `/` for integer division and `%` for integer modulo, although the SMT-LIB notation is `div` and `mod` and in SMT-LIB `/` is the division for reals.
 
-## Ideas that are already implemented
+## 1. Ideas that are already implemented
 
-* If our terms have sort Real then `a*x=b*y+c*z+d` is equivalent to `x=(b/a)*y+(c/a)*z+(d/a)`.
+1. If our terms have sort Real then `a*x=b*y+c*z+d` is equivalent to `x=(b/a)*y+(c/a)*z+(d/a)`.
 
-* The same holds for versions of this relation where the relation symbol is not `=` but `<`, `<=`, `>`, `=>`, or `!=`.
+2. The same holds for versions of this relation where the relation symbol is not `=` but `<`, `<=`, `>`, `=>`, or `!=`.
 
-* If our terms have sort Int then `a*x=b*y+c*z+d` is in gerneral not equivalent to `x=(b/a)*y+(c/a)*z+(d/a)`.
+3. If our terms have sort Int then `a*x=b*y+c*z+d` is in gerneral not equivalent to `x=(b/a)*y+(c/a)*z+(d/a)`.
 (make yourself an example?)
 
-* If our terms have sort Int then `a*x=b*y+c*z+d` is equivalent to `x=(b/a)*y+(c/a)*z+(d/a)` if b,c,d are divisible by  a (i.e., `b mod a = 0`, `c mod a = 0` and `d mod a = 0`.
+4. If our terms have sort Int then `a*x=b*y+c*z+d` is equivalent to `x=(b/a)*y+(c/a)*z+(d/a)` if b,c,d are divisible by  a (i.e., `b mod a = 0`, `c mod a = 0` and `d mod a = 0`.
 
-* For terms t1,t2, the formula `∃x. t1<=x /\ x<=t2` is equivalent to t1<=t2. A general version of this is called transitive inequality resolution TIR and implemented in the class XnfTir.
+5. For terms t1,t2, the formula `∃x. t1<=x /\ x<=t2` is equivalent to t1<=t2. A general version of this is called transitive inequality resolution TIR and implemented in the class XnfTir.
 (The general version supports several conjuncts, strict inequalities, disequalities and there is a dual version for universal quantification.)
 
-## Ideas that are not yet implemented
+## 2. Ideas that are not yet implemented
 
-* If our terms have sort Int then `a*x=b*y+c*z+d` is equivalent to `x=(b*y+c*z+d) div a /\ (b*y+c*z+d) mod a = 0`.
-* If our terms have sort Int then `a*x<=b*y+c*z+d` is equivalent to `x>=(b*y+c*z+d) div a` (without any additional modulo constraint!).
-* The same holds the strict inequality relation `<`.
-* If our terms have sort Int then `a*x<=b*y+c*z+d` is equivalent to `x>=(b*y+c*z+d) div a /\ (b*y+c*z+d) mod a = 0   \/  x>=((b*y+c*z+d) div a) + 1`
-* The same holds the strict inequality relation `>`.
+1. If our terms have sort Int then `a*x=b*y+c*z+d` is equivalent to `x=(b*y+c*z+d) div a /\ (b*y+c*z+d) mod a = 0`.
+2. If our terms have sort Int then `a*x<=b*y+c*z+d` is equivalent to `x>=(b*y+c*z+d) div a` (without any additional modulo constraint!).
+3. The same holds the strict inequality relation `<`.
+4. If our terms have sort Int then `a*x<=b*y+c*z+d` is equivalent to `x>=(b*y+c*z+d) div a /\ (b*y+c*z+d) mod a = 0   \/  x>=((b*y+c*z+d) div a) + 1`
+5. The same holds the strict inequality relation `>`.
 
 
 
