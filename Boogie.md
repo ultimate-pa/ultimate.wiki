@@ -10,6 +10,8 @@ _Syntax_: `atomic { <stmt> }` where `<stmt>` is a statement (which can be a comp
 _Semantics_: (yet to be defined in the terminology of Boogie) The atomic statement may only contain code that does not allow infinite executions (no loops) The code inside an atomic statement is executed in one step. <br />
 _Limitations of our implementation_: The code that occurs inside an atomic statement must not contain branches. Currently, only the following is allowed: Assume statements, Assignment statements, Havoc statements, Gotos whose target is a single label and this label is the successor of the Goto, and Calls to procedures that neither have an implementation nor a non-free requires clause. <br />
 _Example_: See [atomic.bpl](https://github.com/ultimate-pa/ultimate/blob/dev/trunk/examples/concurrent/concurrentBoogie/atomic.bpl)
+* Each quantifier introduces its own scope. In Section 4.4 the Boogie specification says: > _The bound variables among the IdsType ’s must be distinct and must be different from local variables, parameters, and other bound variables in scope (but they may have the same names as constants and global variables)._
+We omit this restriction and assume that each quantifier starts a new scope in which variables that have the same name as quantified variables are shadowed.
 
 ## Attribute-defined directives
 If a function `func` has the attribute `{:inline true}` the BoogiePreprocessor will inline this function (in case the function has a body).
