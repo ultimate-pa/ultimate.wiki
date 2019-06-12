@@ -1,3 +1,9 @@
+## Large Block Encoding for Concurrent Programs
+Contact: [Matthias](https://github.com/Heizmann)
+
+[[Link to project page|Large-Block-Encoding-for-Concurrent-Programs]]
+
+
 ## Constraint-based Invariant Synthesis
 Contact: [Matthias](https://github.com/Heizmann)
 
