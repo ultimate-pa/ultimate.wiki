@@ -1,5 +1,16 @@
 # Large Block Encoding for Concurrent Programs
 
+## Tasks
+### 11. Use the developer GUI to analyze a program.
+Examples in `trunk/examples/concurrent/`
+Toolchain `trunk/examples/toolchains/PetriAutomizerBplInline.xml` or `trunk/examples/toolchains/PetriAutomizerCInline.xml`
+### 12. Write example programs
+Write two new concurrent program (one safe/one unsafe) that are related to your thesis. 
+### 13. Get familiar with AutomataScript and Petri nets
+https://ultimate.informatik.uni-freiburg.de/?ui=int&tool=automata_library&task=automataScript&sample=151597609
+Write two Peti nets that are related to your thesis. Demonstate somehow that large block encoding is speeding up automata operations
+
+## Literature
 ### Petri nets
 [Petri nets on Wikipedia](https://en.wikipedia.org/wiki/Petri_net)
 
