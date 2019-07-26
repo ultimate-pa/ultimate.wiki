@@ -9,6 +9,8 @@ Write two new concurrent program (one safe/one unsafe) that are related to your 
 ### 13. Get familiar with AutomataScript and Petri nets
 https://ultimate.informatik.uni-freiburg.de/?ui=int&tool=automata_library&task=automataScript&sample=151597609
 Write two Peti nets that are related to your thesis. Demonstate somehow that large block encoding is speeding up automata operations
+### 14. Get the pthread benchmarks from the SV-COMP https://sv-comp.sosy-lab.org/2019/
+and verify one of these.
 
 ## Literature
 ### Petri nets
