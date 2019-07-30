@@ -14,6 +14,19 @@ Write two Petri nets that are related to your thesis. Demonstate somehow that la
 Get the pthread benchmarks from the SV-COMP https://sv-comp.sosy-lab.org/2019/
 and verify one of these.
 
+### 21. Inputs and Outputs of the algorithm
+What are the inputs and outputs of the algorithm?
+Are the several outputs?
+
+### 22. Subroutines that the algorithm uses
+What are subroutines provided by Ultimate are required?
+Ultimate provides e.g., 
+* computation of sp and wp (for each the input is a predicate and a code block, the output is a predicate)
+* equivalence check for predicates
+* transformation from CFG to Petri net
+* computation of finite prefix of the unfolding of a 1-safe Petri net
+* after the preceding computation: the relations inCausalRelation, inCoRelation, inConflict
+
 ## Literature
 ### Petri nets
 [Petri nets on Wikipedia](https://en.wikipedia.org/wiki/Petri_net)
