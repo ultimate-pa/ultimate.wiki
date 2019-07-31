@@ -37,7 +37,7 @@ Most importantly, the Sequence rule, but also the Choice rule and optionally For
 The side conditions for the rules as defined on the semantic relations can be checked automatically. However, the general case is expensive (we need to check a logical formula). What are cheaper criteria that imply the side conditions?
 * Restrictions on modified and used variables
 * Possibly restrictions on types of statements: `assume`, `havoc`, assignment?
-* If mover information about `t1` and `t2` is known and we fuse them to `t1t2`, what mover properties does the fused transition `t1t2` have?
+* If mover information about `t1` and `t2` is known and we fuse them (with the Sequence rule) to `t1t2`, what mover properties does the fused transition `t1t2` have? What if we fuse them with the Choice rule, to `t1 || t2`?
 
 ### 33. Pseudocode version of the Algorithm
 The algorithm will probably consist of repeated application of the rules. However, there are some details to work out:
