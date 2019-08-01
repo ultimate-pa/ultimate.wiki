@@ -31,13 +31,15 @@ Ultimate provides e.g.,
 Most importantly, the Sequence rule, but also the Choice rule and optionally Fork/Join rules:
 * How does it transform the Petri net?
 * In which situations might it be applicable? Which arcs between involved places and transitions must exist, may exist, or may not exist? For the restrictions (some arcs may not exist), give a (possibly informal) reason why.
-* What are the side conditions for the rules? Formulate them using the semantic relation. Which transitions are involved? Which mover conditions must be satisfied? Can some transitions be left- and others be right-movers, or do they all have to move in the same direction?
+* What are the side conditions for the rules? Formulate them using the semantic relation. Which transitions are involved? Which mover conditions must be satisfied? Can some transitions be left- and others be right-movers, or do they all have to move in the same direction? (Last point: no. Give a short counterexample).
 
 ### 32. Cheap Sufficient Criteria for Side Conditions
 The side conditions for the rules as defined on the semantic relations can be checked automatically. However, the general case is expensive (we need to check a logical formula). What are cheaper criteria that imply the side conditions?
 * Restrictions on modified and used variables
 * Possibly restrictions on types of statements: `assume`, `havoc`, assignment?
 * If mover information about `t1` and `t2` is known and we fuse them (with the Sequence rule) to `t1t2`, what mover properties does the fused transition `t1t2` have? What if we fuse them with the Choice rule, to `t1 || t2`?
+* As consequence of the previous point: Show that fusing an entire sequence (as in the Lipton paper) can be split into repeatedly fusing just two transitions.
+* If mover properties are known, and a rule is applied, how do they change? How does the co-relation of the Petri net change, can we compute it easily, without computing the unfolding prefix again? (Question for Matthias)
 
 ### 33. Pseudocode version of the Algorithm
 The algorithm will probably consist of repeated application of the rules. However, there are some details to work out:
