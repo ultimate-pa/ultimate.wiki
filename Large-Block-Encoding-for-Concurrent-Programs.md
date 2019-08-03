@@ -46,6 +46,19 @@ The algorithm will probably consist of repeated application of the rules. Howeve
 * Is there a specific order, or frequence, in which rules should be applied?
 * How to find the places (and transitions) in a Petri net where a rule can be applied?
 
+## How-to
+
+### Use Automata Script Library to show co-relation for unfoldings
+* Write Petri net definition in automata script syntax (examples are in `trunk/examples/Automata/PetriNet/` and `trunk/examples/Automata/regression/pn/`)
+* Use command `finitePrefix` to compute finite prefix of an unfolding
+* Use `print(x)` command to see x
+* Unfortunately, the textual representation of a branching process does not seem to work at the moment
+* The Jung graph visualization in Ultimate visualizes the argument of the last print command as a graph.
+* The Jung graph visualization is only available in the (debug) GUI and not in the web interface.
+* Use the toolchain `trunk/examples/toolchains/AutomataScriptInterpreterWithJung.xml`
+* Click on conditions to see the list of co-related conditions in the "node view"
+* Never close the node view, we cannot recover it. If you closed it you have to delete the .ultimate subfolder in your home directory.
+
 ## Literature
 ### Petri nets
 [Petri nets on Wikipedia](https://en.wikipedia.org/wiki/Petri_net)
