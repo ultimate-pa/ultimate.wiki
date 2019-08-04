@@ -1,24 +1,70 @@
 # Large Block Encoding for Concurrent Programs
 
 ## Tasks
-### 11. Use the developer GUI to analyze a program.
-Examples in `trunk/examples/concurrent/`
+### Finished
+#### 1. Pre-Analysis.
+Briefly read the literature to get a coarse idea of the topic. This step is necessary in order to write the proposal.
 
+#### 2. Write a Proposal.
+Write a proposal to introduce the topic and why it might be helpful to have an algorithm that performs Large Block Encoding on concurrent programs. This is very helpful to get a basic overview on the topic. It is not necessary to have a detailed idea about everything yet. <insert link leading to Proposal>
+
+#### 3. Literature Analysis.
+Analyze the literature that is related to the Thesis. This is necessary for any of the next steps.
+
+#### 4. Sequential Composition of Statements: Criteria.
+Determine the Criteria necessary to perform Large Block Encoding on concurrent programs. This forms the base of the Algorithm. It is necessary to understand the concept of left and right movers in order to determine the criteria. This is the base for the Precise Definition of the Reduction Rules.
+
+#### 5. Kickoff Meeting.
+Preparing the slides for the Kickoff Meeting. Give a talk about the topic explaining why Large Block Encoding for Concurrent Programs is an interesting topic and explain how it will be performed. <insert link leading to slides>
+
+#### 6. Ultimate Setup.
+Install Ultimate on the device. This might take some time.
+
+#### 7. Use the developer GUI in Ultimate to analyze a program.
+Examples in `trunk/examples/concurrent/`
 Toolchain `trunk/examples/toolchains/PetriAutomizerBplInline.xml` or `trunk/examples/toolchains/PetriAutomizerCInline.xml`
-### 12. Write Boogie programs
-Write two new concurrent Boogie program (one safe/one unsafe) that are related to your thesis. 
-### 13. Get familiar with AutomataScript and Petri nets
+This step is necessary in order to get to know how to work with Ultimate.
+
+#### 8. Precise Definition of the Reduction Rules.
+Most importantly, the Sequence rule, but also the Choice rule and optionally Fork/Join rules:
+* How does it transform the Petri net?
+* In which situations might it be applicable? Which arcs between involved places and transitions must exist, may exist, or may not exist? For the restrictions (some arcs may not exist), give a (possibly informal) reason why.
+* What are the side conditions for the rules? Formulate them using the semantic relation. Which transitions are involved? Which mover conditions must be satisfied? Can some transitions be left- and others be right-movers, or do they all have to move in the same direction? (Last point: no. Give a short counterexample).
+
+#### 9. Write Boogie programs.
+Write two new concurrent Boogie programs (one safe/one unsafe) that are related to your thesis. 
+
+#### 10. Get familiar with AutomataScript and Petri nets.
 https://ultimate.informatik.uni-freiburg.de/?ui=int&tool=automata_library&task=automataScript&sample=151597609
-Write two Petri nets that are related to your thesis. Demonstate somehow that large block encoding is speeding up automata operations
-### 14. SV-COMP benchmarks
+Write two Petri nets that are related to your thesis. Demonstrate somehow that large block encoding is speeding up automata operations.
+
+#### 11. Cheap Sufficient Criteria for Side Conditions
+The side conditions for the rules as defined on the semantic relations can be checked automatically. However, the general case is expensive (we need to check a logical formula). What are cheaper criteria that imply the side conditions?
+* Restrictions on modified and used variables
+* Possibly restrictions on types of statements: `assume`, `havoc`, assignment?
+* If mover information about `t1` and `t2` is known and we fuse them (with the Sequence rule) to `t1t2`, what mover properties does the fused transition `t1t2` have? What if we fuse them with the Choice rule, to `t1 || t2`?
+* If mover properties are known, and a rule is applied, how do they change? How does the co-relation of the Petri net change, can we compute it easily, without computing the unfolding prefix again? (Question for Matthias)
+
+### TODO
+
+#### 12. SV-COMP benchmarks
 Get the pthread benchmarks from the SV-COMP https://sv-comp.sosy-lab.org/2019/
 and verify one of these.
 
-### 21. Inputs and Outputs of the algorithm
+#### 13. Define the term CoEnable.
+This definition is necessary to have in order to write the algorithm. We have to introduce this new definition because the term 'concurrent' is only defined in occurrence nets (in the unfolding of a Petri Net) and we need to access the pairs of transitions where there exists one corresponding pair of events in the Unfolding which is in co-relation.
+
+#### 14. Pseudocode version of the Algorithm
+The algorithm will probably consist of repeated application of the rules. However, there are some details to work out:
+* Is there a specific order, or frequence, in which rules should be applied?
+* How to find the places (and transitions) in a Petri net where a rule can be applied?
+This is an iterative process: the first version is 
+
+#### 15. Inputs and Outputs of the algorithm
 What are the inputs and outputs of the algorithm?
 Are the several outputs?
 
-### 22. Subroutines that the algorithm uses
+#### 16. Subroutines that the algorithm uses
 What subroutines provided by Ultimate are required?
 Ultimate provides e.g., 
 * computation of sp and wp (for each the input is a predicate and a code block, the output is a predicate)
@@ -27,24 +73,28 @@ Ultimate provides e.g.,
 * computation of finite prefix of the unfolding of a 1-safe Petri net
 * after the preceding computation: the relations inCausalRelation, inCoRelation, inConflict
 
-### 31. Precise Definition of the Reduction Rules
-Most importantly, the Sequence rule, but also the Choice rule and optionally Fork/Join rules:
-* How does it transform the Petri net?
-* In which situations might it be applicable? Which arcs between involved places and transitions must exist, may exist, or may not exist? For the restrictions (some arcs may not exist), give a (possibly informal) reason why.
-* What are the side conditions for the rules? Formulate them using the semantic relation. Which transitions are involved? Which mover conditions must be satisfied? Can some transitions be left- and others be right-movers, or do they all have to move in the same direction? (Last point: no. Give a short counterexample).
+#### 17. Proving D-Reduction from the Lipton Paper.
+Show that fusing an entire sequence (as in the Lipton paper) can be split into repeatedly fusing just two transitions.
 
-### 32. Cheap Sufficient Criteria for Side Conditions
-The side conditions for the rules as defined on the semantic relations can be checked automatically. However, the general case is expensive (we need to check a logical formula). What are cheaper criteria that imply the side conditions?
-* Restrictions on modified and used variables
-* Possibly restrictions on types of statements: `assume`, `havoc`, assignment?
-* If mover information about `t1` and `t2` is known and we fuse them (with the Sequence rule) to `t1t2`, what mover properties does the fused transition `t1t2` have? What if we fuse them with the Choice rule, to `t1 || t2`?
-* As consequence of the previous point: Show that fusing an entire sequence (as in the Lipton paper) can be split into repeatedly fusing just two transitions.
-* If mover properties are known, and a rule is applied, how do they change? How does the co-relation of the Petri net change, can we compute it easily, without computing the unfolding prefix again? (Question for Matthias)
+#### 18. (Hopefully) Proving coEnabled.
 
-### 33. Pseudocode version of the Algorithm
-The algorithm will probably consist of repeated application of the rules. However, there are some details to work out:
-* Is there a specific order, or frequence, in which rules should be applied?
-* How to find the places (and transitions) in a Petri net where a rule can be applied?
+#### 19. Implementing the algorithm to the Ultimate tool.
+This step is necessary in order to be able to perform the Large Block Encoding.
+
+#### 20. Evaluating the algorithm.
+Find examples where the algorithm is (very) helpful and also examples where the algorithm doesn't help at all.
+
+#### 21. Writing the thesis.
+Writing the actual thesis. This is the most important step of all.
+Possible outline (maybe not complete yet):
+1. Introduction
+2. Related Work
+3. Concurrent Programs
+4. Petri Nets (Important Definitions, like: occurrence net, marking, unfolding, pre- & postset, coEnabled, ..., Petri Nets in Boogie)
+5. Reduction (Left and Right movers; D-Reduction)
+6. Single- and Large Block Encoding for concurrent programs (Comparison, explaining LBE for concurrent programs)
+
+#### 22. Preparing the final presentation.
 
 ## How-to
 
@@ -68,7 +118,18 @@ The algorithm will probably consist of repeated application of the rules. Howeve
 
 Textbook Unfoldings-Esparza-Heljanko
 
-Semiar slides of Claus Schätzle
+K. McMillan: A Technique of State Space Search Based on Unfolding
+
+Seminar slides of Claus Schätzle
+
+### Reduction
+[Reduction: A Method of Proving Properties of Parallel Programs](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.152.1716&rep=rep1&type=pdf)
+
+[A Calculus of Atomic Actions](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.153.5506&rep=rep1&type=pdf)
+
+### Large Block Encoding
+
+[Software Model Checking via Large Block Encoding](https://www.sosy-lab.org/research/pub/2009-FMCAD.Software_Model_Checking_via_Large-Block_Encoding.pdf)
 
 ### Program Verification (in general) via Trace Abstraction
 [Software Model Checking for People Who Love Automata](https://link.springer.com/chapter/10.1007/978-3-642-39799-8_2)
@@ -77,5 +138,4 @@ Semiar slides of Claus Schätzle
 
 ### Program Verification for Concurrent Programs via Trace Abstraction
 Bachelorarbeit of Julian Jarecki
-
 
