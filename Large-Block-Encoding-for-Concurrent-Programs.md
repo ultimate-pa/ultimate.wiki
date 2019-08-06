@@ -110,7 +110,7 @@ Possible outline (maybe not complete yet):
 * Click on conditions to see the list of co-related conditions in the "node view"
 * Never close the node view, we cannot recover it. If you closed it you have to delete the .ultimate subfolder in your home directory.
 
-### See detail of verification run
+### See details of verification run
 * Start Ultimate GUI in Eclipse's debug mode
 * The verification starts in class `TraceAbstractionConcurrentObserver`
 * Set breakpoint
