@@ -50,6 +50,7 @@ The side conditions for the rules as defined on the semantic relations can be ch
 #### 12. SV-COMP benchmarks
 Get the pthread benchmarks from the SV-COMP https://sv-comp.sosy-lab.org/2019/
 and verify one of these.
+Use settings `trunk/examples/settings/default/automizer/svcomp-Reach-32bit-Automizer_Default.epf`
 
 #### 13. Define the term CoEnable.
 This definition is necessary to have in order to write the algorithm. We have to introduce this new definition because the term 'concurrent' is only defined in occurrence nets (in the unfolding of a Petri Net) and we need to access the pairs of transitions where there exists one corresponding pair of events in the Unfolding which is in co-relation.
@@ -108,6 +109,16 @@ Possible outline (maybe not complete yet):
 * Use the toolchain `trunk/examples/toolchains/AutomataScriptInterpreterWithJung.xml`
 * Click on conditions to see the list of co-related conditions in the "node view"
 * Never close the node view, we cannot recover it. If you closed it you have to delete the .ultimate subfolder in your home directory.
+
+### See detail of verification run
+* Start Ultimate GUI in Eclipse's debug mode
+* The verification starts in class `TraceAbstractionConcurrentObserver`
+* Set breakpoint
+* Open some example, e.g., a boogie program from `trunk/examples/concurrent/concurrentBoogie/`
+* Use a toolchain `trunk/examples/toolchains/PetriAutomizerBplInline.xml` for Boogie programs and `trunk/examples/toolchains/PetriAutomizerCInline.xml`for C programs
+* Verification run should stop at breakpoint
+* On the right you can see all variables in the current scope and the result of their toString() method.
+* If you want to run code while observing the verification run, you can use *Window -> Show View -> Display*
 
 ## Literature
 ### Petri nets
