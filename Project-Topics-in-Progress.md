@@ -1,3 +1,8 @@
+## Trace Abstraction with Maximal Causality Reduction
+Contact: [Dominik](http://swt.informatik.uni-freiburg.de/staff/klumpp)
+
+[[Link to project page|Trace-Abstraction-with-Maximal-Causality-Reduction]]
+
 ## Large Block Encoding for Concurrent Programs
 Contact: [Matthias](https://github.com/Heizmann)
 
