@@ -120,6 +120,11 @@ Possible outline (maybe not complete yet):
 * On the right you can see all variables in the current scope and the result of their toString() method.
 * If you want to run code while observing the verification run, you can use *Window -> Show View -> Display*
 
+### Relevant classes/interfaces in Ultimate
+* _IcfgEdge_ default implementation of an _IIcfgTransition_. Use _IcfgEdgeFactory_ to construct IcfgEdges.
+* _IIcfgTransition_ edge/transition of an ICFG. In the trace abstraction algorithm, the alphabet (of the automata) is the set of all program statements. In our implementation, the alphabet is the set of all IIcfgTransitions.
+* _ITransition_ interface that represents transitions of a Petri net. See [class documentation](https://github.com/ultimate-pa/ultimate/blob/40a0f6c1d931a14c1e2fe7a34c8bd96398c9393e/trunk/source/Library-Automata/src/de/uni_freiburg/informatik/ultimate/automata/petrinet/ITransition.java#L32). Objects that implement this class should only be constructed by the Petri net that has this transitions.
+
 ## Literature
 ### Petri nets
 [Petri nets on Wikipedia](https://en.wikipedia.org/wiki/Petri_net)
