@@ -123,7 +123,7 @@ Possible outline (maybe not complete yet):
 ### Relevant classes/interfaces in Ultimate
 * _IcfgEdge_ default implementation of an _IIcfgTransition_. Use _IcfgEdgeFactory_ to construct IcfgEdges.
 * _IIcfgTransition_ edge/transition of an ICFG. In the trace abstraction algorithm, the alphabet (of the automata) is the set of all program statements. In our implementation, the alphabet is the set of all IIcfgTransitions.
-* _ITransition_ interface that represents transitions of a Petri net. See [class documentation](https://github.com/ultimate-pa/ultimate/blob/40a0f6c1d931a14c1e2fe7a34c8bd96398c9393e/trunk/source/Library-Automata/src/de/uni_freiburg/informatik/ultimate/automata/petrinet/ITransition.java#L32). Objects that implement this class should only be constructed by the Petri net that has this transitions.
+* _ITransition_ interface that represents transitions of a Petri net. See [class documentation](https://github.com/ultimate-pa/ultimate/blob/40a0f6c1d931a14c1e2fe7a34c8bd96398c9393e/trunk/source/Library-Automata/src/de/uni_freiburg/informatik/ultimate/automata/petrinet/ITransition.java#L32). Objects that implement this class should only be constructed by the Petri net that has this transitions. See e.g., [BoundedPetriNet#addTransition](https://github.com/ultimate-pa/ultimate/blob/6260627a23cdd7d034fe6c7fca5ada59d556557a/trunk/source/Library-Automata/src/de/uni_freiburg/informatik/ultimate/automata/petrinet/netdatastructures/BoundedPetriNet.java#L229)
 
 ## Literature
 ### Petri nets
