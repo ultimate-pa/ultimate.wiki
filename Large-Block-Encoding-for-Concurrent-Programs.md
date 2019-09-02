@@ -120,6 +120,16 @@ Possible outline (maybe not complete yet):
 * On the right you can see all variables in the current scope and the result of their toString() method.
 * If you want to run code while observing the verification run, you can use *Window -> Show View -> Display*
 
+### Test implementation on several files
+* Use class PetriAutomizerTest
+* Class is hopefully self-explaining. Add/remove folders/setting/toolchains that you like/dislike. Change timeout.
+* There are currently two preference files. One with LBE, one without LBE.
+* Do not commit your changes unless they are useful for everyone.
+* Right click to get context menu -> Run as -> JUnit Plug-in Test
+* Alternative: "Debug as" instead of "Run as". Note that timouts < 10 hours can hamper your debugging actvities
+* Logs and test summaries are written to `trunk/source/UltimateTest/target/surefire-reports/de.uni_freiburg.informatik.ultimate.ultimatetest.suites.traceabstraction.PetriAutomizerTest/`
+* If you want to have more tests than add more .bpl files to the repository. Add subfolders if you like. Use the keyword #Safe or #Unsafe in the first line of each file to indicate your expected result.
+
 ### Relevant classes/interfaces in Ultimate
 * _IcfgEdge_ default implementation of an _IIcfgTransition_. Use _IcfgEdgeFactory_ to construct IcfgEdges.
 * _IIcfgTransition_ edge/transition of an ICFG. In the trace abstraction algorithm, the alphabet (of the automata) is the set of all program statements. In our implementation, the alphabet is the set of all IIcfgTransitions.
