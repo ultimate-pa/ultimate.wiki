@@ -4,7 +4,7 @@
 
 ### Boogie
 * Boogie specification (noch kein Support für Nebenläufigkeit)[This is Boogie 2](http://research.microsoft.com/en-us/um/people/leino/papers/krml178.pdf)
-* Microsoft's tool for Boogie verification[Boogie @ rise4fun](http://rise4fun.com/Boogie)
+* Microsoft's tool for Boogie verification [Boogie@rise4fun](http://rise4fun.com/Boogie)
 * A Boogie interpreter [Boogaloo](http://comcom.csail.mit.edu/comcom/#Boogaloo)
 * Some extension of Boogie for concurrency (maybe not what we want)[CIVL](http://research.microsoft.com/apps/pubs?id=238907) 
 
