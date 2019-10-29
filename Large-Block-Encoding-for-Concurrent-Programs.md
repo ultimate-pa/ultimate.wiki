@@ -136,6 +136,14 @@ Currently these analyses are not selected via the settings but via the toolchain
 * Logs and test summaries are written to `trunk/source/UltimateTest/target/surefire-reports/de.uni_freiburg.informatik.ultimate.ultimatetest.suites.traceabstraction.PetriAutomizerTest/`
 * If you want to have more tests than add more .bpl files to the repository. Add subfolders if you like. Use the keyword #Safe or #Unsafe in the first line of each file to indicate your expected result.
 
+### Analyze logs and summaries produced by testsuites
+In the subfolders of `trunk/source/UltimateTest/target/surefire-reports/` you find several files. These are meant for the following.
+* `StandingsSummary` which settings/toolchain pair performs best measured in total numbers
+* `KingOfTheHillSummary` which settings/toolchain pair performs best measured in subsets of benchmarks (in general not a total order)
+* `IncrementalLogWithBenchmarkResults` results for individual file/settings/toolchain triples in human readable form
+* `CsvPetriNetLargeBlockEncodingBenchmarks` benchmark results for LBE in machine readable form (humans have to use libreoffice or some other tool for processing spreadsheets)
+
+
 ### Relevant classes/interfaces in Ultimate
 * _IcfgEdge_ default implementation of an _IIcfgTransition_. Use _IcfgEdgeFactory_ to construct IcfgEdges.
 * _IIcfgTransition_ edge/transition of an ICFG. In the trace abstraction algorithm, the alphabet (of the automata) is the set of all program statements. In our implementation, the alphabet is the set of all IIcfgTransitions.
