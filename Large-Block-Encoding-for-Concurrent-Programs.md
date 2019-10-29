@@ -110,6 +110,12 @@ Possible outline (maybe not complete yet):
 * Click on conditions to see the list of co-related conditions in the "node view"
 * Never close the node view, we cannot recover it. If you closed it you have to delete the .ultimate subfolder in your home directory.
 
+### Verify a concurrent program with Ultimate Automizer
+We have two different analyses that can verify concurrent programs.
+Currently these analyses are not selected via the settings but via the toolchain.
+* The toolchain `trunk/examples/toolchains/PetriAutomizerCInline.xml` (resp. `trunk/examples/toolchains/PetriAutomizerBplInline.xml`) uses an analysis that is completely based on Petri net.
+* The toolchain `trunk/examples/toolchains/AutomizerCInline.xml` (resp. `trunk/examples/toolchains/AutomizerBplInline.xml`) uses an analysis that translates the Petri net into a finite automaton after the LBE.
+
 ### See details of verification run
 * Start Ultimate GUI in Eclipse's debug mode
 * The verification starts in class `TraceAbstractionConcurrentObserver`
