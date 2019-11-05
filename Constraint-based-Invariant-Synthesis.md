@@ -44,6 +44,9 @@ In this project we will use control-flow graphs to represent programs. A (rather
 [Slides of the lecture on Program Verification](http://www.informatik.uni-freiburg.de/~heizmann/2019ProgramVerification/ProgramVerification.pdf)
 in Section 10 (control-flow graphs) which is currently on slide 264.
 
+Exercises
+* Ex 3.1 Draw a control-flow graph for a (very) small program.
+
 
 # Literature
 
