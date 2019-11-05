@@ -46,9 +46,7 @@ Motivation for the synthesis of invariants
 [Slides of the lecture on Program Verification](http://www.informatik.uni-freiburg.de/~heizmann/2019ProgramVerification/ProgramVerification.pdf) (Section 19: Constraint-Based Invariant Synthesis, currently at slide 433)
 
 More details, examples, does not only introduce synthesis of safety invariants, but also synthesis of ranking functions, recurrence sets and interpolants.
-[2010CAV - Rybalchenko - Constraint Solving for Program Verification Theory and Practice by Example]
-(https://link.springer.com/content/pdf/10.1007%2F978-3-642-14295-6_7.pdf)
+[2010CAV - Rybalchenko - Constraint Solving for Program Verification Theory and Practice by Example](https://link.springer.com/content/pdf/10.1007%2F978-3-642-14295-6_7.pdf)
 
 Original paper on the topic
-[2003CAV - Colón,Sankaranarayanan,Sipma - Linear Invariant Generation Using Non-linear Constraint Solving]
-(https://link.springer.com/chapter/10.1007%2F978-3-540-45069-6_39)
+[2003CAV - Colón,Sankaranarayanan,Sipma - Linear Invariant Generation Using Non-linear Constraint Solving](https://link.springer.com/chapter/10.1007%2F978-3-540-45069-6_39)
