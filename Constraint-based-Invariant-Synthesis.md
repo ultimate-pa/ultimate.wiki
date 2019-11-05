@@ -1,3 +1,8 @@
+# Project Goal
+
+Implement in Ultimate a library for a constraint-based synthesis of invariants.
+
+
 # Introduction to the Topic
 
 ## 1. SMT-LIB
@@ -33,3 +38,8 @@ Exercises
 * Ex 2.3 Write some (small) Boogie program where Ultimate is unable to decide correctness.
 * Ex 2.4 Write some (small) Boogie program that is nonterminating.
 * Ex 2.5 Write some (small) Boogie program that is terminating.
+
+
+# Literature
+
+[Motivation for the synthesis of invariants in the lecture on Program Verification](http://www.informatik.uni-freiburg.de/~heizmann/2019ProgramVerification/ProgramVerification.pdf) (Section 19: Constraint-Based Invariant Synthesis, currently at slide 433)
