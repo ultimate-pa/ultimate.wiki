@@ -39,6 +39,11 @@ Exercises
 * Ex 2.4 Write some (small) Boogie program that is nonterminating.
 * Ex 2.5 Write some (small) Boogie program that is terminating.
 
+## 3. Control-flow Graphs
+In this project we will use control-flow graphs to represent programs. A (rather formal) introduction can be found in the 
+[Slides of the lecture on Program Verification](http://www.informatik.uni-freiburg.de/~heizmann/2019ProgramVerification/ProgramVerification.pdf)
+in Section 10 (control-flow graphs) which is currently on slide 264.
+
 
 # Literature
 
