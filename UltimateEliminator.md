@@ -11,6 +11,8 @@ http://smtlib.cs.uiowa.edu/benchmarks.shtml
 * StarExec:
 https://www.starexec.org
 
+* Participation paper of the Ultimate Eliminator
+https://smt-comp.github.io/2019/system-descriptions/2019UltimateEliminator.pdf
 ### Files:
 * UltimateEliminator
 * QuantifierOverapproximatingSolver
@@ -70,13 +72,24 @@ F and F' are not equivalent, therefor if check-sat returns "sat" we have to retu
 5. For terms t1,t2, the formula `∃x. t1<=x /\ x<=t2` is equivalent to t1<=t2. A general version of this is called transitive inequality resolution TIR and implemented in the class XnfTir.
 (The general version supports several conjuncts, strict inequalities, disequalities and there is a dual version for universal quantification.)
 
-## 2. Ideas that are not yet implemented
+## 2. Ideas that were implemented after SMT-Comp 2019
 
-1. If our terms have sort Int then `a*x=b*y+c*z+d` is equivalent to `x=(b*y+c*z+d) div a /\ (b*y+c*z+d) mod a = 0`.
+### Integer Division:
+1. If our terms have sort Int then `a*x=b*y+c*z+d` is equivalent to `(x=(b*y+c*z+d) div a) /\ ((b*y+c*z+d) mod a = 0)`.
 2. If our terms have sort Int then `a*x<=b*y+c*z+d` is equivalent to `x<=(b*y+c*z+d) div a` (without any additional modulo constraint!).
 3. The same holds the strict inequality relation `<`.
 4. If our terms have sort Int then `a*x>=b*y+c*z+d` is equivalent to `x>=(b*y+c*z+d) div a /\ (b*y+c*z+d) mod a = 0   \/  x>=((b*y+c*z+d) div a) + 1`
 5. The same holds the strict inequality relation `>`.
 
+### Using Integer Division in XnfTir Quantifier Elimination
 
 
+### Solve Mod Subterms of form `y = (x mod d)` for `x`(Subject)
+
+
+
+## 3. Ideas that need to be implemented
+
+1. Solve Div Subterms of form y = (x div d) for `x`(Subject)
+2. Solve Nestings of Mod and/or Div Subterms
+3. Use solve Mod/Div Subterms for a subject in the quantifier Elimination (DER) if the subject is a quantified variable
