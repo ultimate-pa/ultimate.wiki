@@ -69,13 +69,19 @@ If you imported projects starting with `Web*`, you can usually close them becaus
 If you cannot build Ultimate because some of the projects have errors (errors in projects starting with `Web*` are not problematic), check the [[Troubleshooting]] section.
 
 ## Create run configuration
- * Open the project "BA_SiteRepository".
+ * Open the project ``BA_SiteRepository``.
  * Open the file `Debug-E4.product`.
- * In tab "Overview", section "Testing":
-   * Click "Synchronize".
-   * Click "Launch an Eclipse application".
+ * In tab ``Overview``, section ``Testing``:
+   * Click ``Synchronize``.
+   * Click ``Launch an Eclipse application``.
 
-As a result, Ultimate with Debug View should start and you should have an entry in your Run Configurations and Run History (accessible via the "Run" menu) that you can use to run Ultimate from here on. 
+As a result, Ultimate with Debug View should start and you should have an entry in your ``Run Configurations`` and ``Run History`` (accessible via the ``Run`` menu) that you can use to run Ultimate from here on. 
+
+Close Ultimate and edit the ``Run Configuration`` you just created to extend the ``PATH`` variable with a path to the SMT solvers we supply. 
+  * Open the tab `Environment`.
+  * Press button ``Add..``.
+  * Add a new variable name ``PATH`` and enter as value the absolute path on your filesystem to the folder ``releaseScripts/default/adds``.
+  * Save your changes. 
   
 Different configurations (e.g., command line or CDT plugin) can be run in the same way, just select another `.product` file.
 
