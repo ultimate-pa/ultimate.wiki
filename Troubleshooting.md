@@ -79,6 +79,9 @@ If there are several Java VMs installed on the system external tools (e.g., Ant)
   Select the plug-in that contains the plug-in test (usually ..ultimatetest or ..regressiontest)  
   Press "Add Required Plug-ins"  
   Try again  
+
+## Ultimate fails because it could not find `z3`
+You probably use some run configuration without the necessary ``PATH`` extension. See [Create Run Configuration](https://github.com/ultimate-pa/ultimate/wiki/Installation#create-run-configuration) on how to fix it. 
   
 ## Update from Eclipse Mars to Eclipse Neon
 
@@ -89,3 +92,4 @@ While we suggest to create a new workspace, it is possible (confirmed under Wind
 * Go to Preferences -> Plug-in Development -> Target Platform and click Add -> Default -> Next -> Finish. Choose the newly created configuration.
 * Do a clean build as usual.
 * You need to create new run configurations (or you find out how to adapt the old ones).
+
