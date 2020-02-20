@@ -12,7 +12,7 @@ Contact: [Matthias](https://github.com/Heizmann)
 ## Constraint-based Invariant Synthesis
 Contact: [Matthias](https://github.com/Heizmann)
 
-[[Link to project page|Constraint-based-Invariant-Synthesis-2019]]
+[[Link to project page|Constraint-based-Invariant-Synthesis]]
 
 ## From Pthreads to Petri Nets
 Contact: [Matthias](https://github.com/Heizmann)
