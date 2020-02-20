@@ -48,8 +48,10 @@ Exercises
 * Ex 3.1 Draw a control-flow graph for a (very) small program.
 
 ...
-## 4. Control-flow graphs in Ultimate
+## 11. Control-flow graphs in Ultimate
 In Ultimate the _effect_ of a transition is determined by TransFormula object.
+* Ex 11.1 Read documentation of TransFormula.
+* Ex 11.2 Find a presentation for the algorithm that is compatible to TransFormulas.
 
 
 # Literature
