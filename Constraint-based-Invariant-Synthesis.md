@@ -52,6 +52,8 @@ Exercises
 In Ultimate the _effect_ of a transition is determined by TransFormula object.
 * Ex 11.1 Read documentation of TransFormula.
 * Ex 11.2 Find a presentation for the algorithm that is compatible to TransFormulas.
+* Ex 11.3 Pick a small CFG and write down (on paper) for each transition a logical formula that denotes the "effect" of this transition. Use two different formalisms: 1. a formula over primed and unprimed variables and 2. Ultimate's TransFormula.
+* Ex 11.4 Run Ultimate on some small program. Set a breakpoint in line 76 of the InvariantSynthesisObserver and use the debug mode of Eclipse to see the CFG and all of its TransFormulas.
 
 
 # Literature
