@@ -60,6 +60,10 @@ In Ultimate the _effect_ of a transition is determined by TransFormula object.
 * Task 12.2: Propose a data structure that defines the invariant templates. This data structure should be independent of the input program and should be used to build the invariant template. Alternatively, you can write a (highly parameterized) algorithm for building the invariant template.
 Note that this is a difficult task where you have to find a trade-off. If you use a formula-like tree-based data structure, it is easy to build the template from the data structure but difficult to construct the data structure. If you just use a list of integers it is easy to construct the data structure but you might not be able to build all interesting templates.
 
+
+## 99. Relevant Classes in Ultimate
+Substitution, SubstitutionWithLocalSimplification
+
 # Literature
 
 Motivation for the synthesis of invariants 
