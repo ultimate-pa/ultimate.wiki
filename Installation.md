@@ -2,14 +2,13 @@
 This page explains how you setup a development environment for Ultimate. If you only want to produce a binary and use some of the tools, please have a look at [[Build and Usage|Usage]].
 
 ## Prerequisites 
- * [Eclipse for RCP/Plugin Developers](https://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/neonr)  
+ * [Eclipse IDE for RCP and RAP Developers](https://www.eclipse.org/downloads/packages)  
    **Note**: the default Eclipse version is not sufficient.  
-   **Note**: we are currently using Eclipse Oxygen. Different versions might work, but we do not know.  
  * Java JDK (1.8)  
    **Note**: Java JRE is not sufficient.  
-   **Note**: Currently Java 9 or 10 will not work. 
- * [Maven (>3.0)](http://maven.apache.org/download.cgi)  
-   **Note**: comes with recent versions of Eclipse
+   **Note**: Currently Java >= 1.8 will not work. 
+ * **Optional**: [Maven (>3.0)](http://maven.apache.org/download.cgi)  
+   Only needed if you want to build Ultimate from the command line.
  * A cloned repository of Ultimate  
   **Note**: Parts of the repository use very long paths. Check our troubleshooting section [git clone fails because paths are too long](https://github.com/ultimate-pa/ultimate/wiki/Troubleshooting#git-clone-fails-because-paths-are-too-long) beforehand.
 
@@ -22,7 +21,6 @@ You need additional software installed in Eclipse. Install it via "Help" -> "Ins
     The entry is called as your Eclipse version, e.g., `Oxygen - http://download.eclipse.org/releases/oxygen`.
     * C/C++ Development Tools
     * C/C++ Development Tools SDK
-    * m2e - Maven Integration for Eclipse (includes Incubating components) (automatically included for recent versions of Eclipse)
   * Optional components for developing Ultimate's web frontend
     * JST Server Adapters
     * JST Server Adapters Extension
@@ -31,16 +29,6 @@ You need additional software installed in Eclipse. Install it via "Help" -> "Ins
     * Equinox Target Components
     * Eclipse Java Web Developer Tools
     * Eclipse Web Developer Tools
-
-You also need additional m2e connectors.
- * Open the m2e Marketplace with "Window" -> "Preferences" -> "Maven" -> "Discovery" -> "Open Catalog".
-   Search and install "Tycho Configurator".
-
-<!--
-Now your `Installed Software` should look like this (it may be missing the Oomph Setup plugin, depending on which installer you used): 
-
-![](https://github.com/ultimate-pa/ultimate/wiki/img/ultimate-mars-sw.png)
--->
 
 ## Create Ultimate workspace 
 The various Ultimate plugins have to be loaded into Eclipse ("ULTIMATE" is used as abbreviation for the Ultimate trunk directory).
