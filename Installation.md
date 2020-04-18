@@ -21,6 +21,8 @@ You need additional software installed in Eclipse. Install it via "Help" -> "Ins
     The entry is called as your Eclipse version, e.g., `Oxygen - http://download.eclipse.org/releases/oxygen`.
     * C/C++ Development Tools
     * C/C++ Development Tools SDK
+  * Goto `Window`-> `Preferences` -> `maven` -> `discovery` -> `open catalog`. 
+    Search for `Tycho Configurator` and install it.
   * Optional components for developing Ultimate's web frontend
     * JST Server Adapters
     * JST Server Adapters Extension
