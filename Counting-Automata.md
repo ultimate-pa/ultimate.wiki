@@ -1,7 +1,7 @@
 ## Project Goal
 
 Implement support for counting automata in Ultimate.
-Motivation: We would like to have an
+Motivation: We would like to have efficient powerset alphabets and words with fixed repetitions.
 
 ## Resources
 
@@ -13,3 +13,8 @@ Motivation: We would like to have an
 
 ### Ultimate Web Interface
 [Automata library in web interface](http://ultimate.informatik.uni-freiburg.de/automata_library)
+
+
+## Tasks
+
+Was was already done? What are the next tasks?
