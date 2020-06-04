@@ -1,3 +1,8 @@
+## Counting-Automata
+Contact: [Matthias](http://swt.informatik.uni-freiburg.de/staff/heizmann)
+
+[[Link to project page|Counting-Automata]]
+
 ## Trace Abstraction with Maximal Causality Reduction
 Contact: [Dominik](http://swt.informatik.uni-freiburg.de/staff/klumpp)
 
