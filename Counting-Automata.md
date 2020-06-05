@@ -14,6 +14,11 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 ### Ultimate Web Interface
 [Automata library in web interface](http://ultimate.informatik.uni-freiburg.de/automata_library)
 
+## Ultimate
+
+### Processing of Automata Script
+1. AutomataScriptParser. Input: textual representation of .ats file, Output: Abstract syntax tree (AST)
+2. AutomataScriptInterpreter. Input: AST, Construct automata in automata library data structures, use automata libarary to perform automata operations, Output: Status for each operation (success/failure), return value of print operation.
 
 ## Tasks
 
