@@ -33,4 +33,4 @@ Was was already done? What are the next tasks?
 * Write down algorithms in more detail for our CA data structures (complicated!)
 * (Matthias) Send links to data structure in Ulitmate that are helpful to construct CA data structures
 * Write example in ATS (automata script) syntax und for formula [SMT-LIB](http://smtlib.org) notation. (e.g., `(and (>= c 0) (< c 20))`)
-* Implement analogously to `AbstractNestedwordAutomatonAST` an AST data for counting automata.
+* Implement analogously to `AbstractNestedwordAutomatonAST` an AST data structure for counting automata.
