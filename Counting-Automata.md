@@ -18,3 +18,12 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 ## Tasks
 
 Was was already done? What are the next tasks?
+
+
+## Discussion
+
+### 2020-06-05
+* Write down CA datastructures more detailed, maybe pseudocode
+* Check if CA datastructures are suitable for algorithms
+* Write down algorithms in more detail for our CA datastructures (complicated!)
+* (Matthias) Send links to datastructure in Ulitmate that are helpful to construct CA datastructures
