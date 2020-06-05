@@ -28,7 +28,9 @@ Was was already done? What are the next tasks?
 ## Discussion
 
 ### 2020-06-05
-* Write down CA datastructures more detailed, maybe pseudocode
-* Check if CA datastructures are suitable for algorithms
-* Write down algorithms in more detail for our CA datastructures (complicated!)
-* (Matthias) Send links to datastructure in Ulitmate that are helpful to construct CA datastructures
+* Write down CA data structures more detailed, maybe pseudocode
+* Check if CA data structures are suitable for algorithms
+* Write down algorithms in more detail for our CA data structures (complicated!)
+* (Matthias) Send links to data structure in Ulitmate that are helpful to construct CA data structures
+* Write example in ATS (automata script) syntax und for formula [SMT-LIB](http://smtlib.org) notation. (e.g., `(and (>= c 0) (< c 20))`)
+* Implement analogously to `AbstractNestedwordAutomatonAST` an AST data for counting automata.
