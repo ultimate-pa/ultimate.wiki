@@ -34,3 +34,15 @@ Was was already done? What are the next tasks?
 * (Matthias) Send links to data structure in Ultimate that are helpful to construct CA data structures
 * Write example in ATS (automata script) syntax und for formula [SMT-LIB](http://smtlib.org) notation. (e.g., `(and (>= c 0) (< c 20))`)
 * Implement analogously to `AbstractNestedwordAutomatonAST` an AST data structure for counting automata.
+
+### Overview of Implementation Tasks
+
+### Automata Script Parser Extension
+Extend trunk/source/AutomataScriptParser/src/de/uni_freiburg/informatik/ultimate/plugins/source/automatascriptparser/AutomataTestFileGrammar.cup
+This file defines the context-free grammar for which the parser is build and explains the parser how the AST is build.
+
+### AST data structures for automata script files
+* Implement a class analogously to `AbstractNestedwordAutomatonAST`
+* This is NOT the automata library data structure for counting automata.
+* No high-level data structures allowed!. Only Strings, Lists, Sets, Maps, Pairs, Relations, ...
+
