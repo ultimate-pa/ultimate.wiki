@@ -46,3 +46,9 @@ This file defines the context-free grammar for which the parser is build and exp
 * This is NOT the automata library data structure for counting automata.
 * No high-level data structures allowed!. Only Strings, Lists, Sets, Maps, Pairs, Relations, ...
 
+### Counting automata data structure in automata library
+Possibly Useful classes in Ultimate: 
+* `Term` for SMT-LIB formulas, 
+* `AffineTerm` for integer terms if we want to have a more direct access to constants and counters, (conversion to and from `Term` already implemented)
+* `PolynomialRelation` for binary integer relations, (conversion to and from `Term` already implemented)
+* `AbstractRelation` our implementation for MAP<K, SET<V>> (abstract class, HashRelation is "default" implementation)
