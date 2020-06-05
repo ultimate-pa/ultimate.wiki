@@ -35,7 +35,7 @@ Was was already done? What are the next tasks?
 * Write example in ATS (automata script) syntax und for formula [SMT-LIB](http://smtlib.org) notation. (e.g., `(and (>= c 0) (< c 20))`)
 * Implement analogously to `AbstractNestedwordAutomatonAST` an AST data structure for counting automata.
 
-### Overview of Implementation Tasks
+## Overview of Implementation Tasks
 
 ### Automata script parser extension
 Extend trunk/source/AutomataScriptParser/src/de/uni_freiburg/informatik/ultimate/plugins/source/automatascriptparser/AutomataTestFileGrammar.cup
