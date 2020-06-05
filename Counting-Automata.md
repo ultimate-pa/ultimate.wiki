@@ -37,7 +37,7 @@ Was was already done? What are the next tasks?
 
 ### Overview of Implementation Tasks
 
-### Automata Script Parser Extension
+### Automata script parser extension
 Extend trunk/source/AutomataScriptParser/src/de/uni_freiburg/informatik/ultimate/plugins/source/automatascriptparser/AutomataTestFileGrammar.cup
 This file defines the context-free grammar for which the parser is build and explains the parser how the AST is build.
 
