@@ -1,6 +1,6 @@
 ## Project Goal
 
-Implement support for counting automata in Ultimate.
+Implement support for counting automata (CA) in Ultimate.
 Motivation: We would like to have efficient powerset alphabets and words with fixed repetitions.
 
 ## Resources
@@ -28,9 +28,11 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 * Work through the paper together for better understanding and to clarify misunderstandings
 
 ### Concept
-* Consider Finite State Machines (FSM) and operations such as intersection, union, concatenation, reachability,...
+* Consider Finite State Machines (FSM) and operations such as intersection, union, concatenation, reachability, ...
+* Write down examples of FSM for every operation
 * Consider if and how the algorithms for these operations can be modified to suit CAs
 * Write down the modified/new algorithms for CAs in detail
+* Write down examples of CA for every operation
 
 ### Implementation Preparation
 * Write down basic idea for CA data structures
