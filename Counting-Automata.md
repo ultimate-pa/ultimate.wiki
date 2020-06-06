@@ -20,26 +20,35 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 1. AutomataScriptParser. Input: textual representation of .ats file, Output: Abstract syntax tree (AST)
 2. AutomataScriptInterpreter. Input: AST, Construct automata in automata library data structures, use automata libarary to perform automata operations, Output: Status for each operation (success/failure), return value of print operation.
 
-## Tasks
+## Projekt Phases
 
-### Projekt Planning Phase
-* Discuss the Topic
-* Read the Paper (https://arxiv.org/abs/1910.01996v1)
+### Projekt Planning
+* Discuss the topic
+* Read the paper (https://arxiv.org/abs/1910.01996v1) individually
+* Work through the paper together for better understanding and to clarify misunderstandings
 
+### Concept
+* Consider Finite State Machines (FSM) and operations such as intersection, union, concatenation, reachability,...
+* Consider if and how the algorithms for these operations can be modified to suit CAs
+* Write down the modified/new algorithms for CAs in detail
 
-## Discussion
-
-### 2020-06-03
+### Implementation Preparation
 * Write down basic idea for CA data structures
 * Write down concept for textual representation
 * Construct such a representation for the examples used for operations
 
-### 2020-06-05
+### Implementation
+
+## Current tasks
+
+### until 2020-06-08 (Discussion without Matthias)
 * Write down CA data structures more detailed, maybe pseudocode
 * Check if CA data structures are suitable for algorithms
-* Write down algorithms in more detail for our CA data structures (complicated!)
-* (Matthias) Send links to data structure in Ultimate that are helpful to construct CA data structures
 * Write example in ATS (automata script) syntax und for formula [SMT-LIB](http://smtlib.org) notation. (e.g., `(and (>= c 0) (< c 20))`)
+
+### other
+* (Matthias) Send links to data structure in Ultimate that are helpful to construct CA data structures
+* Write down algorithms in more detail for our CA data structures (complicated!)
 * Implement analogously to `AbstractNestedwordAutomatonAST` an AST data structure for counting automata.
 
 ## Overview of Implementation Tasks
