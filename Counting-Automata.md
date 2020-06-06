@@ -22,10 +22,17 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 
 ## Tasks
 
-Was was already done? What are the next tasks?
+### Projekt Planning Phase
+* Discuss the Topic
+* Read the Paper (https://arxiv.org/abs/1910.01996v1)
 
 
 ## Discussion
+
+### 2020-06-03
+* Write down basic idea for CA data structures
+* Write down concept for textual representation
+* Construct such a representation for the examples used for operations
 
 ### 2020-06-05
 * Write down CA data structures more detailed, maybe pseudocode
