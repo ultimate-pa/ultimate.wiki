@@ -41,17 +41,17 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 
 ## Current tasks
 
-### until 2020-06-08 (Discussion without Matthias)
+### Until 2020-06-08 (Discussion without Matthias)
 * Write down CA data structures more detailed, maybe pseudocode
 * Check if CA data structures are suitable for algorithms
 * Write example in ATS (automata script) syntax und for formula [SMT-LIB](http://smtlib.org) notation. (e.g., `(and (>= c 0) (< c 20))`)
 
-### other
+### Other
 * (Matthias) Send links to data structure in Ultimate that are helpful to construct CA data structures
 * Write down algorithms in more detail for our CA data structures (complicated!)
 * Implement analogously to `AbstractNestedwordAutomatonAST` an AST data structure for counting automata.
 
-## Overview of Implementation Tasks
+## Overview of planned Implementation Tasks
 
 ### Automata script parser extension
 Extend trunk/source/AutomataScriptParser/src/de/uni_freiburg/informatik/ultimate/plugins/source/automatascriptparser/AutomataTestFileGrammar.cup
