@@ -35,6 +35,8 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 * Write down examples of CA for every operation
 
 ### Implementation Preparation
+* Install and configurate Ultimate
+* Discuss data structures used in Ulatimate for FSM and their textual representation
 * Write down basic idea for CA data structures
 * Write down concept for textual representation
 * Construct such a representation for the examples used for operations
