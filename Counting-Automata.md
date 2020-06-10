@@ -36,24 +36,29 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 
 ### Implementation Preparation
 * Install and configurate Ultimate
-* Discuss data structures used in Ulatimate for FSM and their textual representation
+* Discuss data structures used in Ultimate for FSM and their textual representation
 * Write down basic idea for CA data structures
-* Write down concept for textual representation
+* Write down concept for textual representation (use SMT-LIB for formulae)
 * Construct such a representation for the examples used for operations
+* Write down CA data structures more detailed (maybe pseudocode) and check if operations are suitable
 
 ### Implementation
 
 ## Current tasks
 
-### Until 2020-06-08 (Discussion without Matthias)
-* Write down CA data structures more detailed, maybe pseudocode
-* Check if CA data structures are suitable for algorithms
-* Write example in ATS (automata script) syntax und for formula [SMT-LIB](http://smtlib.org) notation. (e.g., `(and (>= c 0) (< c 20))`)
+### Until 2020-06-11 (without Matthias)
+* Check and refine current pseudocode for intersect, union and complement and consider how the acceptance test works for our data structure
+* Consider "AbstractNestedwordAutomatonAST" individually and figure out how it works and how it can be used as a blueprint for our own version
+
+### Until 2020-06-12 (with Matthias)
+* Implement analogously to "AbstractNestedwordAutomatonAST" an AST data structure for counting automata.
+* Write code for the acceptance test
 
 ### Other
 * (Matthias) Send links to data structure in Ultimate that are helpful to construct CA data structures
 * Write down algorithms in more detail for our CA data structures (complicated!)
-* Implement analogously to `AbstractNestedwordAutomatonAST` an AST data structure for counting automata.
+* Implement the code for data structure, intersect, union, complement and acceptance into ultimate
+
 
 ## Overview of planned Implementation Tasks
 
