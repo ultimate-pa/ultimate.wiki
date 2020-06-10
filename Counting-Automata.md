@@ -46,11 +46,11 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 
 ## Current tasks
 
-### Until 2020-06-11 (without Matthias)
+### Until 2020-06-11 (Discussion without Matthias)
 * Check and refine current pseudocode for intersect, union and complement and consider how the acceptance test works for our data structure
 * Consider "AbstractNestedwordAutomatonAST" individually and figure out how it works and how it can be used as a blueprint for our own version
 
-### Until 2020-06-12 (with Matthias)
+### Until 2020-06-12 (Discussion with Matthias)
 * Implement analogously to "AbstractNestedwordAutomatonAST" an AST data structure for counting automata.
 * Write code for the acceptance test
 
