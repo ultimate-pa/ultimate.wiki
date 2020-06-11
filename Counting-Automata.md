@@ -72,7 +72,7 @@ This file defines the context-free grammar for which the parser is build and exp
 * No high-level data structures allowed!. Only Strings, Lists, Sets, Maps, Pairs, Relations, ...
 
 ### Counting automata data structure in automata library
-Use the class `Counting Automata`.
+Use the class `Counting Automata` in the package `de.uni_freiburg.informatik.ultimate.automata.counting`
 Possibly useful classes in Ultimate: 
 * `Term` for SMT-LIB formulas, 
 * `AffineTerm` for integer terms if we want to have a more direct access to constants and counters, (conversion to and from `Term` already implemented)
@@ -83,5 +83,5 @@ Possibly useful classes in Ultimate:
 Implement *#CountingAutomataTodo* in class `AutomatonDefinitionPrinter`
 
 ### Implement counting automata operations
-* As an example, I added the class `Intersection` in the counting automata package (see *#CountingAutomataTodo*)
+* As an example, I added the class `Intersect` in the counting automata package (see *#CountingAutomataTodo*)
 * Use the `intersection` method of mStateFactory to construct new states
