@@ -80,8 +80,8 @@ Possibly useful classes in Ultimate:
 * `AbstractRelation` our implementation for MAP<K, SET<V>> (abstract class, HashRelation is "default" implementation)
 
 ### Write text representation of counting automata
-Implement `#CountingAutomataTodo` in class `AutomatonDefinitionPrinter`
+Implement *#CountingAutomataTodo* in class `AutomatonDefinitionPrinter`
 
 ### Implement counting automata operations
-* As an example, I added the class `Intersection` in the counting automata package (see #CountingAutomataTodo)
+* As an example, I added the class `Intersection` in the counting automata package (see *#CountingAutomataTodo*)
 * Use the `intersection` method of mStateFactory to construct new states
