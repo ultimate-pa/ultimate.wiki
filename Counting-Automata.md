@@ -41,24 +41,28 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 * Write down concept for textual representation (use SMT-LIB for formulae)
 * Construct such a representation for the examples used for operations
 * Write down CA data structures more detailed (maybe pseudocode) and check if operations are suitable
+* Construct a new, actually correct algorithm for union
+* Consider how an intuitiv version of an acceptance test works (which might be inefficient and/or infinite)
 
 ### Implementation
+* Consider "AbstractNestedwordAutomatonAST" and implement a similar version for CA
+* Write pseudocode for intersect, union and complement
+
 
 ## Current tasks
 
-### Until 2020-06-11 (Discussion without Matthias)
-* Check and refine current pseudocode for intersect, union and complement and consider how the acceptance test works for our data structure
-* Consider "AbstractNestedwordAutomatonAST" individually and figure out how it works and how it can be used as a blueprint for our own version
+### Until next discussion without Matthias (prob. 2020-06-15)
+* Consider the formula-construction method for the acceptance test and write pseudocode
+* Consider if a transformation of CA into a NFA is possible and if so how such a transformation is achievable with our CA data structure
 
-### Until 2020-06-12 (Discussion with Matthias)
-* Implement analogously to "AbstractNestedwordAutomatonAST" an AST data structure for counting automata.
-* Write code for the acceptance test
+### Until next discussion with Matthias (maybe 2020-06-16)
+* Summarize consideration of acceptance and transformation so it can be discussed further
+* Implement the pseudocode for data structure, intersect, union and complement into ultimate (Some information needed from Matthias)
+* Write pseudocode for concatenation
 
 ### Other
 * (Matthias) Send links to data structure in Ultimate that are helpful to construct CA data structures
 * Write down algorithms in more detail for our CA data structures (complicated!)
-* Implement the code for data structure, intersect, union, complement and acceptance into ultimate
-
 
 ## Overview of planned Implementation Tasks
 
