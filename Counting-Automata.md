@@ -28,7 +28,7 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 * Work through the paper together for better understanding and to clarify misunderstandings
 
 ### Concept
-* Consider Finite State Machines (FSM) and operations such as intersection, union, concatenation, reachability, ...
+* Consider nondeterministic Finite Automaton (NFA) and operations such as intersection, union, concatenation, reachability, ...
 * Write down examples of FSM for every operation
 * Consider if and how the algorithms for these operations can be modified to suit CAs
 * Write down the modified/new algorithms for CAs in detail
@@ -36,7 +36,7 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 
 ### Implementation Preparation
 * Install and configurate Ultimate
-* Discuss data structures used in Ultimate for FSM and their textual representation
+* Discuss data structures used in Ultimate for NFA and their textual representation
 * Write down basic idea for CA data structures
 * Write down concept for textual representation (use SMT-LIB for formulae)
 * Construct such a representation for the examples used for operations
