@@ -40,11 +40,12 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 * Write down basic idea for CA data structures
 * Write down concept for textual representation (use SMT-LIB for formulae)
 * Construct such a representation for the examples used for operations
-* Write down CA data structures more detailed (maybe pseudocode) and check if operations are suitable
+* Write down CA data structures more detailed and check if operations are suitable
 * Construct a new, actually correct algorithm for union
 * Consider how an intuitiv version of an acceptance test works (which might be inefficient and/or infinite)
 
 ### Implementation
+* Write pseudocode for our CA data structure
 * Consider "AbstractNestedwordAutomatonAST" and implement a similar version for CA
 * Write pseudocode for intersect, union and complement
 
