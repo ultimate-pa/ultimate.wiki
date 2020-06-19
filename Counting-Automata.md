@@ -43,21 +43,24 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 * Write down CA data structures more detailed and check if operations are suitable
 * Construct a new, actually correct algorithm for union
 * Consider how an intuitiv version of an acceptance test works (which might be inefficient and/or infinite)
+* Consider how an intuitiv version of a transformation from CA into NFA works (might be infinite)
 
 ### Implementation
 * Write pseudocode for our CA data structure
 * Consider "AbstractNestedwordAutomatonAST" and implement a similar version for CA
 * Write pseudocode for intersect, union and complement
+* Implement the CA data structure
+* Implement intersect, union and complement
 
 
 ## Current tasks
 
 ### Until 2020-06-22
-* Discuss the parser and its functionality and consider its implementation for CA
-* Implement both version of the concatenation algorithm and analyze which one is better and/or mor efficient
+* Discuss the parser and its functionality, consider its implementation for CA and implement it
+* Implement both version of the concatenation algorithm and analyze which one is better and/or more efficient
 
 ### Other
-* Dsicuss the pseudocode for the acceptance test
+* Discuss the pseudocode for the acceptance test
 * Discuss and write down an algorithm for the transformation of CA into NFA
 
 ## Overview of planned Implementation Tasks
