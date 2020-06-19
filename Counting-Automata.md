@@ -60,7 +60,7 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 * Implement both version of the concatenation algorithm and analyze which one is better and/or more efficient
 
 ### Other
-* Discuss the pseudocode for the acceptance test
+* Discuss and finalize the pseudocode for the acceptance test
 * Discuss and write down an algorithm for the transformation of CA into NFA
 
 ## Overview of planned Implementation Tasks
