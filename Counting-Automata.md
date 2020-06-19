@@ -57,7 +57,7 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 
 ### Until 2020-06-22
 * Discuss the parser and its functionality, consider its implementation for CA and implement it
-* Implement both version of the concatenation algorithm and analyze which one is better and/or more efficient
+* Implement both versions of the concatenation algorithm and analyze which one is better and/or more efficient
 
 ### Other
 * Discuss and finalize the pseudocode for the acceptance test
