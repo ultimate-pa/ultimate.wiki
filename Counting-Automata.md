@@ -52,18 +52,13 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 
 ## Current tasks
 
-### Until next discussion without Matthias (prob. 2020-06-15)
-* Consider the formula-construction method for the acceptance test and write pseudocode
-* Consider if a transformation of CA into a NFA is possible and if so how such a transformation is achievable with our CA data structure
-* Write pseudocode for concatenation
-
-### Until next discussion with Matthias (maybe 2020-06-16)
-* Summarize consideration of acceptance and transformation so it can be discussed further
-* Implement the pseudocode for data structure, intersect, union and complement into ultimate (Some information needed from Matthias)
+### Until 2020-06-22
+* Discuss the parser and its functionality and consider its implementation for CA
+* Implement both version of the concatenation algorithm and analyze which one is better and/or mor efficient
 
 ### Other
-* (Matthias) Send links to data structure in Ultimate that are helpful to construct CA data structures
-* Write down algorithms in more detail for our CA data structures (complicated!)
+* Dsicuss the pseudocode for the acceptance test
+* Discuss and write down an algorithm for the transformation of CA into NFA
 
 ## Overview of planned Implementation Tasks
 
