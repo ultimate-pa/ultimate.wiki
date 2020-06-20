@@ -56,12 +56,13 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 ## Current tasks
 
 ### Until 2020-06-22
-* Discuss the parser and its functionality, consider its implementation for CA and implement it
+* Write down the syntax for the CA parser (context free grammar)
 * Implement both versions of the concatenation algorithm and analyze which one is better and/or more efficient
 
 ### Other
 * Discuss and finalize the pseudocode for the acceptance test
 * Discuss and write down an algorithm for the transformation of CA into NFA
+* Implement the CA parser
 
 ## Overview of planned Implementation Tasks
 
