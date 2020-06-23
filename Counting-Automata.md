@@ -28,7 +28,7 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 * Work through the paper together for better understanding and to clarify misunderstandings
 
 ### Concept
-* Consider nondeterministic Finite Automaton (NFA) and operations such as intersection, union, concatenation, reachability, ...
+* Consider nondeterministic Finite Automaton (NFA) and operations such as intersection, union, concatenation, complement,...
 * Write down examples of FSM for every operation
 * Consider if and how the algorithms for these operations can be modified to suit CAs
 * Write down the modified/new algorithms for CAs in detail
