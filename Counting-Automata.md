@@ -44,6 +44,7 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 * Construct a new, actually correct algorithm for union
 * Consider how an intuitiv version of an acceptance test works (which might be inefficient and/or infinite)
 * Consider how an intuitiv version of a transformation from CA into NFA works (might be infinite)
+* Understand how ultimate can be used to test
 
 ### Implementation
 * Write pseudocode for our CA data structure
@@ -51,20 +52,24 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 * Write pseudocode for intersect, union and complement
 * Implement the CA data structure
 * Implement intersect, union and complement
+* Write down the syntax for the CA parser (context free grammar)
+* Write pseudocode for both versions of concatenation and implement the one which suits our data structure better
+* Write pseudocode for the acceptance test
 
 
 ## Current tasks
 
-### Until 2020-06-22
-* Write down the syntax for the CA parser (context free grammar)
-* Implement both versions of the concatenation algorithm and analyze which one is better and/or more efficient
+### Until 2020-06-26
+* Implement the CA parser
+* Implement the acceptance test as far as currently possible
+* Consider the already implemented classes of terms and formulae and find a transformation for guards
+* Clarify some questions regarding java syntax and fix bugs
 
 ### Other
-* Discuss and finalize the pseudocode for the acceptance test
 * Discuss and write down an algorithm for the transformation of CA into NFA
-* Implement the CA parser
 
-## Overview of planned Implementation Tasks
+
+## Information for Implementation Tasks
 
 ### Automata script parser extension
 Extend trunk/source/AutomataScriptParser/src/de/uni_freiburg/informatik/ultimate/plugins/source/automatascriptparser/AutomataTestFileGrammar.cup
