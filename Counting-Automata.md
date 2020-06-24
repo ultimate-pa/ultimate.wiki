@@ -62,10 +62,11 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 ### Until 2020-06-26
 * Implement the CA parser
 * Implement the acceptance test as far as currently possible
-* Consider the already implemented classes of terms and formulae and find a transformation for guards
-* Clarify some questions regarding java syntax and fix bugs
+* Implement methods to deep copy objects of our data structure and adjust code to use those instead of shallow copies
+* Implement initialConditions and finalConditions as separate classes and adjust code to use those
 
 ### Other
+* Consider the already implemented classes of terms and formulae and find a transformation for guards
 * Discuss and write down an algorithm for the transformation of CA into NFA
 
 
