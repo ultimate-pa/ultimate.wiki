@@ -55,6 +55,7 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 * Write down the syntax for the CA parser (context free grammar)
 * Write pseudocode for both versions of concatenation and implement the one which suits our data structure better
 * Write pseudocode for the acceptance test
+* Refine implementation of the CA data structure
 
 
 ## Current tasks
