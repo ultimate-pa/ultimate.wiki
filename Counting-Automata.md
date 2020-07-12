@@ -20,9 +20,9 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 1. AutomataScriptParser. Input: textual representation of .ats file, Output: Abstract syntax tree (AST)
 2. AutomataScriptInterpreter. Input: AST, Construct automata in automata library data structures, use automata libarary to perform automata operations, Output: Status for each operation (success/failure), return value of print operation.
 
-## Projekt Phases
+## Project Phases
 
-### Projekt Planning
+### Project Planning
 * Discuss the topic
 * Read the paper (https://arxiv.org/abs/1910.01996v1) individually
 * Work through the paper together for better understanding and to clarify misunderstandings
