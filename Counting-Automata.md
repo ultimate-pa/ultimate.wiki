@@ -56,15 +56,16 @@ Motivation: We would like to have efficient powerset alphabets and words with fi
 * Write pseudocode for both versions of concatenation and implement the one which suits our data structure better
 * Write pseudocode for the acceptance test
 * Refine implementation of the CA data structure
+* Implement the CA parser
+* Implement the CA writer
+* Implement the CA interpreter
+* Implement the acceptance test
+* Test and debug
 
 
 ## Current tasks
 
-* Implement the CA parser
-* Implement the CA writer
-* Implement the CA interpreter
-* Implement the acceptance test (with terms)
-* Test and debug
+* None
 
 
 ## Information for Implementation Tasks
