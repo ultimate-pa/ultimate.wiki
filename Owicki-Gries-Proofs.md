@@ -21,6 +21,11 @@ Define a notion of an Owicki-Gries annotation for a concurrent program, analogou
   - [ ] Validity Check
   - [ ] Simplification
 
+# Current Tasks
+* Find example programs.
+* Formally describe construction from Floyd-Hoare. In particular, do we need to use negated ghost variables?
+* Implement construction & checking in Ultimate.
+
 # Implementation
 A preliminary version of the computation of Floyd-Hoare annotations for concurrent programs is now available on the project branch. This can be used as input to the construction of an Owicki-Gries annotation (to be implemented).
 
