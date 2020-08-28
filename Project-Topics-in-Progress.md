@@ -1,3 +1,8 @@
+## Owicki-Gries Proofs
+Contact: [Dominik](http://swt.informatik.uni-freiburg.de/staff/klumpp)
+
+[[Link to project page|Owicki-Gries-Proofs]]
+
 ## Counting-Automata
 Contact: [Matthias](http://swt.informatik.uni-freiburg.de/staff/heizmann)
 
