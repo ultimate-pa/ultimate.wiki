@@ -1,4 +1,19 @@
 
+
+## Trace Abstraction with Maximal Causality Reduction
+Contact: [Dominik](http://swt.informatik.uni-freiburg.de/staff/klumpp)
+
+In this project we have adapted a model checking technique for concurrent programs, Maximal Causality Reduction, to the verification of infinite-state programs, in particular to Trace Abstraction Refinement. We have integrated the technique into Ultimate Automizer.
+
+[[Link to project page|Trace-Abstraction-with-Maximal-Causality-Reduction]]
+
+## Large Block Encoding for Concurrent Programs
+Contact: [Matthias](https://github.com/Heizmann)
+
+In this project we have implemented Petri Net Large Block Encoding in Ultimate. This technique is based on Lipton reductions, a form of Partial Order reduction, and allows us to verify concurrent programs much faster, by reducing the size of the Petri net representing the program *and* reducing the number of interleavings that the verification must consider.
+
+[[Link to project page|Large-Block-Encoding-for-Concurrent-Programs]]
+
 ## Implementation of Tree Automata Operations
 Contact: [Alexander](http://swt.informatik.uni-freiburg.de/staff/nutz/)
 
