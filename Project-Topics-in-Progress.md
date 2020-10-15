@@ -8,17 +8,6 @@ Contact: [Matthias](http://swt.informatik.uni-freiburg.de/staff/heizmann)
 
 [[Link to project page|Counting-Automata]]
 
-## Trace Abstraction with Maximal Causality Reduction
-Contact: [Dominik](http://swt.informatik.uni-freiburg.de/staff/klumpp)
-
-[[Link to project page|Trace-Abstraction-with-Maximal-Causality-Reduction]]
-
-## Large Block Encoding for Concurrent Programs
-Contact: [Matthias](https://github.com/Heizmann)
-
-[[Link to project page|Large-Block-Encoding-for-Concurrent-Programs]]
-
-
 ## Constraint-based Invariant Synthesis
 Contact: [Matthias](https://github.com/Heizmann)
 
