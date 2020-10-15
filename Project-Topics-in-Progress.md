@@ -1,3 +1,8 @@
+## Sleep Set POR in Trace Abstraction Refinement
+Contact: [Dominik](http://swt.informatik.uni-freiburg.de/staff/klumpp)
+
+[[Link to project page|Sleep-Set-POR-in-Trace-Abstraction-Refinement]]
+
 ## Owicki-Gries Proofs
 Contact: [Dominik](http://swt.informatik.uni-freiburg.de/staff/klumpp)
 
