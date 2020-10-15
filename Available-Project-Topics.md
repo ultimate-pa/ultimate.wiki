@@ -2,6 +2,17 @@ This is not a list of elaborated project/thesis proposals. It is rather a list o
 
 For students of the University of Freiburg: Most of these topics can also result in a Bachelor Project, a Bachelor Thesis, a Master Laboratory, a Master Project, as well as a Master Thesis. If you are interested please contact us and we will discuss together how to adapt the topic accordingly.
 
+## Partial Order Reduction for Program Verification
+Contact: [Dominik](http://swt.informatik.uni-freiburg.de/staff/klumpp)
+
+Partial Order Reduction (POR) is a technique used in the analysis of concurrent programs. Such programs have a gigantic number of different executions resulting from different scheduling between threads (so-called _interleavings_). POR aims to remove interleavings that are (in a certain sense) equivalent to already considered interleavings, and thus reduce the required analysis time.
+While POR has been applied extensively in model checking of finite-state systems, application in verification of infinite-state programs is relatively new. In this project, we aim to integrate different POR techniques into Ultimate and evaluate their effectiveness. An incomplete list of possible topic areas is given below.
+
+- Conditional POR: There are different ways to use information derived during verification to improve POR.
+- Abstract POR: Abstractions of program statements allow for different (but not always better) POR reductions.
+- Different POR Algorithms: There are many different POR algorithms in the literature ("sleep sets", "ample sets", "stubborn sets", "persistent sets", "backtrack sets" / dynamic POR, Lipton reductions, ...), with different strengths. Application in our setting (infinite-state programs with loops) is not always straightforward.
+- Integration with Trace Abstraction Refinement: For different forms of POR, there are different ways to integrate them with our verification algorithm, Trace Abstraction Refinement.
+
 ## Petri nets as language acceptors
 Contact: [Matthias](https://github.com/Heizmann)
 
