@@ -17,5 +17,13 @@ Integrate Trace Abstraction Refinement (TAR) with a form of Partial Order Reduct
 
 ## Current Tasks
 - read background and related work, get a better understanding of underlying theory
+- begin writing corresponding chapters (definitions)
 - familiarize with Ultimate, prepare implementation
-- setup thesis repo or alternative storage
+
+## Ultimate
+### Sleep Set Reduction
+Project `Library-Automata`, package `de.uni_freiburg.informatik.ultimate.automata.partialorder`
+- `IIndependenceRelation` (given as parameter)
+- `INwaOutgoingLetterAndTransitionProvider<LETTER, STATE>` represents an automaton
+- `NestedWordAutomataUtils.isFiniteAutomaton` to test if automaton does not contain call or return edges
+- consider form of implementation: lazy automata construction, eager automata construction, emptiness check?
