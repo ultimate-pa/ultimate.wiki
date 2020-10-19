@@ -2,12 +2,12 @@
 This page explains how you setup a development environment for Ultimate. If you only want to produce a binary and use some of the tools, please have a look at [[Build and Usage|Usage]].
 
 ## Prerequisites 
- * [Eclipse IDE for RCP and RAP Developers 4.16 / 2020-06](https://www.eclipse.org/downloads/packages/release/2020-06/r)
+ * [Eclipse IDE for RCP and RAP Developers 4.16 / 2020-06](https://www.eclipse.org/downloads/packages/release/2020-06/r/eclipse-ide-rcp-and-rap-developers)  
    **Note**: the default Eclipse version is not sufficient.  
    **Note**: you need to use 4.16 because it is the latest version that supports Java 1.8
  * Java JDK (1.8)  
    **Note**: Java JRE is not sufficient.  
-   **Note**: Currently Java >= 1.8 will not work. 
+   **Note**: Currently, Java > 1.8 will not work. 
  * **Optional**: [Maven (>3.0)](http://maven.apache.org/download.cgi)  
    Only needed if you want to build Ultimate from the command line.
  * A cloned repository of Ultimate  
