@@ -34,10 +34,8 @@ You need additional software installed in Eclipse. Install it via "Help" -> "Ins
     * Eclipse Web Developer Tools
 
 ## Create Ultimate workspace 
-The various Ultimate plugins have to be loaded into Eclipse ("ULTIMATE" is used as abbreviation for the Ultimate trunk directory).
-
 #### Create a workspace:
-  * Eclipse asks you to choose a _workspace_ at startup. Use the directory "ULTIMATE/source". If the "Workspace Launcher" dialog is not shown, it can be found by selecting "File -> Switch Workspace".
+  * Eclipse asks you to choose a _workspace_ at startup. Use the directory ``<ULTIMATE>/trunk/source``. If the "Workspace Launcher" dialog is not shown, it can be found by selecting "File -> Switch Workspace".
 
 #### Set preferences in your new workspace: 
   * Prevent creation of `.gitignore` files ([[see first item here|Eclipse-Settings#eclipse-settings]]).
@@ -48,7 +46,7 @@ The various Ultimate plugins have to be loaded into Eclipse ("ULTIMATE" is used 
 
 #### Import all Ultimate plugins: 
   * Choose "File -> Import -> General -> Existing Projects into Workspace".
-  * In "Select root directory", use the directory "ULTIMATE/source". In "Projects", a list of available projects should appear.
+  * In "Select root directory", use the directory``<ULTIMATE>/trunk/source``. In "Projects", a list of available projects should appear.
   * Keep everything selected (you can uncheck plugins starting with `Web*`).
   * Click "Finish".
   * If plugins starting with `Web*` have been selected, Eclipse may propose to install "jsNature".
