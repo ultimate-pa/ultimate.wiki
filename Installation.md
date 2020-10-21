@@ -17,12 +17,12 @@ This page explains how you setup a development environment for Ultimate. If you 
 When you first start Eclipse, create some workspace (not the Ultimate Workspace).
 **You need to prepare Eclipse first, or else it will mess up your Ultimate Workspace settings.** 
 
-You need additional software installed in Eclipse. Install it via "Help" -> "Install New Software..."
+You need additional software installed in Eclipse. Install it via `Help` -> "Install New Software..."
   * Select the sources "Work with".  
     The entry is called as your Eclipse version, e.g., `Oxygen - http://download.eclipse.org/releases/oxygen`.
     * C/C++ Development Tools
     * C/C++ Development Tools SDK
-  * Goto `Window`-> `Preferences` -> `maven` -> `discovery` -> `open catalog`. 
+  * Goto `Window` -> `Preferences` -> `Maven` -> `Discovery` -> `Open Catalog`. 
     Search for `Tycho Configurator` and install it.
   * Optional components for developing Ultimate's web frontend
     * JST Server Adapters
