@@ -127,5 +127,3 @@ This leads to a number of improvements:
   * In `Plug-ins`, click on `Add Required Plug-ins`
   * Repeat for all run configurations you want to keep 
 
-
-Note: From now on, it is 
