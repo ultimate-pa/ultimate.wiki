@@ -4,7 +4,7 @@ This page explains how you setup a development environment for Ultimate. If you 
 **[Migration from Java 8 to Java 11](#migration-from-java-8-to-java-11)**
 
 ## Prerequisites 
-* [Eclipse IDE for RCP and RAP Developers 4.17 / 2020-09](https://www.eclipse.org/downloads/packages/release/2020-09/r/eclipse-ide-rcp-and-rap-developers) or later
+* [Eclipse IDE for RCP and RAP Developers 4.17 / 2020-09](https://www.eclipse.org/downloads/packages/release/2020-09/r/eclipse-ide-rcp-and-rap-developers) or later  
   **Note**: you need to use 4.17 or later because it is the earliest version that supports Java 11
 * Java JDK 11 or later   
   **Note**: Java JRE is not sufficient.  
