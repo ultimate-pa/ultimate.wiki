@@ -97,7 +97,7 @@ This leads to a number of improvements:
   * We can now add Java libraries via manifests (i.e., `MANIFEST.MF`) as long as they are already wrapped into an OSGi wrapper. We currently only support the libraries provided by the Orbit project (https://www.eclipse.org/orbit/), but other repositories might follow. 
 
 ## Process
-**Note** I used Eclipse 4.16 while testing these steps. If your Eclipse version is older, different things might happen. 
+**Note** I used [Eclipse 4.16](https://www.eclipse.org/downloads/packages/release/2020-06/r/eclipse-ide-rcp-and-rap-developers) while testing these steps. If your Eclipse version is older, different things might happen. 
 
 * Install a Java JDK 11 or later (we tested with 11 and 14)
 * Ensure that your JAVA_HOME environment variable points to the new Java 11 installation 
