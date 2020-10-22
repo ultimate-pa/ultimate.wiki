@@ -23,7 +23,7 @@ This page explains how you setup a development environment for Ultimate. If you 
   * Search for `Tycho Configurator` and install it.
 * Prevent creation of `.gitignore` files ([[see first item here|Eclipse-Settings#eclipse-settings]]).
 * Set Ant properties:
-  * Open the dialog `Windowv -> `Preferences` -> `Ant` -> `Runtime`.
+  * Open the dialog `Window` -> `Preferences` -> `Ant` -> `Runtime`.
   * Go to the tab `Properties` and add the following property if it is not already there (<name>:=<value>):
     * `workspacedir`:=`${workspace_loc}`
 * Import all Ultimate plugins
