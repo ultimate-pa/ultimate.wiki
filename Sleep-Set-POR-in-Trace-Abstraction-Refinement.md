@@ -19,12 +19,8 @@ Integrate Trace Abstraction Refinement (TAR) with a form of Partial Order Reduct
 - read background and related work, get a better understanding of underlying theory
   - read & understand section 6 of Azadeh's paper
 - begin writing corresponding chapters (definitions)
-  - revise background
   - POR background
-  - summarize Azadeh's paper for Related Work
-- familiarize with Ultimate, prepare implementation
-  - Java 11 migration
-  - adapt Godefroid's pseudocode to Ultimate
+- implementation: Godefroid's sleep set algorithm as an `IsEmpty`-like automata operation
 
 ## Ultimate
 ### Sleep Set Reduction
