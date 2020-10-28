@@ -20,7 +20,9 @@ Integrate Trace Abstraction Refinement (TAR) with a form of Partial Order Reduct
   - read & understand section 6 of Azadeh's paper
 - begin writing corresponding chapters (definitions)
   - POR background
-- implementation: Godefroid's sleep set algorithm as construction of a new automaton; use `NestedWordAutomaton`; see `CFG2NestedWordAutomaton` for an example of adding states and edges
+- implementation:
+  - Godefroid's sleep set algorithm as construction of a new automaton; use `NestedWordAutomaton`; see `CFG2NestedWordAutomaton` for an example of adding states and edges
+  - see which code can be shared with the existing class and factor out
 
 ## Ultimate
 ### Sleep Set Reduction
