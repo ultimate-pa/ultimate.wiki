@@ -21,8 +21,9 @@ Integrate Trace Abstraction Refinement (TAR) with a form of Partial Order Reduct
 - begin writing corresponding chapters (definitions)
   - POR background
 - implementation:
-  - Godefroid's sleep set algorithm as construction of a new automaton; use `NestedWordAutomaton`; see `CFG2NestedWordAutomaton` for an example of adding states and edges
-  - see which code can be shared with the existing class and factor out
+  - debug & fix exceptions, mostly related to immutable sets
+  - refactor: iteration instead of recursion, to avoid `StackOverflowError`s
+  - see which code can be shared between the classes and factor out
 
 ## Ultimate
 ### Sleep Set Reduction
@@ -31,3 +32,8 @@ Project `Library-Automata`, package `de.uni_freiburg.informatik.ultimate.automat
 - `INwaOutgoingLetterAndTransitionProvider<LETTER, STATE>` represents an automaton
 - `NestedWordAutomataUtils.isFiniteAutomaton` to test if automaton does not contain call or return edges
 - consider form of implementation: lazy automata construction, eager automata construction, emptiness check?
+
+## Usage
+- settings: `ultimate/trunk/examples/settings/automizer/concurrent/svcomp-Reach-32bit-Automizer_Default-noMmResRef-FA-NoLbe.epf`
+- toolchain `AutomizerCInline` or `AutomizerBplInline`
+- examples in `trunk/examples/concurrent`; or SV-COMP (see [here](https://github.com/ultimate-pa/ultimate/wiki/SVComp))
