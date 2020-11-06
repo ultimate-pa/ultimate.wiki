@@ -21,9 +21,9 @@ Integrate Trace Abstraction Refinement (TAR) with a form of Partial Order Reduct
 - begin writing corresponding chapters (definitions)
   - POR background
 - implementation:
-  - debug & fix exceptions, mostly related to immutable sets
-  - refactor: iteration instead of recursion, to avoid `StackOverflowError`s
   - see which code can be shared between the classes and factor out
+  - run some tests to find common problems; then organize running of benchmarks
+  - new-state variant of reduction: implement search-and-construct variant
 
 ## Ultimate
 ### Sleep Set Reduction
