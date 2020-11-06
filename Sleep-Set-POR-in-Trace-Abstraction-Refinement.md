@@ -34,6 +34,6 @@ Project `Library-Automata`, package `de.uni_freiburg.informatik.ultimate.automat
 - consider form of implementation: lazy automata construction, eager automata construction, emptiness check?
 
 ## Usage
-- settings: `ultimate/trunk/examples/settings/automizer/concurrent/svcomp-Reach-32bit-Automizer_Default-noMmResRef-FA-NoLbe.epf`
+- settings: `ultimate/trunk/examples/settings/automizer/concurrent/svcomp-Reach-32bit-Automizer_Default-noMmResRef-FA-NoLbe-Delay.epf`
 - toolchain `AutomizerCInline` or `AutomizerBplInline`
 - examples in `trunk/examples/concurrent`; or SV-COMP (see [here](https://github.com/ultimate-pa/ultimate/wiki/SVComp))
