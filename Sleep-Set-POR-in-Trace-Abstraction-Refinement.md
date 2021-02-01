@@ -6,24 +6,20 @@ Integrate Trace Abstraction Refinement (TAR) with a form of Partial Order Reduct
 - POR book by Godefroid: https://www.semanticscholar.org/paper/Partial-order-Methods-for-the-Veriication-of-an-to-Godefroid-Devillers/acaf9c18e5711d4fd63144953292d43fb3fdac92?p2df
 
 ## Work Packages
-- [ ] Related Work & Background
-- [ ] Implementation & Evaluation of Godefroid's sleep set algorithm (with delay sets)
-- [ ] Definition, Proof, Implementation & Evaluation of a modified sleep set construction (no delay sets)
-- [ ] Basic integration of POR and TAR: devise, prove, implement
-- [ ] Implement lazy construction of program automaton
-- [ ] Store interpolants & use for improved reduction (conditional POR)
-- [ ] Optimized integration: devise, implement, prove
+- [x] Related Work & Background
+- [x] Implementation & Evaluation of Godefroid's sleep set algorithm (with delay sets)
+- [x] Definition, Proof, Implementation & Evaluation of a modified sleep set construction (no delay sets)
+- [x] Basic integration of POR and TAR: devise, prove, implement
+- [x] Implement lazy construction of program automaton
+- [x] Store interpolants & use for improved reduction (conditional POR)
+- [x] Optimized integration: devise, implement, prove
 - [ ] Finalize thesis
 
 ## Current Tasks
-- read background and related work, get a better understanding of underlying theory
-  - read & understand section 6 of Azadeh's paper
-- begin writing corresponding chapters (definitions)
-  - POR background
-- implementation:
-  - see which code can be shared between the classes and factor out
-  - run some tests to find common problems; then organize running of benchmarks
-  - new-state variant of reduction: implement search-and-construct variant
+- submit thesis
+- thesis presentation
+- code cleanup & documentation; merge into `dev`
+- overall evaluation of different concurrency approaches
 
 ## Ultimate
 ### Sleep Set Reduction
