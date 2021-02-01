@@ -8,7 +8,7 @@ Integrate Petri net-based Trace Abstraction Refinement with a form of Partial Or
 - Begin implementation:
   - branch `wip/dk/repeated-lipton`
   - create new CEGAR loop (derived from `CegarLoopForPetriNet`)
-  - extend Lipton reduction implementation to handle structure of refined nets
+  - extend Lipton reduction implementation to handle structure of refined nets, including using transitions in `CoenabledRelation`
 - [future] Consider conditional independence
   - determine possible usage of conditions (predicates)
   - extend implementation
