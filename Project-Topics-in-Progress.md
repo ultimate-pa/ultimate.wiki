@@ -1,3 +1,8 @@
+## Repeated Lipton Reduction in Trace Abstraction Refinement
+Contact: [Dominik](http://swt.informatik.uni-freiburg.de/staff/klumpp)
+
+[[Link to project page|Repeated-Lipton-Reduction-in-Trace-Abstraction-Refinement]]
+
 ## Sleep Set POR in Trace Abstraction Refinement
 Contact: [Dominik](http://swt.informatik.uni-freiburg.de/staff/klumpp)
 
