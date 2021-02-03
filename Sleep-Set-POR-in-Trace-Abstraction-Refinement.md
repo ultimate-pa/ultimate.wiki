@@ -13,10 +13,9 @@ Integrate Trace Abstraction Refinement (TAR) with a form of Partial Order Reduct
 - [x] Implement lazy construction of program automaton
 - [x] Store interpolants & use for improved reduction (conditional POR)
 - [x] Optimized integration: devise, implement, prove
-- [ ] Finalize thesis
+- [x] Finalize thesis
 
 ## Current Tasks
-- submit thesis
 - thesis presentation
 - code cleanup & documentation; merge into `dev`
 - overall evaluation of different concurrency approaches
