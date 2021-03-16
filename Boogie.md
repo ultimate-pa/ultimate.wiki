@@ -25,6 +25,7 @@ If a function `func` has the attribute `{:overapproximation "bar"}` our model ch
 
 If a function `func` has the attribute `{:indices k_1 k_2 ... k_n}` where each `k_i` is an `IntegerLiteral` the RCFGBuilder will translate `func` to an SMT function that has the indices `k_1 k_2 ... k_n`.
 
+If a function `func` has the attribute `{:const_array}`, the RCFGBuilder will replace all calls to that function with a built-in SMT function that creates constant array.  The function `func` must take one argument of some boogie type `T` and must return a Boogie array type `[...]T`. For an example, see [ConstArray.bpl](https://github.com/ultimate-pa/ultimate/blob/dev/trunk/examples/programs/regression/bpl/toolDirectives/ConstArray.bpl).
 
 If a function `func` has the attribute `{:smtdefined "<term>"}`, the RCFGBuilder will replace all calls to that function with an inlining of the SMT term `<term>`. The user has to take care that the parameter and return types and the parameter names of the Boogie function definition match the sort of the term and the free variables of the term. If one of the types is a ``struct`` type, one can use the `:expand_struct` attribute. For an example, see [StructFunctionAttributesTest.bpl](https://github.com/ultimate-pa/ultimate/blob/dev/trunk/examples/BoogiePL/structexpander/StructFunctionAttributesTest.bpl).
 
