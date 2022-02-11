@@ -11,35 +11,23 @@ You can install them via the Eclipse Marketplace (`Help` -> `Eclipse Marketplace
 
 You have to restart Eclipse afterward.
 SonarLint synchronizes its rules with our SonarQube server.
-Checkstyle and FindBugs use local rules, so reports might not always be accurately mirrored with out servers.
+Checkstyle and FindBugs use local rules, so reports might not always be accurately mirrored without servers.
 In most cases, the reports should still be valid.
 
 Below are our configuration suggestions.
 
 ## SonarLint
-Instructions for SonarLint for Eclipse 4.1, March 2019. 
+Instructions for SonarLint for Eclipse 4.1, March 2019.
 
 ### Server configuration
 * Go to `Window` -> `Show View` -> `Other...`, type `SonarLint Bindings`, and select it.
-* Find the new _SonarLint Bindings_ view in your workspace and select `Connect to a SonarQube server...` (only displayed when you did not already connect to some server. Alternatively you can right click inside the _SonarLint Bindings_ view and select `New Server connection...`).
+* Find the new _SonarLint Bindings_ view in your workspace and select `Connect to a SonarQube server...` (only displayed when you did not already connect to some server. Alternatively you can right-click inside the _SonarLint Bindings_ view and select `New Server connection...`).
 * Select _SonarQube_.
-* Use the following URL: `https://monteverdi.informatik.uni-freiburg.de/sonar`.
-* Select _Username + Password_.
+* Use the following URL: `https://sonar.sopranium.de`.
+* Select _Username + Password_ (or generate a personal token if you have an SSO account).
   * Username: `ultimate`
   * Password: `ultimate`
-* Keep the connection name `monteverdi.informatik.uni-freiburg.de`.
-
-<!---
-Old configuration:
-* Add a new connection: (Note: The names have changed with SonarLint v3.1 and the setup currently does not work with v3.2)
-  * URL: `https://monteverdi.informatik.uni-freiburg.de/sonar`
-  * Username / Token: `<blank>`
-  * Password: `<blank>`
-  * Organization: `<blank>`
-  * Name: `monteverdi`
-* Test the connection (it should work if https://monteverdi.informatik.uni-freiburg.de/sonar is reachable).
-* If the connection is rejected due to missing username and/or password, use the dummy Sonar login:
--->
+* Keep the connection name `sonar.sopranium.de`.
 
 ### Project binding configuration
 * In the Project Explorer view or Package Explorer view, mark the projects you want to work with.
@@ -49,7 +37,7 @@ Old configuration:
   * Unmark non-Java projects like Servers, `BA_*`, `Web*`.
   * Unmark all test projects (end in `Test`).
 * Right-click on the marked projects and select `SonarLint` -> `Bind to SonarQube or SonarCloud...`.
-  * Keep the pre-selected server `monteverdi.informatik.uni-freiburg.de` and click `Next >`
+  * Keep the pre-selected server `sonar.sopranium.de` and click `Next >`
   * Enter `de.uni_freiburg.informatik.ultimate:mavenparent` and click `Finish`.
 
 <!-- INSTRUCTIONS FOR OLD PLUG-IN:
@@ -86,7 +74,7 @@ See the [description below](#eclipse-settings) for how to set shortcut keys - th
 ### Ignoring a SonarLint rule
 In certain cases, it may be necessary to tell SonarLint that it should ignore a rule because it is justified in this particular case.
 You can use the annotation `@SuppressWarnings("<ruleid>")` or `@SuppressWarnings({"<ruleid1>", "<ruleid2>",...})` for this purpose.
-The suppressed warning will still show up as violation of rule _S1309_, but this rule has just information level and serves as reminder for all the places were warnings were ignored.
+The suppressed warning will still show up as violation of rule _S1309_, but this rule has just information level and serves as reminder for all the places where warnings were ignored.
 
 Eclipse will per default also issue a warning about an unknown warning type.
 To configure Eclipse to ignore those unknown warning types, go to `Window` -> `Preferences` -> `Java` -> `Compiler` -> `Errors/Warnings` -> `Annotations` and change `Unhandled token in '@SuppressWarnings'` from _Warning_ to _Ignore_.

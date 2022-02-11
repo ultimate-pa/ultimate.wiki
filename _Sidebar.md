@@ -12,7 +12,7 @@
   * [[Overview|Build/Overview]]
   * [[Run JUnit tests from the command line with Maven|Build/RunMavenTests]]
   * [[Coding Conventions|CodingConvention]]
-  * [Jenkins](https://monteverdi.informatik.uni-freiburg.de/ci/) and [Sonar](https://monteverdi.informatik.uni-freiburg.de/sonar/)
+  * [Jenkins](https://jenkins.sopranium.de/job/Ultimate/) and [Sonar](https://sonar.sopranium.de/dashboard?id=de.uni_freiburg.informatik.ultimate%3Amavenparent)
 * **Documentation**
   * [[Build and usage|Usage]]
   * [[Most important settings|Settings]]

@@ -67,7 +67,7 @@ You run the test suite by opening this file in Eclipse and selecting "Run As > J
 Do not forget to set the enable assertions (`-ea`) parameter for the Java virtual machine.
 
 ### Automatic tests
-Every night we run all `.ats` files that are in the `trunk/examples/Automata/regression/` subfolder. You can see the [results online](https://monteverdi.informatik.uni-freiburg.de/ci/job/Ultimate%20Nightly/lastBuild/testReport/). Furthermore you can see the [line coverage of your tests](https://monteverdi.informatik.uni-freiburg.de/sonar/code?id=de.uni_freiburg.informatik.ultimate%3Amavenparent&selected=de.uni_freiburg.informatik.ultimate%3Ade.uni_freiburg.informatik.ultimate.lib.automata).
+Every night we run all `.ats` files that are in the `trunk/examples/Automata/regression/` subfolder. You can see the [results online](https://jenkins.sopranium.de/job/Ultimate/job/Ultimate%20Nightly/job/dev/lastCompletedBuild/testReport/). Furthermore you can see the [line coverage of your tests](https://sonar.sopranium.de/component_measures?id=de.uni_freiburg.informatik.ultimate%3Amavenparent&metric=coverage&selected=de.uni_freiburg.informatik.ultimate%3Amavenparent%3ALibrary-Automata&view=list).
 
 
 ## Run benchmarks on multiple files
