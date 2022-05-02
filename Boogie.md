@@ -17,7 +17,7 @@ _Example_: See [atomic.bpl](https://github.com/ultimate-pa/ultimate/blob/dev/tru
 * Each quantifier introduces its own scope. In Section 4.4 the Boogie specification says: 
   > The bound variables among the IdsType ’s must be distinct and must be different from local variables, parameters, and other bound variables in scope (but they may have the same names as constants and global variables).
 
-We omit this restriction and assume that each quantifier starts a new scope in which variables that have the same name as quantified variables are shadowed.
+  We omit this restriction and assume that each quantifier starts a new scope in which variables that have the same name as quantified variables are shadowed.
 * Our concurrency extensions are documented [here](https://github.com/ultimate-pa/ultimate/wiki/ConcurrentBoogieAndPthreads).
 
 ## Attribute-defined directives
