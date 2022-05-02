@@ -13,6 +13,7 @@ _Limitations of our implementation_: The code that occurs inside an atomic state
 _Example_: See [atomic.bpl](https://github.com/ultimate-pa/ultimate/blob/dev/trunk/examples/concurrent/concurrentBoogie/atomic.bpl)
 * Each quantifier introduces its own scope. In Section 4.4 the Boogie specification says: > _The bound variables among the IdsType ’s must be distinct and must be different from local variables, parameters, and other bound variables in scope (but they may have the same names as constants and global variables)._
 We omit this restriction and assume that each quantifier starts a new scope in which variables that have the same name as quantified variables are shadowed.
+* Our concurrency extensions are documented [here](https://github.com/ultimate-pa/ultimate/wiki/ConcurrentBoogieAndPthreads).
 
 ## Attribute-defined directives
 If a function `func` has the attribute `{:inline true}` the BoogiePreprocessor will inline this function (in case the function has a body).
