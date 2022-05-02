@@ -15,7 +15,8 @@ _Semantics_: (yet to be defined in the terminology of Boogie) The atomic stateme
 _Limitations of our implementation_: The code that occurs inside an atomic statement must not contain branches. Currently, only the following is allowed: Assume statements, Assignment statements, Havoc statements, Gotos whose target is a single label and this label is the successor of the Goto, and Calls to procedures that neither have an implementation nor a non-free requires clause. <br />
 _Example_: See [atomic.bpl](https://github.com/ultimate-pa/ultimate/blob/dev/trunk/examples/concurrent/concurrentBoogie/atomic.bpl)
 * Each quantifier introduces its own scope. In Section 4.4 the Boogie specification says: 
-  > _The bound variables among the IdsType ’s must be distinct and must be different from local variables, parameters, and other bound variables in scope (but they may have the same names as constants and global variables)._
+  > The bound variables among the IdsType ’s must be distinct and must be different from local variables, parameters, and other bound variables in scope (but they may have the same names as constants and global variables).
+
 We omit this restriction and assume that each quantifier starts a new scope in which variables that have the same name as quantified variables are shadowed.
 * Our concurrency extensions are documented [here](https://github.com/ultimate-pa/ultimate/wiki/ConcurrentBoogieAndPthreads).
 
