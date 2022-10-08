@@ -1,9 +1,16 @@
 ## Deviations 
 We deviate from the [original Boogie specification](http://research.microsoft.com/en-us/um/people/leino/papers/krml178.pdf) as follows.
 * We extended Boogie by structs (see Markus Lindemann master thesis, or an [example that illustrates the extension](https://github.com/ultimate-pa/ultimate/blob/dev/trunk/examples/programs/regression/bpl/interprocedural/Struct01.bpl)).
-* We extended Boogie by reals (according to the extension [proposed by Rustan](http://boogie.codeplex.com/discussions/397357))
 * According to the Boogie specification the operators for division `/` and modulo `%` do not have a meaning. We use a fixed semantics, namely the euclidean division (as used in SMT-LIB2)
 * If the program has a procedure with the identifier `ULTIMATE.start`, Ultimate will only consider program executions that start in this procedure.
+* Each quantifier introduces its own scope. In Section 4.4 the Boogie specification says: 
+  > The bound variables among the IdsType ’s must be distinct and must be different from local variables, parameters, and other bound variables in scope (but they may have the same names as constants and global variables).
+
+  We omit this restriction and assume that each quantifier starts a new scope in which variables that have the same name as quantified variables are shadowed.
+
+
+## Extensions
+* We extended Boogie by reals (according to the extension [proposed by Rustan](http://boogie.codeplex.com/discussions/397357))
 * We allow attributes on call statements, i.e., ``call {:some_id "some_string"} bar();`` is a valid call statement. 
 * We extended Boogie by an `atomic` statement. This extension is yet (2018-12-03) tentative. <br />
 _Motivation_: We want to allow a programmer to specify that several statements are executed in one step. This is relevant for the following applications.
@@ -14,11 +21,8 @@ _Syntax_: `atomic { <stmt> }` where `<stmt>` is a statement (which can be a comp
 _Semantics_: (yet to be defined in the terminology of Boogie) The atomic statement may only contain code that does not allow infinite executions (no loops) The code inside an atomic statement is executed in one step. <br />
 _Limitations of our implementation_: The code that occurs inside an atomic statement must not contain branches. Currently, only the following is allowed: Assume statements, Assignment statements, Havoc statements, Gotos whose target is a single label and this label is the successor of the Goto, and Calls to procedures that neither have an implementation nor a non-free requires clause. <br />
 _Example_: See [atomic.bpl](https://github.com/ultimate-pa/ultimate/blob/dev/trunk/examples/concurrent/bpl/regression/atomic.bpl)
-* Each quantifier introduces its own scope. In Section 4.4 the Boogie specification says: 
-  > The bound variables among the IdsType ’s must be distinct and must be different from local variables, parameters, and other bound variables in scope (but they may have the same names as constants and global variables).
+* We introduced a `fork` statement and a `join` statement to allow a concurrent execution of code and dynamic thread creation. This extension is documented [here](https://github.com/ultimate-pa/ultimate/wiki/ConcurrentBoogieAndPthreads).
 
-  We omit this restriction and assume that each quantifier starts a new scope in which variables that have the same name as quantified variables are shadowed.
-* Our concurrency extensions are documented [here](https://github.com/ultimate-pa/ultimate/wiki/ConcurrentBoogieAndPthreads).
 
 ## Attribute-defined directives
 If a function `func` has the attribute `{:inline true}` the BoogiePreprocessor will inline this function (in case the function has a body).
