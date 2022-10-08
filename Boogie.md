@@ -64,6 +64,6 @@ function { :smtdefined "(/ (to_real n) (to_real d))" } foo.v(n : int, d : int) r
 If you use nested struct types, you have to specify the fully expanded field id, e.g. ``n.x1.x2``.  
 
 ### LTL specifications
-* If the program contains a statement of the form `assume { :ltl_step } true`, then all statements between two `assume { :ltl_step } true` statements of each execution will be considered as one step. Furthermore, the statements between the beginning of an execution and the first `assume { :ltl_step } true` and the statements between the last `assume { :ltl_step } true` and the end of an execution will be considered as one step.
+* If the program contains a statement of the form `assume { :ltl_step } true`, then all statements between two `assume { :ltl_step } true` statements of each execution will be considered as one step. Furthermore, the statements between the beginning of an execution and the first `assume { :ltl_step } true` will be considered as one step.
 * It is not allowed to use the attribute `ltl_step` for other statements than `assume true`.
 * If the program does not contain any statement of the form `assume { :ltl_step } true`, then every statement in the result of the BoogiePreprocessor will be considered as one step. Hence, the semantics can only be understood by people that know the internal details of the BoogiePreprocessor. We recommend to use only LTL formulas without the next step operator or to use `assume { :ltl_step } true` statements.
