@@ -11,6 +11,7 @@ We deviate from the [original Boogie specification](http://research.microsoft.co
 
 ## Extensions
 * We extended Boogie by reals (according to the extension [proposed by Rustan](http://boogie.codeplex.com/discussions/397357))
+* We extended by Boogie by structs. (*TODO* documentation needed) A struct is syntactic sugar for a list of variables. The BoogiePreprocessor will replace the struct by the list of variables.
 * We allow attributes on call statements, i.e., ``call {:some_id "some_string"} bar();`` is a valid call statement. 
 * We extended Boogie by an `atomic` statement. This extension is yet (2018-12-03) tentative. <br />
 _Motivation_: We want to allow a programmer to specify that several statements are executed in one step. This is relevant for the following applications.
