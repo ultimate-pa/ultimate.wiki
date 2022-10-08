@@ -25,14 +25,17 @@ _Example_: See [atomic.bpl](https://github.com/ultimate-pa/ultimate/blob/dev/tru
 * We introduced a `fork` statement and a `join` statement to allow a concurrent execution of code and dynamic thread creation. This extension is documented [here](https://github.com/ultimate-pa/ultimate/wiki/ConcurrentBoogieAndPthreads).
 
 
-## Attribute-defined directives
-If a function `func` has the attribute `{:inline true}` the BoogiePreprocessor will inline this function (in case the function has a body).
+## Semantics of attributes
+### Attribute-defined directives
+* If a function `func` has the attribute `{:inline true}` the BoogiePreprocessor will inline this function (in case the function has a body).
 
+* If a function `func` has the attribute `{:overapproximation "bar"}` our model checkers will never output a counterexample that contains `func`. Instead our model checkers will say unknown and will say that an overapproximation of `bar` is the reason for saying unknown.
+
+### Using SMT-LIB semantics for functions
 If a function `func` has the attribute `{:builtin "foo"}` the RCFGBuilder will
   * assume that the SMT-LIB logic that the user selected has a function `foo`
   * translate the function `func` to an SMT function with the name `foo`.
 
-If a function `func` has the attribute `{:overapproximation "bar"}` our model checkers will never output a counterexample that contains `func`. Instead our model checkers might say unknown and that an overapproximation of `bar` is the reason for saying unknown.
 
 If a function `func` has the attribute `{:indices k_1 k_2 ... k_n}` where each `k_i` is an `IntegerLiteral` the RCFGBuilder will translate `func` to an SMT function that has the indices `k_1 k_2 ... k_n`.
 
