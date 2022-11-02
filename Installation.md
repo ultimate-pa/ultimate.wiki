@@ -6,7 +6,7 @@ This page explains how you setup a development environment for Ultimate. If you 
 ## Prerequisites 
 * [Eclipse IDE for RCP and RAP Developers 4.17 / 2020-09](https://www.eclipse.org/downloads/packages/release/2020-09/r/eclipse-ide-rcp-and-rap-developers) or later  
   **Note**: you need to use 4.17 or later because it is the earliest version that supports Java 11
-* Java JDK 11, 12, 13, 14 
+* Java JDK 11, 12, 13, 14  
   **Note**: Java JRE is not sufficient.  
   **Note**: Java < 11 and Java > 14 will not work.
 * **Optional**: [Maven >=3.6](http://maven.apache.org/download.cgi)  
