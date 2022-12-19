@@ -1,15 +1,31 @@
+## Computing Representative Automata for Maximal Causality Reduction
+Contact: [Dominik](http://swt.informatik.uni-freiburg.de/staff/klumpp)
+
+In this project, we built on previous work (see below) on integration of Trace Abstraction Refinement (a verification algorithm) with Maximal Causality Reduction (a technique to simplify analysis of concurrent programs). The goal was to improve the efficiency of the verification, by developing a suitable automata operation for Maximal Causality Reduction.
+
+## Statement Abstraction for POR
+Contact: [Dominik](http://swt.informatik.uni-freiburg.de/staff/klumpp)
+
+This project was focused on improving our partial order reduction, by implementing a method to abstract statements in a way that leads to more statements being independent (i.e., their execution order does not matter).
+
 ## Repeated Lipton Reduction in Trace Abstraction Refinement
 Contact: [Dominik](http://swt.informatik.uni-freiburg.de/staff/klumpp)
+
+The goal of this project was to generalize the Lipton reduction (or *Petri net large block encoding*, see below) already implemented in Ultimate to be applicable in more situations and achieve better reductions. Particularly, we integrated the reduction in one of our verification algorithms, applying it repeatedly in order to benefit from the partial verification work.
 
 [[Link to project page|Repeated-Lipton-Reduction-in-Trace-Abstraction-Refinement]]
 
 ## Sleep Set POR in Trace Abstraction Refinement
 Contact: [Dominik](http://swt.informatik.uni-freiburg.de/staff/klumpp)
 
+In this project, we integrated a form of partial order reduction into Ultimate. The goal was to be able to verify concurrent programs more efficiently, and even proving correctness of concurrent programs that we were unable to verify before. Together with subsequent work, this eventually resulted in a new verification tool, Ultimate GemCutter.
+
 [[Link to project page|Sleep-Set-POR-in-Trace-Abstraction-Refinement]]
 
 ## Owicki-Gries Proofs
 Contact: [Dominik](http://swt.informatik.uni-freiburg.de/staff/klumpp)
+
+In this project we investigated how proofs of program correctness produced by Ultimate could be translated to Owicki-Gries proofs, a well-known notion of correctness proofs for concurrent programs. Owicki-Gries proofs can be exponentially smaller than the proofs usually produced by Ultimate, and we tried different methods to produce small proofs if possible.
 
 [[Link to project page|Owicki-Gries-Proofs]]
 
