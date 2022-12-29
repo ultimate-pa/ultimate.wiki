@@ -8,6 +8,11 @@
 - ...
 
 ## Meetings
+### 2022-12-29
+- discussion of input requirements; formal definition of requirements on "threads" assignment (seems like simply an equivalence relation)
+- pseudocode, in particular processes and preference order
+- Ultimate setup
+
 ### 2022-12-19
 - why do equivalent words not always lead to the same states
 - ICFGs: interprocedural control flow graphs, i.e., control flow graphs with special edges for fork and join
@@ -16,9 +21,9 @@
 - Ultimate setup
 
 ## Current Tasks
+- improve input requirements (define formally), pseudocode
+- correctness: think of procedure contracts & invariants
 - look into Petri nets
-- first draft of input requirements
-- first draft of pseudocode for DPOR algorithm (`next(p)` / same process still as blackbox; consider: "membrane" property, preference order)
 
 ## Work Packages
 - [ ] Theoretic Foundation of DPOR
