@@ -8,6 +8,12 @@
 - ...
 
 ## Meetings
+### 2023-01-13
+- definition of "thread-equivalence" -- is it an equivalence, is it well-defined?
+- problems with disabling actions "of other processes"
+- one example where the algorithm seems to miss an equivalence class
+- possible procedure contracts
+
 ### 2022-12-29
 - discussion of input requirements; formal definition of requirements on "threads" assignment (seems like simply an equivalence relation)
 - pseudocode, in particular processes and preference order
@@ -21,8 +27,11 @@
 - Ultimate setup
 
 ## Current Tasks
-- improve input requirements (define formally), pseudocode
+- check failing example against proof of DPOR paper
 - correctness: think of procedure contracts & invariants
+- Dominik: read pseudocode with "seen" set
+
+- improve input requirements (define formally), pseudocode
 - look into Petri nets
 
 ## Work Packages
