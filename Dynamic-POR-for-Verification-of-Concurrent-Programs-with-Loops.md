@@ -8,6 +8,12 @@
 - ...
 
 ## Meetings
+### 2023-01-24
+- actions `f_a(q)` that need to be executed to enable another action `a` (replacement for `next(p)`) -- formal definition (similar to membranes)
+- membranes instead of `a_1...a_n \in L(A) -> a_1...a_n t \in L(A)`
+
+### 2023-01-19
+
 ### 2023-01-13
 - definition of "thread-equivalence" -- is it an equivalence, is it well-defined?
 - problems with disabling actions "of other processes"
@@ -27,12 +33,9 @@
 - Ultimate setup
 
 ## Current Tasks
-- check failing example against proof of DPOR paper
-- correctness: think of procedure contracts & invariants
-- Dominik: read pseudocode with "seen" set
-
-- improve input requirements (define formally), pseudocode
-- look into Petri nets
+- integrate "necessary enbling function" `f_a(q)` in algorithm
+- correctness: think of procedure contracts & invariants (using `f_a(q)`)
+- Eclipse setup
 
 ## Work Packages
 - [ ] Theoretic Foundation of DPOR
