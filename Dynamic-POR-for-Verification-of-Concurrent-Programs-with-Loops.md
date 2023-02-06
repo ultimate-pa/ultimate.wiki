@@ -8,6 +8,11 @@
 - ...
 
 ## Meetings
+### 2023-02-06
+- necessary spec for disabling relation
+- break down correctness proofs into smaller lemmas, using weakly `L`-persistent sets
+- project-specific Java version setting cause of Ultimate compilation failure?
+
 ### 2023-01-24
 - actions `f_a(q)` that need to be executed to enable another action `a` (replacement for `next(p)`) -- formal definition (similar to membranes)
 - membranes instead of `a_1...a_n \in L(A) -> a_1...a_n t \in L(A)`
