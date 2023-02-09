@@ -8,6 +8,13 @@
 - ...
 
 ## Meetings
+### 2023-02-09
+- Eclipse, again
+- contract for SetBacktrackingPoints; try the proof
+- for now: backtrack all conflicts, not only the latest (simplifies the proofs, may be necessary because we don't have processes)
+- variations on definition of L-persistent: prefixes of accepted words, perhaps minimal i
+- alternative definition of L-persistent: restrict M to letters in L
+
 ### 2023-02-06
 - necessary spec for disabling relation
 - break down correctness proofs into smaller lemmas, using weakly `L`-persistent sets
@@ -38,8 +45,9 @@
 - Ultimate setup
 
 ## Current Tasks
-- integrate "necessary enbling function" `f_a(q)` in algorithm
-- correctness: think of procedure contracts & invariants (using `f_a(q)`)
+- continue proof of SetBacktrackPoints
+- Dominik: sanity check for variations of L-persistent definition
+- try to come up with monotonic definition of persistent (any superset of a "persistent" set is also "persistent")
 - Eclipse setup
 
 ## Work Packages
