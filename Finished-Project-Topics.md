@@ -1,3 +1,8 @@
+## Quantifier Elimination for `div` and `mod`
+Contact: [Matthias](http://swt.informatik.uni-freiburg.de/staff/heizmann)
+Given a logical formula F, the task of *quantifier elimination* is to find a quantifier-free formula F' that is logically equivalent to F.
+
+
 ## Computing Representative Automata for Maximal Causality Reduction
 Contact: [Dominik](http://swt.informatik.uni-freiburg.de/staff/klumpp)
 
