@@ -1,6 +1,9 @@
 ## Quantifier Elimination for `div` and `mod`
 Contact: [Matthias](http://swt.informatik.uni-freiburg.de/staff/heizmann)
+
 Given a logical formula F, the task of *quantifier elimination* is to find a quantifier-free formula F' that is logically equivalent to F.
+Ultimate has difficulties to eliminate variables that occur inside a `div` or `mod` operation. For example if we have a formula of the form
+$\exists x. F[x \operatorname{mod} K]$ we transform this into the logically equivalent formula $\exists x,aux_{div},aux_{mod}.F[aux_{mod}]\land x=aux_{div}*K+aux_{mod}\land 0\leq aux_{mod}\< K$ and eliminate $x$ immediately via the DER technique. Unfortunately this transformation is not helpful if dividend of the `mod` operator is more complex, because then we cannot apply DER for x but introduced new quantified variables. In this project we consider a new elimination technique that can handle term of the form  $\exists x. F[a\cdot x +b \operatorname{mod} K]$.
 
 
 ## Computing Representative Automata for Maximal Causality Reduction
