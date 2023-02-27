@@ -2,16 +2,29 @@ This is not a list of elaborated project/thesis proposals. It is rather a list o
 
 For students of the University of Freiburg: Most of these topics can also result in a Bachelor Project, a Bachelor Thesis, a Master Laboratory, a Master Project, as well as a Master Thesis. If you are interested please contact us and we will discuss together how to adapt the topic accordingly.
 
-## Partial Order Reduction for Program Verification
+## Commutativity for Program Verification (*or:* Partial Order Reduction)
 Contact: [Dominik](http://swt.informatik.uni-freiburg.de/staff/klumpp)
 
-Partial Order Reduction (POR) is a technique used in the analysis of concurrent programs. Such programs have a gigantic number of different executions resulting from different scheduling between threads (so-called _interleavings_). POR aims to remove interleavings that are (in a certain sense) equivalent to already considered interleavings, and thus reduce the required analysis time.
-While POR has been applied extensively in model checking of finite-state systems, application in verification of infinite-state programs is relatively new. In this project, we aim to integrate different POR techniques into Ultimate and evaluate their effectiveness. An incomplete list of possible topic areas is given below.
+In a concurrent program, different possible schedulings of threads lead to a large number of different executions (so-called _interleavings_). To verify a program, we have to show that it behaves correctly for all interleavings.
+This can make automated verification very expensive or even impossible.
 
-- Conditional POR: There are different ways to use information derived during verification to improve POR.
-- Abstract POR: Abstractions of program statements allow for different (but not always better) POR reductions.
-- Different POR Algorithms: There are many different POR algorithms in the literature ("sleep sets", "ample sets", "stubborn sets", "persistent sets", "backtrack sets" / dynamic POR, Lipton reductions, ...), with different strengths. Application in our setting (infinite-state programs with loops) is not always straightforward.
-- Integration with Trace Abstraction Refinement: For different forms of POR, there are different ways to integrate them with our verification algorithm, Trace Abstraction Refinement.
+The key observation of _**commutativity**_ in this context is that for some statements, the order in which they are executed does not matter (e.g. for `x:=x+1` and `y:=5`, the order does not matter, but for `x:=x+1` and `x:=0` it may).
+If two interleavings differ only in the ordering of such "commuting" statements, they are *equivalent*, and it suffices to prove correctness for one of these interleavings.
+We investigate how this observation can be exploited by so-called *partial order reduction* (POR) algorithms, in order to verify programs faster, and even verify programs that could not be verified (at all) without commutativity.
+
+Projects in this area can either be more heavy on first-order logic and program semantics, or focus more on automata theory, or they can combine both aspects. An incomplete list of possible topic areas is given below.
+
+* **What does "commutativity" mean?** There are many possible definitions for this, which lead to different verification algorithms.
+  - *Conditional* commutativity uses information about the program derived from a separate analysis, or from the ongoing verification itself.
+  - *Abstract* commutativity focuses on a particular correctness proof of the program, and declares that statements commute if the order of their execution does not matter _for this proof_.
+  - *Stratified* commutativity combines multiple definitions of commutativity in a single analysis.
+* **How do I choose?** I.e., if two interleavings are equivalent, which one should I verify? The answer has a significant influence on how complex a correctness proof needs to be, and how efficiently our automata algorithms behave.
+* **How do I reduce?** Programs typically have infinitely many interleavings, which we represent with finite automata. In order to remove redundant interleavings, there exist many POR algorithms, with different strengths and limitations. Implementing more of these algorithms (and adapting them to our automata-based setting) can speed up the verification.
+
+**Literature:** The following papers describe our research in this area. Feel free to take a look :)
+* [_Ultimate GemCutter and the Axes of Generalization_](https://link.springer.com/chapter/10.1007/978-3-030-99527-0_35) (2022): A short, high-level introduction to our verification tool
+* [_Sound Sequentialization for Concurrent Program Verification_](https://dl.acm.org/doi/10.1145/3519939.3523727) (2022): A more-detailed description of the underlying theory, and two POR algorithms we use
+* [_Stratified Commutativity in Verification Algorithms for Concurrent Programs_](https://dl.acm.org/doi/10.1145/3571242) (2023): A discussion of abstract and stratified commutativity, and a new POR algorithm for stratification
 
 ## Petri nets as language acceptors
 Contact: [Matthias](https://github.com/Heizmann)
