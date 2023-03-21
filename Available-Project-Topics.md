@@ -2,6 +2,15 @@ This is not a list of elaborated project/thesis proposals. It is rather a list o
 
 For students of the University of Freiburg: Most of these topics can also result in a Bachelor Project, a Bachelor Thesis, a Master Laboratory, a Master Project, as well as a Master Thesis. If you are interested please contact us and we will discuss together how to adapt the topic accordingly.
 
+## Implement more abstract domains in SIFA
+Contact: [Frank](https://swt.informatik.uni-freiburg.de/staff/schuessele)
+
+[Abstract Interpretation](https://en.wikipedia.org/wiki/Abstract_interpretation) is a known technique to abstract the behavior of a program. There are different abstract domains that specify *how* to abstract. Abstract interpretation is already implemented in ULTIMATE with various domains.
+
+However, there exists also a similar approach that is implemented in ULTIMATE called [SIFA](https://link.springer.com/chapter/10.1007/978-3-030-45237-7_32) (Symbolic Interpretation with Fluid Abstractions). SIFA is based on the ideas of abstract interpretation (i.e. abstracts a programs), but it works slightly different and has proven to be more modular and precise. Therefore the functionality of the abstract domains slightly differs between SIFA and abstract interpretation.
+
+The goal of this project is to implement new abstract domains in the SIFA framework of ULTIMATE.
+
 ## Commutativity for Program Verification (*or:* Partial Order Reduction)
 Contact: [Dominik](http://swt.informatik.uni-freiburg.de/staff/klumpp)
 
