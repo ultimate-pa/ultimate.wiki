@@ -27,7 +27,7 @@ Projects in this area can either be more heavy on first-order logic and program 
 * [_Stratified Commutativity in Verification Algorithms for Concurrent Programs_](https://dl.acm.org/doi/10.1145/3571242) (2023): A discussion of abstract and stratified commutativity, and a new POR algorithm for stratification
 
 ## Petri nets as language acceptors
-Contact: [Matthias](https://github.com/Heizmann)
+Contact: [Matthias](https://github.com/Heizmann) / [Frank](https://swt.informatik.uni-freiburg.de/staff/schuessele)
 
 In Ultimate we use [bounded Petri nets a acceptors of regular languages](https://ultimate.informatik.uni-freiburg.de/?ui=int&tool=automata_library&task=automataScript&sample=151597609).
 For an introduction you can have a look at the [Petri net seminar slides](https://swt.informatik.uni-freiburg.de/teaching/WS2015-16/AutomataTheory/resolveuid/099ef66f9473f329585cdec4a835b85c) of Nico Bühler from the [2015/16 Automata theory seminar](https://swt.informatik.uni-freiburg.de/teaching/WS2015-16/AutomataTheory).
@@ -35,8 +35,7 @@ Petri nets are very efficient on languages that occur while [verifying concurren
 There are several topics available. The following list could (in principle) be extended by every Petri net operation that is not yet supported.
 * Petri net minimization
 * Fold the finite prefix of an branching process back to a Petri net.
-* On-demand construction of a difference.
-* Petri net with Büchi acceptance condition.
+* Optimizations of various operations (emptiness, difference, ...)
 
 ## Automata Based Regression Verification
 Contact: [Matthias](https://github.com/Heizmann)
