@@ -2,6 +2,22 @@ This is not a list of elaborated project/thesis proposals. It is rather a list o
 
 For students of the University of Freiburg: Most of these topics can also result in a Bachelor Project, a Bachelor Thesis, a Master Laboratory, a Master Project, as well as a Master Thesis. If you are interested please contact us and we will discuss together how to adapt the topic accordingly.
 
+## Formal Correctness Certificates from Automated Verification
+Contact: [Dominik](http://swt.informatik.uni-freiburg.de/staff/klumpp)
+
+Ultimate implements different algorithms for automated program verification.
+These _**algorithms**_ are proven to be theoretically sound, i.e., if they declare that a program is correct, then the program is truly correct.
+However, like any large software project, the _**implementation**_ of these algorithms in Ultimate sometimes contains bugs. As a result, Ultimate might declare that a program is correct when it is actually incorrect.
+In order for us to truly trust a verification result, Ultimate should be able to output a detailed, formal proof of correctness (or _certificate_) that can be automatically checked by an independent tool.
+
+In this project, we will take some first steps towards this goal.
+We will take Ultimate's internal notion of a proof (called a _Floyd/Hoare annotation_)
+and use it to produce proof scripts for the the interactive proof assistant [coq](https://coq.inria.fr/).
+With these scripts, coq should be able to prove that a Floyd/Hoare annotation produced by Ultimate actually shows that the given program is correct.
+To control the complexity, we will for now focus on a class of simple programs (e.g. no concurrency, no recursion, no pointers).
+
+*Note:* Some previous knowledge of coq or a related system (Isabelle, Agda, Lean) will be helpful for this project. If you have not seen such tools before, you should be willing to invest some time to acquaint yourself with interactive proof assistants.
+
 ## Implement more abstract domains in SIFA
 Contact: [Frank](https://swt.informatik.uni-freiburg.de/staff/schuessele)
 
