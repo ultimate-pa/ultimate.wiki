@@ -7,7 +7,7 @@ Contact: [Dominik](http://swt.informatik.uni-freiburg.de/staff/klumpp)
 
 When we have verified a program, we would like to produce some kind of _proof artifact_ that shows that the program is indeed correct. Such a proof should be easily checkable. This can be helpful within our tool (it can help us to find bugs in our verifier), and we can also output such proofs in a machine-readable format understood by other tools.
 
-For concurrent programs, a useful proof format are so-called _Owicki-Gries proofs_ (after Susan B. Owicki and David Gries). However, a naive translation from our own data structures to Owicki-Gries proofs produces exponentially large proof artifacts. This defeats the purpose, as checking such large proofs is very expensive. A previous MSc thesis has developed a better algorithm which should often be able to produce small proofs, but this algorithm has not yet been implemented.
+For concurrent programs, a useful proof format are so-called _Owicki-Gries proofs_ (after Susan S. Owicki and David Gries). However, a naive translation from our own data structures to Owicki-Gries proofs produces exponentially large proof artifacts. This defeats the purpose, as checking such large proofs is very expensive. A previous MSc thesis has developed a better algorithm which should often be able to produce small proofs, but this algorithm has not yet been implemented.
 
 In this project, we will implement this algorithm. Depending on the scope of the project, we may also improve the algorithm, add further optimizations, or output the computed Owicki-Gries proof in a format that can be checked by other tools.
 
