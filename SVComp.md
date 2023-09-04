@@ -18,7 +18,7 @@ In the official SVComp benchmark repository, there are different sets of benchma
 
 3. Add the remote from where to pull later
     ```bash
-    git remote add origin https://github.com/sosy-lab/sv-benchmarks
+    git remote add origin https://gitlab.com/sosy-lab/benchmarking/sv-benchmarks.git
     ```
 
 4. In order to conserve space on the hard disk, only the c/ directory is going to be checked out. Therefore, it is necessary to tell git to perform a sparse checkout later
@@ -29,7 +29,7 @@ In the official SVComp benchmark repository, there are different sets of benchma
 
 5. Pull the repository without the history
     ```bash
-    git pull origin master --depth=1
+    git pull origin main --depth=1
     ```
 
 After that, the repository should be pulled, while only the c/ directory is being checked out. The space that is being used up should be somewhere around 5 GB.
