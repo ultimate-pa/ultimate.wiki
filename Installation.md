@@ -4,7 +4,7 @@ This page explains how you setup a development environment for Ultimate. If you 
 **[Migration from Java 8 to Java 11](#migration-from-java-8-to-java-11)**
 
 ## Prerequisites 
-* [Eclipse IDE for RCP and RAP Developers 4.17 / 2020-09](https://www.eclipse.org/downloads/packages/release/2020-09/r/eclipse-ide-rcp-and-rap-developers) or later  
+* Eclipse IDE for RCP and RAP Developers (recommended version [2022-12](https://www.eclipse.org/downloads/packages/release/2022-12/r/eclipse-ide-rcp-and-rap-developers), there are some issues with newer versions)  
   **Note**: you need to use 4.17 or later because it is the earliest version that supports Java 11
 * Java JDK 11, 12, 13, 14  
   **Note**: Java JRE is not sufficient.  
@@ -26,6 +26,10 @@ This page explains how you setup a development environment for Ultimate. If you 
   * Open the dialog `Window` -> `Preferences` -> `Ant` -> `Runtime`.
   * Go to the tab `Properties` and add the following property if it is not already there (<name>:=<value>):
     * `workspacedir`:=`${workspace_loc}`
+* Select the correct Java Version
+  * Expand `Window` -> `Preferences` -> `Java`
+  * In the section `Installed JREs`: Add the path of your own Java (JDK) Installation (and not the one included in Eclipse) and select it.
+  * In the section `Compiler`: Set the `Compiler compliance level` to `11`
 * Import all Ultimate plugins
   * Choose `File` -> `Import` -> `General` -> `Existing Projects into Workspace`.
   * In `Select root directory`, use the directory ``<ULTIMATE>/trunk/source``. In `Projects`, a list of available projects should appear.
