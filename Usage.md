@@ -8,12 +8,12 @@ If you really need to build Ultimate, use the instructions here.
 If you have any questions, do not hesitate and open an issue or write a mail to one of the tool authors.
 
 ## Building Ultimate
-Ultimate can be build on Windows and Linux with the same build process. MacOS should work, but has currently no build support. If you really need a macOS version, contact [Daniel](https://github.com/danieldietsch). 
+Ultimate can be build on Windows and Linux with the same build process. MacOS should work, but has currently no build support. If you really need a macOS version, contact [Daniel](https://github.com/danieldietsch).
 
-Note that for most purposes, you also need binaries of CVC4, Mathsat and Z3 in your path.  
+Ultimate ships with binaries of several SMT solvers. To make sure that they can be used successfully, make sure that the directory `releasescripts/default/adds` is on your `PATH` when running Ultimate.
 
 ### Build Prerequisites 
- * Java JDK (1.8) - note: Java JRE is not sufficient
+ * Java JDK (11) - note: Java JRE is not sufficient
  * [Maven (>3.0)](http://maven.apache.org/download.cgi)
  * A bash shell (Windows 10 provides one with WSL/LXSS, but you can also use Cygwin)
  * zip (for creation of zip archives to work, not necessary for build itself)
