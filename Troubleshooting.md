@@ -93,3 +93,22 @@ While we suggest to create a new workspace, it is possible (confirmed under Wind
 * Do a clean build as usual.
 * You need to create new run configurations (or you find out how to adapt the old ones).
 
+## Toolchain selection failed, aborting...
+If you use the GUI and you get `No toolchain found. Toolchain selection failed, aborting...` after successfully selecting a toolchain there might be a problem with different Java versions. Make sure that your runtime environment and the selected JRE (for compiling) are similar (in fact same Java version should be sufficient).
+The error message in the Eclipse console has the following stacktrace.
+```
+java.lang.ExceptionInInitializerError
+at
+com.sun.xml.bind.v2.runtime.reflect.opt.AccessorInjector.prepare(AccessorInjector.java:79)
+at
+com.sun.xml.bind.v2.runtime.reflect.opt.OptimizedAccessorFactory.get(OptimizedAccessorFactory.java:165)
+at
+com.sun.xml.bind.v2.runtime.reflect.Accessor$FieldReflection.optimize(Accessor.java:256)
+at
+com.sun.xml.bind.v2.runtime.property.SingleElementLeafProperty.<init>(SingleElementLeafProperty.java:81)
+at
+java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native
+Method)
+at
+java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+```
