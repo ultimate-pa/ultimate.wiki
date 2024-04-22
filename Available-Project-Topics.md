@@ -7,10 +7,12 @@ Contact: [Dominik](http://swt.informatik.uni-freiburg.de/staff/klumpp)
 
 When we have verified a program, we would like to produce some kind of _proof artifact_ that shows that the program is indeed correct. Such a proof should be easily checkable. This can be helpful within our tool (it can help us to find bugs in our verifier), and we can also output such proofs in a machine-readable format understood by other tools.
 
-For concurrent programs, a useful proof format are so-called _Owicki-Gries proofs_ (named after Susan Owicki and David Gries). However, a naive translation from our own data structures to Owicki-Gries proofs produces exponentially large proof artifacts. This defeats the purpose, as checking such large proofs is very expensive. A previous MSc thesis has developed a better algorithm which should often be able to produce small proofs, but this algorithm has not yet been implemented.
+For concurrent programs, a useful proof format are so-called _Owicki-Gries proofs_ (named after Susan Owicki and David Gries). However, a naive translation from our own data structures to Owicki-Gries proofs produces exponentially large proof artifacts. This defeats the purpose, as checking such large proofs is very expensive.
 
-In this project, we will implement this algorithm. Depending on the scope of the project, we may also improve the algorithm, add further optimizations, or output the computed Owicki-Gries proof in a format that can be checked by other tools.
-
+In this project, we will work with algorithms that aim to produce smaller proofs. This may take several forms:
+- In previous projects and theses, we have developed a first algorithm. Yet, the generated proofs often contain unnecessary conjuncts. We will modify the construction such that the formulas in the proof of a thread do not include conjuncts that are only relevant for other threads.
+- We will define and implement simplification rules that, given an Owicki-Gries proof, detect redundant parts of the proof and remove them to produce a smaller but still correct proof.
+- In a common use case, we do not need a full proof but we want to output proof _hints_, which another tool can use to confirm the program correctness. This sometimes requires special "simplifications" which preserve the correctness (and usefulness) of proof hints, though the result may no longer be a full proof.
 
 ## Formal Correctness Certificates from Automated Verification
 Contact: [Dominik](http://swt.informatik.uni-freiburg.de/staff/klumpp)
