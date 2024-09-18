@@ -1,5 +1,5 @@
 # Run SVComp Benchmarks
-Ultimate allows the user to run benchmarks provided by the Software Verification Competition (SVComp). This page will explain how to check out the benchmarks from their official repository (https://github.com/sosy-lab/sv-benchmarks) and how to use Ultimate to verify the benchmarks.
+Ultimate allows the user to run benchmarks provided by the Software Verification Competition (SVComp). This page will explain how to check out the benchmarks from their official repository (https://gitlab.com/sosy-lab/benchmarking/sv-benchmarks) and how to use Ultimate to verify the benchmarks.
 
 ## Checking out the Repository and Creating the Necessary Links
 In the official SVComp benchmark repository, there are different sets of benchmarks that can be used for different purposes. This guide only focuses on the benchmarks written in C.
