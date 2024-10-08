@@ -1,1 +1,1 @@
-See [trunk/source/Website/html/ultimate.html](https://github.com/ultimate-pa/ultimate/blob/dev/trunk/source/Website/html/ultimate.html)
+See https://ultimate-pa.org/developers/
