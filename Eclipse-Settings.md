@@ -114,14 +114,6 @@ Go to `Window` -> `Preferences` -> `Java` -> `FindBugs`
 
 # Eclipse settings
 
-<!-- Keep this one the first item as it is referenced on the installation page -->
-* Eclipse creates its own .gitignore files per project by default.
-  Since we use a global .gitignore file for Ultimate in the root directory of the repository, those generated .gitignore files might interfere with our global ignores if they are accidentally pushed.
-  Go to `Window` -> `Preferences` -> `Team` -> `Git` -> `Projects` and uncheck _Automatically ignore derived resources by adding them to .gitignore_.
-
-* You may want to deactivate automatic building.
-  This option is found under `Project` -> _Build Automatically_.
-
 * Use the _Package Explorer_ instead of the _Project Explorer_.
   It allows you to select all projects at once and refresh (Ctrl+A, F5) even if you have closed projects in the selection.
   You find it under `Window` -> `Show View`.
@@ -143,22 +135,10 @@ Go to `Window` -> `Preferences` -> `Java` -> `FindBugs`
   Under Linux this file is usually situated in _/usr/lib/jvm/java-1.8.0-openjdk-***/_.
   Eclipse may automatically find the file.
 
-* Eclipse supports automatic code formatting.
-  If you want to use it, we recommend to use [this code formatter template](https://github.com/ultimate-pa/ultimate/blob/dev/releaseScripts/coding-conventions/eclipse-java-formatter.xml) to avoid reformatting all the code in a different style.
-  For setting up the formatter, go to `Window` -> `Preferences` -> `Java` -> `Code Style` -> `Formatter`, click _Import_, and choose the file.
-  You can then format the currently opened source file through `Source` -> _Format_ or by using the shortcut key Ctrl+Shift+F.
-
 * To speed up the start, you can deactivate plugins in `Window` -> `Preferences` -> `General` -> `Startup & Shutdown`.
   There you can also set the option _Refresh workspace on startup_.
 
 * To shrink package names in the Package Explorer, go to `Window` -> `Preferences` -> `Java` -> `Appearance`, check the option for _Compress all ..._, and enter some pattern, e.g., `2.` for two-letter abbreviations.
-
-* Eclipse supports helpful automatic actions when you save a file.
-  Go to `Window` -> `Preferences` -> `Java` -> `Editor` -> `Save Actions` and enable the feature.
-  We suggest to use at least _Organize imports_ and _Additional actions_.
-  See the following screenshot for the full list that we recommend.
-  
-  ![picture currently not available](https://github.com/ultimate-pa/ultimate/wiki/img/save-actions.png)
 
 * Set the print margin to 120 symbols.
   Go to `Window` -> `Preferences` -> `General` -> `Editors` -> `Text Editors`, check _Show print margin_, and set the number to _120_.
@@ -166,9 +146,3 @@ Go to `Window` -> `Preferences` -> `Java` -> `FindBugs`
 * If you want to use a dictionary, go to `Window` -> `Preferences` -> `General` -> `Editors` -> `Text Editors` -> `Spelling` and choose the path.
 
 * If you want to change code annotations (e.g., yellow underlining of warnings), go to `Window` -> `Preferences` -> `General` -> `Editors` -> `Text Editors` -> `Annotations` and choose your settings.
-
-* The Java compiler has many warnings that can help you detect bugs early during development.
-  To activate those warnings, go to `Window` -> `Preferences` -> `Java` -> `Compiler` -> `Errors/Warnings` and select those that you prefer.
-  See the following screenshot for the full list that we recommend.
-  
-  ![picture currently not available](https://github.com/ultimate-pa/ultimate/wiki/img/compiler-warnings.png)
