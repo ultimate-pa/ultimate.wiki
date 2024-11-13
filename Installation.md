@@ -94,7 +94,7 @@ See [[CodingConvention]] for our coding conventions.
   * Select `Clean all projects`, `Start a build immediately`, and `Build the entire workspace`
   * Click `Clean`
 * Adapt your run configurations
-  * **Note** In particular for JUnit and JUnit Plu-in Test run configurations, it might be easier to delete them and recreate them as needed. 
+  * **Note** In particular for JUnit and JUnit Plug-in Test run configurations, it might be easier to delete them and recreate them as needed. 
   * Select a run configuration, e.g., `Debug-E4.product`
   * In `Main` (or `JRE` for JUnit run configurations), change `Execution environment` to JavaSE-21
   * In `Plug-ins`, click on `Add Required Plug-ins`
