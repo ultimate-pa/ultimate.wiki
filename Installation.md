@@ -18,8 +18,7 @@ This page explains how you setup a development environment for Ultimate. If you 
   * **Important**: Use the directory ``<ULTIMATE>/trunk/source``. 
   * If the "Workspace Launcher" dialog is not shown, it can be found by selecting `File` -> `Switch Workspace`.
 * Import the predefined settings:
-  * Go to `Window` -> `Preferences` -> `Java` -> `Code Style` -> `Formatter`, click _Import_, and choose `<ULTIMATE>/releaseScripts/coding-conventions/eclipse-java-formatter.xml`.
-  * On the bottom left of the preference window, click `Import` and select `<ULTIMATE>/releaseScripts/eclipse_settings.epf`
+  * Go `Window` -> `Preferences` -> `Import` (icon on the bottom left) and select `<ULTIMATE>/releaseScripts/eclipse_settings.epf`
   * Restart Eclipse (as suggested)
 * Go to `Window` -> `Preferences` -> `Java` -> `Installed JREs` and select a compatible JDK >= 21
 * Import all Ultimate plugins
@@ -83,8 +82,7 @@ See [[CodingConvention]] for our coding conventions.
 * Update your Eclipse IDE for RCP and RAP Developers to version >= 2024.09
 * Update the `dev` branch of your Ultimate repository to the newest version
 * Import the predefined settings:
-  * Go to `Window` -> `Preferences` -> `Java` -> `Code Style` -> `Formatter`, click _Import_, and choose `<ULTIMATE>/releaseScripts/coding-conventions/eclipse-java-formatter.xml`.
-  * On the bottom left of the preference window, click `Import` and select `<ULTIMATE>/releaseScripts/eclipse_settings.epf`
+  * Go `Window` -> `Preferences` -> `Import` (icon on the bottom left) and select `<ULTIMATE>/releaseScripts/eclipse_settings.epf`
   * Restart Eclipse (as suggested)
 * Go to `Window` -> `Preferences` -> `Java` -> `Installed JREs` and select a compatible JDK >= 21 (you may use the one integrated into Eclipse)
 * Delete obsolete Libary plugins: ``rm -r trunk/source/Library-JavaBDD/ trunk/source/Library-ojAlgo/``
