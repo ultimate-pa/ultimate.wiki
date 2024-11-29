@@ -100,4 +100,5 @@ See [[CodingConvention]] for our coding conventions.
   * Select a run configuration, e.g., `Debug-E4.product`
   * In `Main` (or `JRE` for JUnit run configurations), change `Execution environment` to JavaSE-21
   * In `Plug-ins`, click on `Add Required Plug-ins`
+  * In `Configuration`, uncheck `Clear the configuration before launching` (to speedup the launch)
   * Repeat for all run configurations you want to keep 
