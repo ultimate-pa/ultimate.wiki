@@ -53,7 +53,7 @@ As a result, Ultimate with Debug View should start and you should have an entry 
 Close Ultimate and edit the ``Run Configuration`` you just created
   * Open the tab `Environment`.
   * Press button ``Add..``.
-  * Add a new variable name ``PATH`` and enter as value the absolute path on your filesystem to the folder ``releaseScripts/default/adds``.
+  * Add a new variable name ``PATH`` and enter as value ``${workspace_loc}/../../releaseScripts/default/adds`` (or the absolute path on your filesystem to the folder ``releaseScripts/default/adds``).
   * Open the tab `Configuration` and uncheck `Clear the configuration before launching` (to speedup the launch)
   * Save your changes. 
 
