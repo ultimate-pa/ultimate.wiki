@@ -51,7 +51,6 @@ If you cannot build Ultimate because some of the projects have errors (errors in
    * Click ``Launch an Eclipse application``.
 
 As a result, Ultimate with Debug View should start and you should have an entry in your ``Run Configurations`` and ``Run History`` (accessible via the ``Run`` menu) that you can use to run Ultimate from here on.
-**Note:** The first launch may take a while. 
 
 Close Ultimate and edit the ``Run Configuration`` you just created
   * Open the tab `Environment`.
@@ -74,6 +73,18 @@ Different configurations (e.g., command line or CDT plugin) can be run in the sa
    * More diagnostic and experimental options can be added to list with following options: 
      * -XX:+UnlockDiagnosticVMOptions 
      * -XX:+UnlockExperimentalVMOptions (for Sun)
+
+## Run JUnit tests in Eclipse
+
+* Open the desired Java test-class in Eclipse (e.g. `RegressionTestSuite`)
+* Go to `Run` and select `JUnit Plug-in Test`
+* Cancel the launch immediately (it would take really long and may fail)
+* Edit the `Run Configuration` you just created
+  * Go to `Arguments` and add `-Dequinox.resolver.revision.batch.size=1` to VM arguments
+  * Open the tab `Configuration` and uncheck `Clear the configuration before launching` (to speedup the launch)
+  * Go to `Plug-ins` and click `Validate Plug-ins`
+  * If `No problems were detected`, you may just save the run configuration (`Apply`)
+  * Otherwise chose `Launch with:` `Plug-ins selected below` and uncheck plug-ins until validation succeeds (usually plug-ins containing `xmlrpc`, `jasper` and `webapp` can and should be disabled), then `Apply`
 
 ## Next steps
 See [[Usage|https://github.com/ultimate-pa/ultimate/wiki/Usage#developer-gui]] for working with the developer GUI.  
