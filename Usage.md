@@ -13,7 +13,7 @@ Ultimate can be build on Windows and Linux with the same build process. MacOS sh
 Ultimate ships with binaries of several SMT solvers. To make sure that they can be used successfully, make sure that the directory `releasescripts/default/adds` is on your `PATH` when running Ultimate.
 
 ### Build Prerequisites
-* Java JDK (11) - note: Java JRE is not sufficient
+* Java JDK (21) - note: Java JRE is not sufficient
 * [Maven (>3.0)](http://maven.apache.org/download.cgi)
 * A bash shell (Windows 10 provides one with WSL/LXSS, but you can also use Cygwin)
 * zip (for creation of zip archives to work, not necessary for build itself)
