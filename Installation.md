@@ -17,7 +17,7 @@ This page explains how you setup a development environment for Ultimate. If you 
 * Eclipse asks you to choose a _workspace_ at startup. 
   * **Important**: Use the directory ``<ULTIMATE>/trunk/source``. 
   * If the "Workspace Launcher" dialog is not shown, it can be found by selecting `File` -> `Switch Workspace`.
-* Import the predefined settings:
+* Import the predefined settings (these settings also contain some of our [coding conventions](https://github.com/ultimate-pa/ultimate/wiki/CodingConvention) that are applied automatically by Eclipse):
   * Go `Window` -> `Preferences` -> `Import` (icon on the bottom left) and select `<ULTIMATE>/releaseScripts/eclipse_settings.epf`
   * Restart Eclipse (as suggested)
 * Check Java Formatter settings (should be already imported, but fails in some cases)
