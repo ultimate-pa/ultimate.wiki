@@ -32,6 +32,8 @@ Addionally, here are some additional syntactic conventions that often come up:
 * Use the keyword `this` only if necessary.
 * Document all public API with Javadoc (i.e., all methods that have visibility `public`)
 * Do not use public fields except for constants.
+* Avoid outcommented code
+* Reduce indentation (e.g., `if`, `while`) where possible.
 
 These cannot be done automatically, but you can rely on the output of the SonarQube tool, which is available as an Eclipse plugin (see [[Eclipse-Settings]]) and as web interface.
 * [Dashboard](https://sonar.sopranium.de/dashboard?id=de.uni_freiburg.informatik.ultimate%3Amavenparent)
