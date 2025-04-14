@@ -105,7 +105,7 @@ See [[CodingConvention]] for our coding conventions.
 * Delete obsolete Libary plugins: ``rm -r trunk/source/Library-JavaBDD/ trunk/source/Library-ojAlgo/``
 * Load new target platform
   * Navigate to the project `BA_SiteRepository`
-  * Open the `*.target` file that matches your operating system (i.e., for Windows open `Ultimate_E4.32_Java21_Win32.target`)
+  * Open `Ultimate_E4.32_Java21.target`
   * Select `Set as Active Target Platform` (its a link in the upper right corner)
   * Wait until the target platform is loaded (this might take some time)
 * Clean and rebuild Ultimate 
