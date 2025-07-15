@@ -4,7 +4,7 @@ This page explains how you setup a development environment for Ultimate. If you 
 **[Migration from Java 11 to Java 21](#migration-from-java-11-to-java-21)**
 
 ## Prerequisites 
-* Eclipse IDE for RCP and RAP Developers (version >= 2024.09)  
+* [Eclipse IDE for RCP and RAP Developers](https://www.eclipse.org/downloads/packages/) (version >= 2024.09)  
 * Java JDK 21
   **Note**: Java JRE is not sufficient.  
   **Note**: You may also use the Java version integrated into Eclipse
