@@ -20,9 +20,9 @@ This page explains how you setup a development environment for Ultimate. If you 
 * Import the predefined settings (these settings also contain some of our [coding conventions](https://github.com/ultimate-pa/ultimate/wiki/CodingConvention) that are applied automatically by Eclipse):
   * Go `Window` -> `Preferences` -> `Import` (icon on the bottom left) and select `<ULTIMATE>/releaseScripts/eclipse_settings.epf`
   * Restart Eclipse (as suggested)
-* Check Java Formatter settings (should be already imported, but fails in some cases)
+* Import the profile for Java Formatter
   * Go `Window` -> `Preferences` -> `Java` -> `Code Style` -> `Formatter`
-  * If the active profile is not `Ultimate`, click `Import...` and choose `<ULTIMATE>/releaseScripts/coding-conventions/eclipse-java-formatter.xml`
+  * Click `Import...` and choose `<ULTIMATE>/releaseScripts/coding-conventions/eclipse-java-formatter.xml`
 * Go to `Window` -> `Preferences` -> `Java` -> `Installed JREs` and select a compatible JDK >= 21
 * Import all Ultimate plugins
   * Choose `File` -> `Import` -> `General` -> `Existing Projects into Workspace`.
