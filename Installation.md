@@ -8,7 +8,7 @@ This page explains how you setup a development environment for Ultimate. If you 
 * Java JDK 21
   **Note**: Java JRE is not sufficient.  
   **Note**: You may also use the Java version integrated into Eclipse
-* **Optional**: [Maven >=3.6](http://maven.apache.org/download.cgi)  
+* **Optional**: [Maven >=3.9](http://maven.apache.org/download.cgi)  
   Only needed if you want to build Ultimate from the command line.
 * A cloned repository of Ultimate  
  **Note**: Parts of the repository use very long paths. Check our troubleshooting section [git clone fails because paths are too long](https://github.com/ultimate-pa/ultimate/wiki/Troubleshooting#git-clone-fails-because-paths-are-too-long) beforehand.
@@ -31,7 +31,7 @@ This page explains how you setup a development environment for Ultimate. If you 
   * Click `Finish`. If plugins starting with `Web*` have been selected, Eclipse may propose to install "jsNature". You can ignore that.
 * Load new target platform
   * Navigate to the project `BA_SiteRepository`
-  * Open `Ultimate_E4.32_Java21.target`
+  * Open `Ultimate.target`
   * Select `Set as Active Target Platform` (its a link in the upper right corner)
   * Wait until the target platform is loaded (this might take some time)
 * Clean and rebuild Ultimate 
