@@ -80,6 +80,7 @@ Different configurations (e.g., command line or CDT plugin) can be run in the sa
 * Go to `Run` and select `JUnit Plug-in Test`
 * Cancel the launch immediately (it would take really long and may fail)
 * Edit the `Run Configuration` you just created
+  * Open the tab `Main` and check `Run an application` and select `[No Application] - Headless mode` (the first entry)
   * Go to `Arguments` and add `-Dequinox.resolver.revision.batch.size=1` to VM arguments
   * Open the tab `Configuration` and uncheck `Clear the configuration before launching` (to speedup the launch)
   * Go to `Plug-ins` and click `Validate Plug-ins`
