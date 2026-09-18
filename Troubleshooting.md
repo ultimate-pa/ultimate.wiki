@@ -2,8 +2,8 @@
 ## git clone fails because paths are too long
 If you are using Linux you have to use a filesystem that supports long path names. 
 
-If you are using Windows 10, you have to enable long paths both in Git and in Windows
- * **Enable long path in Windows 10**  
+If you are using Windows 10/11, you have to enable long paths both in Git and in Windows
+ * **Enable long path in Windows**  
   Open Local group policy editor (press ``Windows`` key and then enter ``gpedit.msc``)  
   Navigate to ``Local Computer Policy > Computer Configuration > Administrative Templates > System > Filesystem``  
   Enable the option ``Enable Win32 long paths``
@@ -15,7 +15,7 @@ Older Windows versions do not support long paths. Contact your advisor in this c
 
 ## Ultimate does not compile
 Perhaps after you updated your working copy or just after your initial setup, Ultimate does not compile. 
-Check the following: 
+Check the following:
  * **Refresh packages**  
   In Eclipse's package explorer:  
   Mark all packages, then hit F5 (Refresh)  
@@ -29,6 +29,8 @@ Check the following:
   select Ultimate's trunk/source folder  
   check all new plugins in the list (the ones not greyed out)  
   "Finish"
+ * **Access restrictions**
+  If you are using a recent Eclipse version (starting with 2026-06), you may get `Access restriction` errors. To remove those errors, add the line `-Dpde.addTransitiveDependenciesWithForbiddenAccess=false` to your `eclipse.ini` (in the same folder as your eclipse binary).
  * **xjc not found**  
   If there are errors in ToolchainData.java during the build, the reason might be that `xjc` is not found. `xjc` is part of the Java SDK. Add `/path/to/jdk/bin` to your PATH environment variable and restart Eclipse.
  * **Environment variable not set**  
