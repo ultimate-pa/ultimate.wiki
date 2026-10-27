@@ -8,7 +8,7 @@ This page explains how you setup a development environment for Ultimate. If you 
 * Java JDK 21
   **Note**: Java JRE is not sufficient.  
   **Note**: You may also use the Java version integrated into Eclipse
-* **Optional**: [Maven >=3.9](http://maven.apache.org/download.cgi)  
+* **Optional**: [Maven >=3.9.9](http://maven.apache.org/download.cgi)  
   Only needed if you want to build Ultimate from the command line.
 * A cloned repository of Ultimate  
  **Note**: Parts of the repository use very long paths. Check our troubleshooting section [git clone fails because paths are too long](https://github.com/ultimate-pa/ultimate/wiki/Troubleshooting#git-clone-fails-because-paths-are-too-long) beforehand.
@@ -55,7 +55,11 @@ As a result, Ultimate with Debug View should start and you should have an entry 
 Close Ultimate and edit the ``Run Configuration`` you just created
   * Open the tab `Environment`.
   * Press button ``Add..``.
-  * Add a new variable name ``PATH`` and enter as value ``${workspace_loc}/../../releaseScripts/default/adds`` (or the absolute path on your filesystem to the folder ``releaseScripts/default/adds``).
+  * Add a new variable named ``PATH`` and sets its value to the solver directory for your operating system:
+    * **Linux**: ``${workspace_loc}/../../releaseScripts/default/adds/solvers/linux/x86_64``
+    * **Windows**: ``${workspace_loc}/../../releaseScripts/default/adds/solvers/win32/x86_64``
+
+    Alternatively, enter the absolute path to the appropriate solver directory on your filesystem.
   * Open the tab `Configuration` and uncheck `Clear the configuration before launching` (to speedup the launch)
   * Save your changes. 
 
