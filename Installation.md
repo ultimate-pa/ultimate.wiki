@@ -56,8 +56,8 @@ Close Ultimate and edit the ``Run Configuration`` you just created
   * Open the tab `Environment`.
   * Press button ``Add..``.
   * Add a new variable named ``PATH`` and sets its value to the solver directory for your operating system:
-    * **Linux**: ``${workspace_loc}/../../releaseScripts/default/adds/solvers/linux/x86_64``
-    * **Windows**: ``${workspace_loc}/../../releaseScripts/default/adds/solvers/win32/x86_64``
+    * **Linux**: ``${workspace_loc}/../../releaseScripts/default/adds/solvers/linux/x86_64:${env_var:PATH}``
+    * **Windows**: ``${workspace_loc}/../../releaseScripts/default/adds/solvers/win32/x86_64:${env_var:PATH}``
 
     Alternatively, enter the absolute path to the appropriate solver directory on your filesystem.
   * Open the tab `Configuration` and uncheck `Clear the configuration before launching` (to speedup the launch)
