@@ -14,6 +14,7 @@ This page explains how you setup a development environment for Ultimate. If you 
  **Note**: Parts of the repository use very long paths. Check our troubleshooting section [git clone fails because paths are too long](https://github.com/ultimate-pa/ultimate/wiki/Troubleshooting#git-clone-fails-because-paths-are-too-long) beforehand.
 
 ## Create Eclipse workspace for Ultimate
+* Before starting Eclipse, add the line `-Dpde.addTransitiveDependenciesWithForbiddenAccess=false` to your `eclipse.ini` (in the same folder as your eclipse binary).
 * Eclipse asks you to choose a _workspace_ at startup. 
   * **Important**: Use the directory ``<ULTIMATE>/trunk/source``. 
   * If the "Workspace Launcher" dialog is not shown, it can be found by selecting `File` -> `Switch Workspace`.
